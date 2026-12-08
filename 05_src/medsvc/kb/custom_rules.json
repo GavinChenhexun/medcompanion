@@ -1,0 +1,47 @@
+[
+ {
+  "rule_id": "CUSTOM-BPH-ANTICHOLINERGIC",
+  "source": "自定义（人工补充）",
+  "title": "前列腺增生/排尿困难患者使用抗胆碱能药物",
+  "match": {
+   "group": [
+    "anticholinergic_urinary",
+    "anticholinergic"
+   ]
+  },
+  "condition": {
+   "min_age": 65,
+   "comorbidity_any": [
+    "前列腺",
+    "排尿困难",
+    "尿潴留"
+   ]
+  },
+  "risk_level": "high",
+  "recommendation": "抗胆碱能药物会加重排尿困难甚至诱发尿潴留；建议改用米拉贝隆等 β3 激动剂或行为治疗。",
+  "action_type": "switch",
+  "evidence_ref": "中国老年人潜在不适当用药判断标准(2017年版)"
+ },
+ {
+  "rule_id": "CUSTOM-INHALED-ANTICHOLINERGIC",
+  "source": "自定义（人工补充）",
+  "title": "吸入抗胆碱药（噻托溴铵）与口服抗胆碱药叠加",
+  "match": {
+   "drug": [
+    "噻托溴铵"
+   ]
+  },
+  "condition": {
+   "min_age": 65,
+   "with_group": [
+    "anticholinergic",
+    "anticholinergic_urinary",
+    "antihistamine1"
+   ]
+  },
+  "risk_level": "medium",
+  "recommendation": "吸入抗胆碱药的全身吸收虽低，但与口服抗胆碱药叠加仍会增加便秘、尿潴留与认知风险；建议复核口服药必要性。",
+  "action_type": "reassess_target",
+  "evidence_ref": "药品说明书; Anticholinergic Cognitive Burden Scale"
+ }
+]

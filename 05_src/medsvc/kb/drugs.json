@@ -1,0 +1,2094 @@
+[
+ {
+  "generic": "氨氯地平",
+  "aliases": [
+   "络活喜",
+   "苯磺酸氨氯地平",
+   "安内真",
+   "压氏达",
+   "脈優",
+   "脉优",
+   "安普诺"
+  ],
+  "atc": "C08CA01",
+  "group": "CCB-DHP",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "硝苯地平控释片",
+  "aliases": [
+   "硝苯地平",
+   "拜新同",
+   "伲福达"
+  ],
+  "atc": "C08CA05",
+  "group": "CCB-DHP",
+  "acb": 1,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "非洛地平",
+  "aliases": [
+   "波依定",
+   "非洛地平缓释片"
+  ],
+  "atc": "C08CA02",
+  "group": "CCB-DHP",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "缬沙坦",
+  "aliases": [
+   "代文",
+   "缬沙坦胶囊"
+  ],
+  "atc": "C09CA03",
+  "group": "ARB",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "厄贝沙坦",
+  "aliases": [
+   "安博维",
+   "伊贝沙坦"
+  ],
+  "atc": "C09CA04",
+  "group": "ARB",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "氯沙坦",
+  "aliases": [
+   "科素亚",
+   "氯沙坦钾"
+  ],
+  "atc": "C09CA01",
+  "group": "ARB",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "培哚普利",
+  "aliases": [
+   "雅施达",
+   "培哚普利叔丁胺"
+  ],
+  "atc": "C09AA04",
+  "group": "ACEI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "依那普利",
+  "aliases": [
+   "悦宁定",
+   "依苏"
+  ],
+  "atc": "C09AA02",
+  "group": "ACEI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "贝那普利",
+  "aliases": [
+   "洛汀新"
+  ],
+  "atc": "C09AA07",
+  "group": "ACEI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "美托洛尔",
+  "aliases": [
+   "倍他乐克",
+   "酒石酸美托洛尔",
+   "琥珀酸美托洛尔"
+  ],
+  "atc": "C07AB02",
+  "group": "BB",
+  "acb": 1,
+  "sedative": false,
+  "hypo": true,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "比索洛尔",
+  "aliases": [
+   "康忻",
+   "博苏"
+  ],
+  "atc": "C07AB07",
+  "group": "BB",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氢氯噻嗪",
+  "aliases": [
+   "双氢克尿噻",
+   "氢氯噻嗪片"
+  ],
+  "atc": "C03AA03",
+  "group": "diuretic_thiazide",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "吲达帕胺",
+  "aliases": [
+   "寿比山",
+   "纳催离"
+  ],
+  "atc": "C03BA11",
+  "group": "diuretic_thiazide",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "呋塞米",
+  "aliases": [
+   "速尿",
+   "呋喃苯胺酸"
+  ],
+  "atc": "C03CA01",
+  "group": "diuretic_loop",
+  "acb": 1,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "螺内酯",
+  "aliases": [
+   "安体舒通",
+   "螺内酯片"
+  ],
+  "atc": "C03DA01",
+  "group": "MRA",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "特拉唑嗪",
+  "aliases": [
+   "高特灵",
+   "马沙尼"
+  ],
+  "atc": "C02CA04",
+  "group": "alpha1",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "可乐定",
+  "aliases": [
+   "可乐定片",
+   "血压得平"
+  ],
+  "atc": "C02AC01",
+  "group": "central_alpha",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "单硝酸异山梨酯",
+  "aliases": [
+   "欣康",
+   "鲁南欣康",
+   "异乐定"
+  ],
+  "atc": "C01DA14",
+  "group": "nitrate",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "二甲双胍",
+  "aliases": [
+   "格华止",
+   "盐酸二甲双胍",
+   "美迪康"
+  ],
+  "atc": "A10BA02",
+  "group": "biguanide",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "格列美脲",
+  "aliases": [
+   "亚莫利",
+   "万苏平"
+  ],
+  "atc": "A10BB12",
+  "group": "SU",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": true,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "格列齐特",
+  "aliases": [
+   "达美康",
+   "格列齐特缓释片"
+  ],
+  "atc": "A10BB09",
+  "group": "SU",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": true,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "格列本脲",
+  "aliases": [
+   "优降糖",
+   "格列赫素"
+  ],
+  "atc": "A10BB01",
+  "group": "SU",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": true,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "阿卡波糖",
+  "aliases": [
+   "拜唐苹",
+   "卡博平"
+  ],
+  "atc": "A10BF01",
+  "group": "AGI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "西格列汀",
+  "aliases": [
+   "捷诺维"
+  ],
+  "atc": "A10BH01",
+  "group": "DPP4",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "达格列净",
+  "aliases": [
+   "安达唐"
+  ],
+  "atc": "A10BK01",
+  "group": "SGLT2",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "甘精胰岛素",
+  "aliases": [
+   "来得时",
+   "长秀霖",
+   "胰岛素"
+  ],
+  "atc": "A10AE04",
+  "group": "insulin",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "阿司匹林",
+  "aliases": [
+   "拜阿司匹灵",
+   "乙酰水杨酸",
+   "阿司匹林肠溶片"
+  ],
+  "atc": "B01AC06",
+  "group": "antiplatelet",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氯吡格雷",
+  "aliases": [
+   "波立维",
+   "泰嘉",
+   "硫酸氢氯吡格雷"
+  ],
+  "atc": "B01AC04",
+  "group": "antiplatelet",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C19"
+ },
+ {
+  "generic": "华法林",
+  "aliases": [
+   "华法林钠",
+   "芬香豆素"
+  ],
+  "atc": "B01AA03",
+  "group": "anticoagulant",
+  "acb": 1,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "利伐沙班",
+  "aliases": [
+   "拜瑞妥"
+  ],
+  "atc": "B01AF01",
+  "group": "DOAC",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "达比加群酯",
+  "aliases": [
+   "泰毕全",
+   "达比加群"
+  ],
+  "atc": "B01AE07",
+  "group": "DOAC",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "阿托伐他汀",
+  "aliases": [
+   "立普妥",
+   "阿托伐他汀钙"
+  ],
+  "atc": "C10AA05",
+  "group": "statin",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "瑞舒伐他汀",
+  "aliases": [
+   "可定",
+   "瑞舒伐他汀钙"
+  ],
+  "atc": "C10AA07",
+  "group": "statin",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "非诺贝特",
+  "aliases": [
+   "力平之"
+  ],
+  "atc": "C10AB05",
+  "group": "fibrate",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "地西泮",
+  "aliases": [
+   "安定",
+   "苯甲二氮䓬"
+  ],
+  "atc": "N05BA01",
+  "group": "BZD",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "艾司唑仑",
+  "aliases": [
+   "舒乐安定",
+   "艾司唑仑片"
+  ],
+  "atc": "N05CD04",
+  "group": "BZD",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "阿普唑仑",
+  "aliases": [
+   "佳静安定",
+   "佳乐定"
+  ],
+  "atc": "N05BA12",
+  "group": "BZD",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "劳拉西泮",
+  "aliases": [
+   "罗拉",
+   "氯羟安定"
+  ],
+  "atc": "N05BA06",
+  "group": "BZD",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "佐匹克隆",
+  "aliases": [
+   "忆梦返"
+  ],
+  "atc": "N05CF01",
+  "group": "Z-drug",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "唑吡坦",
+  "aliases": [
+   "思诺思",
+   "酒石酸唑吡坦"
+  ],
+  "atc": "N05CF02",
+  "group": "Z-drug",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "舍曲林",
+  "aliases": [
+   "左洛复",
+   "盐酸舍曲林"
+  ],
+  "atc": "N06AB06",
+  "group": "SSRI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "帕罗西汀",
+  "aliases": [
+   "赛乐特"
+  ],
+  "atc": "N06AB05",
+  "group": "SSRI",
+  "acb": 3,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "艾司西酞普兰",
+  "aliases": [
+   "来士普"
+  ],
+  "atc": "N06AB10",
+  "group": "SSRI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C19"
+ },
+ {
+  "generic": "阿米替林",
+  "aliases": [
+   "阿米替林片"
+  ],
+  "atc": "N06AA09",
+  "group": "TCA",
+  "acb": 3,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "米氮平",
+  "aliases": [
+   "瑞美隆"
+  ],
+  "atc": "N06AX11",
+  "group": "NaSSA",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "喹硫平",
+  "aliases": [
+   "思瑞康",
+   "启维"
+  ],
+  "atc": "N05AH04",
+  "group": "antipsychotic",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "奥氮平",
+  "aliases": [
+   "再普乐",
+   "欧兰宁"
+  ],
+  "atc": "N05AH03",
+  "group": "antipsychotic",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP1A2"
+ },
+ {
+  "generic": "利培酮",
+  "aliases": [
+   "维思通"
+  ],
+  "atc": "N05AX08",
+  "group": "antipsychotic",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "氟哌啶醇",
+  "aliases": [
+   "氟哌啶醇片"
+  ],
+  "atc": "N05AD01",
+  "group": "antipsychotic",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "多奈哌齐",
+  "aliases": [
+   "安理申",
+   "盐酸多奈哌齐"
+  ],
+  "atc": "N06DA02",
+  "group": "cholinesterase_inhibitor",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "奥美拉唑",
+  "aliases": [
+   "洛赛克",
+   "奥克"
+  ],
+  "atc": "A02BC01",
+  "group": "PPI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C19"
+ },
+ {
+  "generic": "埃索美拉唑",
+  "aliases": [
+   "耐信",
+   "艾司奥美拉唑"
+  ],
+  "atc": "A02BC05",
+  "group": "PPI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C19"
+ },
+ {
+  "generic": "泮托拉唑",
+  "aliases": [
+   "泰美尼克"
+  ],
+  "atc": "A02BC02",
+  "group": "PPI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C19"
+ },
+ {
+  "generic": "雷贝拉唑",
+  "aliases": [
+   "波利特"
+  ],
+  "atc": "A02BC04",
+  "group": "PPI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C19"
+ },
+ {
+  "generic": "法莫替丁",
+  "aliases": [
+   "高舒达",
+   "信法丁"
+  ],
+  "atc": "A02BA03",
+  "group": "H2RA",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "多潘立酮",
+  "aliases": [
+   "吗丁啉"
+  ],
+  "atc": "A03FA03",
+  "group": "prokinetic",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "甲氧氯普胺",
+  "aliases": [
+   "胃复安",
+   "灭吐灵"
+  ],
+  "atc": "A03FA01",
+  "group": "prokinetic",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "乳果糖",
+  "aliases": [
+   "杜密克"
+  ],
+  "atc": "A06AD11",
+  "group": "laxative",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "对乙酰氨基酚",
+  "aliases": [
+   "扑热息痛",
+   "泰诺林",
+   "必理通"
+  ],
+  "atc": "N02BE01",
+  "group": "analgesic",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "布洛芬",
+  "aliases": [
+   "芬必得",
+   "诺福丁"
+  ],
+  "atc": "M01AE01",
+  "group": "NSAID",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "双氯芬酸",
+  "aliases": [
+   "扶他林",
+   "双氯芬酸钠"
+  ],
+  "atc": "M01AB05",
+  "group": "NSAID",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "塞来昔布",
+  "aliases": [
+   "西乐葆"
+  ],
+  "atc": "M01AH01",
+  "group": "NSAID",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "美洛昔康",
+  "aliases": [
+   "莫比可"
+  ],
+  "atc": "M01AC06",
+  "group": "NSAID",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "依托考昔",
+  "aliases": [
+   "安康信"
+  ],
+  "atc": "M01AH05",
+  "group": "NSAID",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "曲马多",
+  "aliases": [
+   "奇曼丁",
+   "盐酸曲马多"
+  ],
+  "atc": "N02AX02",
+  "group": "opioid",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "羟考酮",
+  "aliases": [
+   "奥施康定"
+  ],
+  "atc": "N02AA05",
+  "group": "opioid",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "可待因",
+  "aliases": [
+   "磷酸可待因"
+  ],
+  "atc": "R05DA04",
+  "group": "opioid",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "碳酸钙D3",
+  "aliases": [
+   "钙尔奇",
+   "碳酸钙"
+  ],
+  "atc": "A12AA04",
+  "group": "supplement",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "骨化三醇",
+  "aliases": [
+   "罗盖全"
+  ],
+  "atc": "A11CC04",
+  "group": "vitaminD",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "阿仑膦酸钠",
+  "aliases": [
+   "福善美"
+  ],
+  "atc": "M05BA04",
+  "group": "bisphosphonate",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "苯海索",
+  "aliases": [
+   "安坦",
+   "盐酸苯海索"
+  ],
+  "atc": "N04AA01",
+  "group": "anticholinergic",
+  "acb": 3,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "山莨菪碱",
+  "aliases": [
+   "654-2",
+   "消旋山莨菪碱"
+  ],
+  "atc": "A03BA01",
+  "group": "anticholinergic",
+  "acb": 3,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "颠茄片",
+  "aliases": [
+   "颠茄"
+  ],
+  "atc": "A03BA04",
+  "group": "anticholinergic",
+  "acb": 3,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "索利那新",
+  "aliases": [
+   "卫喜康",
+   "琥珀酸索利那新"
+  ],
+  "atc": "G04BD08",
+  "group": "anticholinergic_urinary",
+  "acb": 3,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "托特罗定",
+  "aliases": [
+   "舍尼亭"
+  ],
+  "atc": "G04BD07",
+  "group": "anticholinergic_urinary",
+  "acb": 3,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "氯苯那敏",
+  "aliases": [
+   "扑尔敏",
+   "马来酸氯苯那敏"
+  ],
+  "atc": "R06AB04",
+  "group": "antihistamine1",
+  "acb": 3,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "苯海拉明",
+  "aliases": [
+   "苯海拉明片"
+  ],
+  "atc": "R06AA02",
+  "group": "antihistamine1",
+  "acb": 3,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "异丙嗪",
+  "aliases": [
+   "非那根",
+   "盐酸异丙嗪"
+  ],
+  "atc": "R06AD02",
+  "group": "antihistamine1",
+  "acb": 3,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "茶碱",
+  "aliases": [
+   "氨茶碱",
+   "茶碱缓释片"
+  ],
+  "atc": "R03DA04",
+  "group": "bronchodilator",
+  "acb": 1,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP1A2"
+ },
+ {
+  "generic": "地高辛",
+  "aliases": [
+   "地高辛片"
+  ],
+  "atc": "C01AA05",
+  "group": "digoxin",
+  "acb": 1,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "胺碘酮",
+  "aliases": [
+   "可达龙",
+   "盐酸胺碘酮"
+  ],
+  "atc": "C01BD01",
+  "group": "antiarrhythmic",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "左甲状腺素",
+  "aliases": [
+   "优甲乐",
+   "雷替斯"
+  ],
+  "atc": "H03AA01",
+  "group": "thyroid",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "别嘌醇",
+  "aliases": [
+   "别嘌呤醇"
+  ],
+  "atc": "M04AA01",
+  "group": "antigout",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "甲氨蝶呤",
+  "aliases": [
+   "甲氨喋呤"
+  ],
+  "atc": "L04AX03",
+  "group": "dmard",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "复方甲氧那明",
+  "aliases": [
+   "阿斯美",
+   "复方甲氧那明胶囊"
+  ],
+  "atc": "R03DA",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "氨茶碱",
+   "那可丁",
+   "氯苯那敏",
+   "甲氧那明"
+  ],
+  "acb": 3,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氯芬黄敏片",
+  "aliases": [
+   "复方氯芬黄敏",
+   "感冒片"
+  ],
+  "atc": "M01AB",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "双氯芬酸",
+   "人工牛黄",
+   "氯苯那敏"
+  ],
+  "acb": 3,
+  "sedative": true,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "复方甘草片",
+  "aliases": [
+   "甘草片",
+   "复方甘草"
+  ],
+  "atc": "R05DA",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "甘草流浸膏",
+   "阿片粉",
+   "樟脑",
+   "八角茴香油"
+  ],
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "复方丹参片",
+  "aliases": [
+   "丹参片",
+   "复方丹参滴丸"
+  ],
+  "atc": "TCM",
+  "group": "tcm_only",
+  "ingredients": [],
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "银杏叶片",
+  "aliases": [
+   "银杏叶提取物",
+   "金纳多"
+  ],
+  "atc": "N06DX",
+  "group": "supplement",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "阿莫西林",
+  "aliases": [
+   "阿莫仙",
+   "羟氨苄青霉素"
+  ],
+  "atc": "J01CA04",
+  "group": "penicillin",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "头孢呋辛",
+  "aliases": [
+   "西力欣",
+   "头孢呋辛酯"
+  ],
+  "atc": "J01DC02",
+  "group": "cephalosporin",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "复方磺胺甲噁唑",
+  "aliases": [
+   "复方新诺明",
+   "SMZ-TMP"
+  ],
+  "atc": "J01EE01",
+  "group": "sulfonamide",
+  "ingredients": [
+   "磺胺甲噁唑",
+   "甲氧苄啶"
+  ],
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "乙哌立松",
+  "aliases": [
+   "妙纳",
+   "盐酸乙哌立松"
+  ],
+  "atc": "M03BX09",
+  "group": "muscle_relaxant",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氨酚伪麻美芬片",
+  "aliases": [
+   "白加黑",
+   "日夜百服咛"
+  ],
+  "atc": "N02BE",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "对乙酰氨基酚",
+   "伪麻黄碱",
+   "右美沙芬"
+  ],
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "加巴喷丁",
+  "aliases": [
+   "迭力",
+   "加巴喷丁胶囊"
+  ],
+  "atc": "N03AX12",
+  "group": "gabapentinoid",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "普瑞巴林",
+  "aliases": [
+   "乐瑞卡"
+  ],
+  "atc": "N03AX16",
+  "group": "gabapentinoid",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "曲唑酮",
+  "aliases": [
+   "美时玉",
+   "盐酸曲唑酮"
+  ],
+  "atc": "N06AX05",
+  "group": "SARI",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "左氧氟沙星",
+  "aliases": [
+   "可乐必妥",
+   "利复星"
+  ],
+  "atc": "J01MA12",
+  "group": "fluoroquinolone",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "阿奇霉素",
+  "aliases": [
+   "希舒美",
+   "泰力特"
+  ],
+  "atc": "J01FA10",
+  "group": "macrolide",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "克拉霉素",
+  "aliases": [
+   "克拉仙",
+   "甲红霉素"
+  ],
+  "atc": "J01FA09",
+  "group": "macrolide",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "头孢克肟",
+  "aliases": [
+   "世福素"
+  ],
+  "atc": "J01DD08",
+  "group": "cephalosporin",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "非布司他",
+  "aliases": [
+   "优立通"
+  ],
+  "atc": "M04AA03",
+  "group": "antigout",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "布地奈德福莫特罗",
+  "aliases": [
+   "信必可",
+   "信必可都保"
+  ],
+  "atc": "R03AK07",
+  "group": "inhaler",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "门冬胰岛素",
+  "aliases": [
+   "诺和锐",
+   "门冬胰岛素注射液"
+  ],
+  "atc": "A10AB05",
+  "group": "insulin",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "麝香保心丸",
+  "aliases": [
+   "麝香保心"
+  ],
+  "atc": "TCM",
+  "group": "tcm_only",
+  "ingredients": [],
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "甲钴胺",
+  "aliases": [
+   "弥可保",
+   "甲钴胺片"
+  ],
+  "atc": "B03BA01",
+  "group": "supplement",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "吲哚美辛",
+  "aliases": [
+   "消炎痛",
+   "吲哚美辛肠溶片"
+  ],
+  "atc": "M01AB01",
+  "group": "NSAID",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "格列喹酮",
+  "aliases": [
+   "糖适平"
+  ],
+  "atc": "A10BB08",
+  "group": "SU",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": false,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "曲美他嗪",
+  "aliases": [
+   "万爽力"
+  ],
+  "atc": "C01EB15",
+  "group": "antianginal",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "双嘧达莫",
+  "aliases": [
+   "潘生丁"
+  ],
+  "atc": "B01AC07",
+  "group": "antiplatelet",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "泼尼松",
+  "aliases": [
+   "强的松",
+   "强地松"
+  ],
+  "atc": "H02AB07",
+  "group": "corticosteroid",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "复方利血平氨苯蝶啶",
+  "aliases": [
+   "降压0号",
+   "降压零号",
+   "复方利血平"
+  ],
+  "atc": "C02LA",
+  "group": "central_alpha",
+  "ingredients": [
+   "利血平",
+   "氨苯蝶啶",
+   "氢氯噻嗪",
+   "硫酸双肼屈嗪"
+  ],
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "辛伐他汀",
+  "aliases": [
+   "舒降之"
+  ],
+  "atc": "C10AA01",
+  "group": "statin",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "氯雷他定",
+  "aliases": [
+   "开瑞坦"
+  ],
+  "atc": "R06AX13",
+  "group": "antihistamine2",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "西替利嗪",
+  "aliases": [
+   "仙特明"
+  ],
+  "atc": "R06AE07",
+  "group": "antihistamine2",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "氟西汀",
+  "aliases": [
+   "百忧解"
+  ],
+  "atc": "N06AB03",
+  "group": "SSRI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "甘油",
+  "aliases": [
+   "开塞露",
+   "甘油灌肠剂"
+  ],
+  "atc": "A06AG04",
+  "group": "laxative",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "舒洛地特",
+  "aliases": [
+   "伟素"
+  ],
+  "atc": "B01AX",
+  "group": "anticoagulant",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "地尔硫䓬",
+  "aliases": [
+   "合心爽",
+   "恬尔心"
+  ],
+  "atc": "C08DB01",
+  "group": "CCB-NDHP",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "维拉帕米",
+  "aliases": [
+   "异搏定"
+  ],
+  "atc": "C08DA01",
+  "group": "CCB-NDHP",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "卡托普利",
+  "aliases": [
+   "开博通"
+  ],
+  "atc": "C09AA01",
+  "group": "ACEI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "奥美沙坦",
+  "aliases": [
+   "傲坦"
+  ],
+  "atc": "C09CA08",
+  "group": "ARB",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "多沙唑嗪",
+  "aliases": [
+   "可多华"
+  ],
+  "atc": "C02CA04",
+  "group": "alpha1",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "坦索罗辛",
+  "aliases": [
+   "哈乐"
+  ],
+  "atc": "G04CA02",
+  "group": "alpha1_blocker",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "非那雄胺",
+  "aliases": [
+   "保列治"
+  ],
+  "atc": "G04CB01",
+  "group": "5ARI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "米拉贝隆",
+  "aliases": [
+   "贝坦利"
+  ],
+  "atc": "G04BD12",
+  "group": "beta3",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "利格列汀",
+  "aliases": [
+   "欧唐宁"
+  ],
+  "atc": "A10BH02",
+  "group": "DPP4",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "恩格列净",
+  "aliases": [
+   "欧唐静"
+  ],
+  "atc": "A10BK03",
+  "group": "SGLT2",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "瑞格列奈",
+  "aliases": [
+   "诺和龙"
+  ],
+  "atc": "A10BX02",
+  "group": "meglitinide",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": false,
+  "cyp": "CYP2C8"
+ },
+ {
+  "generic": "那格列奈",
+  "aliases": [
+   "唐力"
+  ],
+  "atc": "A10BX03",
+  "group": "meglitinide",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": false,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "依折麦布",
+  "aliases": [
+   "益适纯"
+  ],
+  "atc": "C10AX09",
+  "group": "cholesterol_absorption",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "替格瑞洛",
+  "aliases": [
+   "倍林达"
+  ],
+  "atc": "B01AC24",
+  "group": "antiplatelet",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "阿哌沙班",
+  "aliases": [
+   "艾乐妥"
+  ],
+  "atc": "B01AF02",
+  "group": "DOAC",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "艾多沙班",
+  "aliases": [
+   "里先安"
+  ],
+  "atc": "B01AF03",
+  "group": "DOAC",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "铝碳酸镁",
+  "aliases": [
+   "达喜"
+  ],
+  "atc": "A02AD04",
+  "group": "antacid",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "莫沙必利",
+  "aliases": [
+   "加斯清"
+  ],
+  "atc": "A03FA05",
+  "group": "prokinetic",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "伊托必利",
+  "aliases": [
+   "为力苏"
+  ],
+  "atc": "A03FA04",
+  "group": "prokinetic",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "聚乙二醇4000",
+  "aliases": [
+   "福松",
+   "聚乙二醇"
+  ],
+  "atc": "A06AD15",
+  "group": "laxative",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "左西替利嗪",
+  "aliases": [
+   "优泽"
+  ],
+  "atc": "R06AE09",
+  "group": "antihistamine2",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "孟鲁司特",
+  "aliases": [
+   "顺尔宁"
+  ],
+  "atc": "R03DC03",
+  "group": "leukotriene",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C8"
+ },
+ {
+  "generic": "氨溴索",
+  "aliases": [
+   "沐舒坦"
+  ],
+  "atc": "R05CB06",
+  "group": "mucolytic",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "沙丁胺醇",
+  "aliases": [
+   "万托林"
+  ],
+  "atc": "R03AC02",
+  "group": "SABA",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "噻托溴铵",
+  "aliases": [
+   "思力华"
+  ],
+  "atc": "R03BB04",
+  "group": "LAMA",
+  "acb": 1,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "布地奈德",
+  "aliases": [
+   "普米克"
+  ],
+  "atc": "R03BA02",
+  "group": "ICS",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "甲泼尼龙",
+  "aliases": [
+   "美卓乐"
+  ],
+  "atc": "H02AB04",
+  "group": "corticosteroid",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "度洛西汀",
+  "aliases": [
+   "欣百达"
+  ],
+  "atc": "N06AX21",
+  "group": "SNRI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "文拉法辛",
+  "aliases": [
+   "怡诺思"
+  ],
+  "atc": "N06AX16",
+  "group": "SNRI",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "美金刚",
+  "aliases": [
+   "易倍申"
+  ],
+  "atc": "N06DX01",
+  "group": "NMDA",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "卡巴拉汀",
+  "aliases": [
+   "艾斯能"
+  ],
+  "atc": "N06DA03",
+  "group": "cholinesterase_inhibitor",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "依帕司他",
+  "aliases": [
+   "唐林"
+  ],
+  "atc": "A10XA01",
+  "group": "aldose_reductase",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "奥司他韦",
+  "aliases": [
+   "达菲",
+   "磷酸奥司他韦",
+   "磷酸奥司他韦胶囊"
+  ],
+  "atc": "J05AH02",
+  "group": "antiviral",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ }
+]

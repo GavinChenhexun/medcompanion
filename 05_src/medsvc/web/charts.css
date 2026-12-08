@@ -1,0 +1,188 @@
+/* 药相安 · 指标趋势图与全局记忆导图
+   只加不改：team.css 里跟图表/导图无关的规则一行没碰，动画同事那边不会被我覆盖。
+   柱子与连线全部是内联 SVG + 普通 div，没有图片、没有 canvas、没有外部图表库。
+   颜色放在变量里，所以暗色模式换的是变量，图不用重画。 */
+
+/* ---------------------------------------------------------------- 变量 */
+:root{
+  /* 柱状图 */
+  --bc-axis:#C8BCA6; --bc-grid:#E7EFEC;
+  --bc-tick:#8497A0; --bc-xlab:#5B6B72; --bc-xsub:#94A9A3;
+  --bc-val:#8A6235;
+  --bc-sbp:#DC2626; --bc-dbp:#0E7490; --bc-wt:#0F766E;
+  --bc-card:#FFFFFF; --bc-card-line:#E4EAEA;
+  --bc-empty-bg:#F8FBFB; --bc-empty-line:#D3E0DC;
+
+  /* 导图：中心 */
+  --mr-root-bg:#0F766E; --mr-root-tx:#FFFFFF; --mr-root-sub:#CFE9E3;
+  /* 导图：五条分支（c0..c4），亮色是高饱和描边 + 浅底 */
+  --mr0:#C2410C; --mr0-bg:#FDF1E9; --mr0-tx:#9A3412;
+  --mr1:#0E7490; --mr1-bg:#EAF7FA; --mr1-tx:#155E75;
+  --mr2:#15803D; --mr2-bg:#ECF8EF; --mr2-tx:#166534;
+  --mr3:#7C3AED; --mr3-bg:#F3EEFE; --mr3-tx:#5B21B6;
+  --mr4:#DB2777; --mr4-bg:#FDF0F6; --mr4-tx:#9D174D;
+}
+
+html.dark{
+  --bc-axis:#46505C; --bc-grid:#232C36;
+  --bc-tick:#A3B1BD; --bc-xlab:#C9D1D9; --bc-xsub:#8B949E;
+  --bc-val:#F0C97A;
+  --bc-sbp:#F87171; --bc-dbp:#38BDF8; --bc-wt:#34D399;
+  --bc-card:transparent; --bc-card-line:#30363D;
+  --bc-empty-bg:#11171E; --bc-empty-line:#30363D;
+
+  --mr-root-bg:#238636; --mr-root-tx:#FFFFFF; --mr-root-sub:#D6F5DC;
+  --mr0:#FB923C; --mr0-bg:rgba(251,146,60,.16); --mr0-tx:#FDBA74;
+  --mr1:#38BDF8; --mr1-bg:rgba(56,189,248,.16); --mr1-tx:#7DD3FC;
+  --mr2:#4ADE80; --mr2-bg:rgba(74,222,128,.15); --mr2-tx:#86EFAC;
+  --mr3:#A78BFA; --mr3-bg:rgba(167,139,250,.18); --mr3-tx:#C4B5FD;
+  --mr4:#F472B6; --mr4-bg:rgba(244,114,182,.16); --mr4-tx:#F9A8D4;
+}
+
+/* ---------------------------------------------------------------- 柱状图 */
+.bc-card{
+  background:var(--bc-card); border:1px solid var(--bc-card-line); border-radius:14px;
+  padding:12px 14px 10px; margin:2px 0 0;
+}
+.bc-card-hd{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:2px}
+.bc-card-hd b{font-size:12.5px;color:var(--ink-2);font-weight:600}
+.bc-card-hd span{font-size:11px;color:var(--muted)}
+
+.bc-host{position:relative;width:100%}
+.bc-host:empty{min-height:120px}
+
+.bc-svg{display:block;max-width:100%;height:auto;overflow:visible;stroke:none;font-family:var(--sans)}
+.bc-svg text{stroke:none;font-family:var(--sans);font-variant-numeric:tabular-nums}
+.bc-svg rect{stroke:none}
+
+.bc-axis{stroke:var(--bc-axis);stroke-width:1.4;stroke-linecap:butt}
+.bc-grid{stroke:var(--bc-grid);stroke-width:1;stroke-linecap:butt}
+
+.bc-tick{fill:var(--bc-tick);font-size:10px}
+.bc-xlab{fill:var(--bc-xlab);font-size:10px}
+.bc-xsub{fill:var(--bc-xsub);font-size:9px}
+.bc-val{fill:var(--bc-val);font-size:9.5px;font-weight:600}
+
+/* 系列色：同一个类同时给柱子和柱顶数字上色，所以顺序要放在 .bc-val 后面 */
+.bc-bar{transition:opacity .12s}
+.bc-sbp{fill:var(--bc-sbp)}
+.bc-dbp{fill:var(--bc-dbp)}
+.bc-wt{fill:var(--bc-wt)}
+.bc-svg .bc-bar:hover{opacity:.82}
+
+.bc-legend{
+  display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;
+  font-size:11.5px;color:var(--muted);
+}
+.bc-legend span{display:inline-flex;align-items:center;gap:6px}
+.bc-legend i{width:10px;height:10px;border-radius:3px;display:inline-block;flex:none}
+.bc-legend i.bc-sbp{background:var(--bc-sbp)}
+.bc-legend i.bc-dbp{background:var(--bc-dbp)}
+.bc-legend i.bc-wt{background:var(--bc-wt)}
+
+.bc-note{font-size:11px;color:var(--muted);margin-top:7px;line-height:1.5}
+
+.bc-empty{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+  min-height:150px;padding:16px;text-align:center;
+  background:var(--bc-empty-bg);border:1px dashed var(--bc-empty-line);border-radius:14px;
+  color:var(--muted);font-size:12.5px;
+}
+.bc-empty b{font-size:13px;color:var(--ink-2);font-weight:600}
+.bc-empty span{font-size:11.5px}
+
+/* 关怀模式：整体已经被 zoom 放大，这里只把轴上的小字再抬一档 */
+html.care .bc-tick,html.care .bc-xlab{font-size:11px}
+html.care .bc-xsub{font-size:9.5px}
+html.care .bc-val{font-size:10.5px}
+html.care .bc-note,html.care .bc-legend{font-size:12.5px}
+
+/* 日/周/月：暗色下 team.css 给的选中底色和面板几乎一个色，等于看不出选中 */
+html.dark .trend-tabs{background:#0D1117}
+html.dark .trend-tabs button{color:#8B949E}
+html.dark .trend-tabs button.on{background:#2A323C;color:#7EE787;box-shadow:none}
+
+/* ---------------------------------------------------------------- 记忆导图 */
+.mrad{
+  position:relative;width:100%;margin:8px 0 2px;
+  overflow-x:auto;overflow-y:hidden;
+  -webkit-overflow-scrolling:touch;
+}
+.mrad-stage{position:relative;margin:0 auto}
+
+.mrad-lines{
+  position:absolute;left:0;top:0;pointer-events:none;overflow:visible;
+  fill:none;stroke:none;
+}
+.mrad-l{fill:none;stroke-width:1.6;stroke-opacity:.55;stroke-linecap:round}
+.mrad-l.lv2{stroke-width:1.2;stroke-opacity:.42;stroke-dasharray:3.5 3.5}
+.mrad-l.c0{stroke:var(--mr0)} .mrad-l.c1{stroke:var(--mr1)} .mrad-l.c2{stroke:var(--mr2)}
+.mrad-l.c3{stroke:var(--mr3)} .mrad-l.c4{stroke:var(--mr4)}
+
+.mrad-node{
+  position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  border-radius:50%;text-align:center;cursor:pointer;overflow:hidden;
+  line-height:1.22;padding:0 8px;
+  transition:transform .14s ease, box-shadow .14s ease, border-color .14s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.mrad-node b{font-weight:600;letter-spacing:0}
+.mrad-node i{font-style:normal;font-size:9.5px;opacity:.85;margin-top:2px}
+
+.mrad-node.root{
+  background:var(--mr-root-bg);color:var(--mr-root-tx);
+  box-shadow:0 8px 22px rgba(15,118,110,.26);
+  z-index:3;
+}
+.mrad-node.root b{font-size:12.5px}
+.mrad-node.root i{color:var(--mr-root-sub);font-size:9.5px}
+
+.mrad-node.branch{
+  background:var(--cbg);border:1.6px solid var(--c);color:var(--ct);
+  box-shadow:0 3px 10px rgba(15,23,42,.07);
+  z-index:2;padding:0 10px;
+}
+.mrad-node.branch b{font-size:12px}
+.mrad-node.branch i{font-size:9.5px;opacity:.78}
+.mrad-node.branch:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(15,23,42,.14)}
+.mrad-node.branch.on,.mrad-node.root.on{box-shadow:0 0 0 3px var(--c,var(--brand)) inset,0 6px 16px rgba(15,23,42,.16)}
+
+.mrad-node.sub{
+  background:var(--cbg);border:1px solid var(--c);color:var(--ct);
+  opacity:.94;
+}
+.mrad-node.sub:hover{transform:translateY(-1px);opacity:1}
+.mrad-node.sub span{display:block;font-size:11px;line-height:1.3;width:100%}
+.mrad-node.sub.on{border-width:2px;opacity:1;box-shadow:0 0 0 2px var(--c) inset}
+
+.mrad-node.c0{--c:var(--mr0);--cbg:var(--mr0-bg);--ct:var(--mr0-tx)}
+.mrad-node.c1{--c:var(--mr1);--cbg:var(--mr1-bg);--ct:var(--mr1-tx)}
+.mrad-node.c2{--c:var(--mr2);--cbg:var(--mr2-bg);--ct:var(--mr2-tx)}
+.mrad-node.c3{--c:var(--mr3);--cbg:var(--mr3-bg);--ct:var(--mr3-tx)}
+.mrad-node.c4{--c:var(--mr4);--cbg:var(--mr4-bg);--ct:var(--mr4-tx)}
+
+/* 详情列表：不再自己套一层滚动，整张弹层滚，底下不会出现半行被切 */
+.modal-bd .mm-detail{max-height:none;overflow:visible}
+.mm-detail .mrow{word-break:break-word}
+
+/* 圆变小了字号也得降一档，不然字会顶到圆外面去 */
+.mrad.is-narrow .mrad-node.root b{font-size:11px}
+.mrad.is-narrow .mrad-node.root i{font-size:9px}
+.mrad.is-narrow .mrad-node.branch b{font-size:10.5px}
+.mrad.is-narrow .mrad-node.branch i{font-size:9px}
+.mrad.is-narrow .mrad-node.sub span{font-size:9.5px;line-height:1.25}
+/* 手机宽度那一档：圆只有 64px，字号再降，内边距也收 */
+.mrad.is-tiny .mrad-node{padding:0 4px}
+.mrad.is-tiny .mrad-node.root b{font-size:11px}
+.mrad.is-tiny .mrad-node.root i{font-size:8.5px}
+.mrad.is-tiny .mrad-node.branch{padding:0 5px}
+.mrad.is-tiny .mrad-node.branch b{font-size:9.5px}
+.mrad.is-tiny .mrad-node.branch i{font-size:8px}
+.mrad.is-tiny .mrad-node.sub span{font-size:8.5px;line-height:1.2}
+
+/* ---------------------------------------------------------------- 窄屏 */
+@media (max-width:600px){
+  .bc-card{padding:10px 10px 8px;border-radius:12px}
+  .bc-card-hd b{font-size:12px}
+  .bc-legend{font-size:11px;gap:3px 12px}
+}

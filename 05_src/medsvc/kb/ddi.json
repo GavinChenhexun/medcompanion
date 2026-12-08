@@ -1,0 +1,978 @@
+[
+ {
+  "a": "华法林",
+  "b": "胺碘酮",
+  "severity": "major",
+  "mechanism": "胺碘酮抑制 CYP2C9/3A4，使华法林代谢减慢，INR 显著升高",
+  "handling": "联用初期密切监测 INR，必要时下调华法林剂量 25%-50%",
+  "evidence_ref": "DDInter 2.0; 华法林说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "阿司匹林",
+  "severity": "major",
+  "mechanism": "抗凝与抗血小板作用叠加，消化道出血风险显著增加",
+  "handling": "仅在明确指征（机械瓣、近期支架）下联用，评估加用胃黏膜保护",
+  "evidence_ref": "DDInter 2.0; STOPP/START v3"
+ },
+ {
+  "a": "华法林",
+  "b": "NSAID",
+  "severity": "major",
+  "mechanism": "NSAIDs 抑制血小板并损伤胃黏膜，与抗凝叠加出血风险",
+  "handling": "避免联用；必须镇痛时优先对乙酰氨基酚",
+  "evidence_ref": "DDInter 2.0; AGS Beers Criteria 2023"
+ },
+ {
+  "a": "华法林",
+  "b": "复方甘草片",
+  "severity": "moderate",
+  "mechanism": "甘草酸致低钾与体液潴留，可能影响抗凝稳定性与电解质",
+  "handling": "避免长期使用，监测血钾与 INR",
+  "evidence_ref": "说明书; 中国老年人潜在不适当用药判断标准"
+ },
+ {
+  "a": "氯吡格雷",
+  "b": "奥美拉唑",
+  "severity": "major",
+  "mechanism": "奥美拉唑抑制 CYP2C19，减少氯吡格雷活性代谢物生成，抗血小板作用减弱",
+  "handling": "改用泮托拉唑或雷贝拉唑等对 CYP2C19 影响较小的 PPI",
+  "evidence_ref": "DDInter 2.0; 氯吡格雷说明书"
+ },
+ {
+  "a": "氯吡格雷",
+  "b": "埃索美拉唑",
+  "severity": "major",
+  "mechanism": "抑制 CYP2C19，可能降低氯吡格雷抗血小板效果",
+  "handling": "建议换用泮托拉唑，或在医师评估后调整",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "地高辛",
+  "b": "胺碘酮",
+  "severity": "major",
+  "mechanism": "胺碘酮抑制 P-糖蛋白，地高辛血药浓度升高约 70%-100%",
+  "handling": "地高辛剂量减半并监测血药浓度与心率",
+  "evidence_ref": "DDInter 2.0; 地高辛说明书"
+ },
+ {
+  "a": "地高辛",
+  "b": "呋塞米",
+  "severity": "major",
+  "mechanism": "袢利尿剂致低钾、低镁，增加地高辛中毒与心律失常风险",
+  "handling": "监测血钾（目标 4.0-5.0 mmol/L）与心电图",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "地高辛",
+  "b": "氢氯噻嗪",
+  "severity": "moderate",
+  "mechanism": "噻嗪类致低钾，增加地高辛毒性风险",
+  "handling": "定期监测电解质",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "地高辛",
+  "b": "螺内酯",
+  "severity": "moderate",
+  "mechanism": "螺内酯可升高地高辛血药浓度并干扰部分免疫测定",
+  "handling": "监测血药浓度与血钾",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "螺内酯",
+  "b": "ACEI",
+  "severity": "major",
+  "mechanism": "保钾利尿剂与 ACEI 叠加，高钾血症风险",
+  "handling": "联用后 1-2 周复查血钾与肌酐",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "螺内酯",
+  "b": "ARB",
+  "severity": "major",
+  "mechanism": "保钾利尿剂与 ARB 叠加，高钾血症风险",
+  "handling": "联用后复查血钾与肌酐",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "ACEI",
+  "b": "NSAID",
+  "severity": "major",
+  "mechanism": "NSAIDs 收缩入球小动脉，削弱 ACEI 降压效果并增加急性肾损伤风险",
+  "handling": "避免长期联用，监测肌酐与血压",
+  "evidence_ref": "DDInter 2.0; STOPP/START v3"
+ },
+ {
+  "a": "ARB",
+  "b": "NSAID",
+  "severity": "major",
+  "mechanism": "NSAIDs 削弱 ARB 疗效并增加肾损伤风险",
+  "handling": "避免长期联用，监测肾功能",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "阿托伐他汀",
+  "b": "胺碘酮",
+  "severity": "moderate",
+  "mechanism": "胺碘酮抑制 CYP3A4，他汀暴露增加，肌病风险升高",
+  "handling": "限制他汀剂量，出现肌痛时查肌酸激酶",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "舍曲林",
+  "b": "曲马多",
+  "severity": "major",
+  "mechanism": "5-HT 能作用叠加，5-羟色胺综合征与癫痫阈值降低",
+  "handling": "避免联用或减量并密切观察",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "舍曲林",
+  "b": "NSAID",
+  "severity": "major",
+  "mechanism": "SSRI 抑制血小板 5-HT 摄取，与 NSAIDs 叠加消化道出血风险",
+  "handling": "避免联用，必要时加用 PPI",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "帕罗西汀",
+  "b": "NSAID",
+  "severity": "major",
+  "mechanism": "SSRI 与 NSAIDs 叠加出血风险",
+  "handling": "避免联用或加用胃黏膜保护",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "曲马多",
+  "b": "BZD",
+  "severity": "major",
+  "mechanism": "中枢抑制叠加，呼吸抑制、过度镇静与跌倒风险",
+  "handling": "避免联用；必须联用时减量并监测呼吸",
+  "evidence_ref": "DDInter 2.0; AGS Beers Criteria 2023"
+ },
+ {
+  "a": "opioid",
+  "b": "BZD",
+  "severity": "major",
+  "mechanism": "阿片与苯二氮䓬类叠加，呼吸抑制与死亡风险显著增加",
+  "handling": "避免联用；如必须，使用最低有效剂量并监测",
+  "evidence_ref": "DDInter 2.0; AGS Beers Criteria 2023"
+ },
+ {
+  "a": "茶碱",
+  "b": "复方甲氧那明",
+  "severity": "major",
+  "mechanism": "复方甲氧那明含氨茶碱，与茶碱叠加致中毒（恶心、心悸、惊厥）",
+  "handling": "避免重复使用含茶碱制剂",
+  "evidence_ref": "说明书"
+ },
+ {
+  "a": "茶碱",
+  "b": "复方甘草片",
+  "severity": "moderate",
+  "mechanism": "甘草致低钾，与茶碱联用增加心律失常风险",
+  "handling": "监测血钾",
+  "evidence_ref": "说明书"
+ },
+ {
+  "a": "胰岛素",
+  "b": "SU",
+  "severity": "major",
+  "mechanism": "两类降糖药叠加，低血糖风险显著增加，老年人尤甚",
+  "handling": "简化方案，放宽血糖目标，加强血糖监测",
+  "evidence_ref": "DDInter 2.0; AGS Beers Criteria 2023"
+ },
+ {
+  "a": "美托洛尔",
+  "b": "胺碘酮",
+  "severity": "major",
+  "mechanism": "负性传导与负性频率作用叠加，心动过缓与传导阻滞风险",
+  "handling": "监测心率与心电图",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "特拉唑嗪",
+  "b": "nitrate",
+  "severity": "major",
+  "mechanism": "α1 阻滞与硝酸酯类叠加，严重体位性低血压与晕厥",
+  "handling": "避免联用；如必须，错开服药时间并监测血压",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "左甲状腺素",
+  "b": "碳酸钙D3",
+  "severity": "moderate",
+  "mechanism": "钙剂影响左甲状腺素吸收，降低疗效",
+  "handling": "两药间隔至少 4 小时服用",
+  "evidence_ref": "说明书"
+ },
+ {
+  "a": "左甲状腺素",
+  "b": "PPI",
+  "severity": "moderate",
+  "mechanism": "胃酸减少影响左甲状腺素片剂溶出与吸收",
+  "handling": "监测 TSH，必要时调整剂量或换用液体剂型",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "别嘌醇",
+  "b": "甲氨蝶呤",
+  "severity": "major",
+  "mechanism": "别嘌醇减少甲氨蝶呤清除，骨髓抑制风险增加",
+  "handling": "避免联用或显著减量并监测血象",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "甲氨蝶呤",
+  "b": "NSAID",
+  "severity": "major",
+  "mechanism": "NSAIDs 减少甲氨蝶呤肾排泄，毒性增加",
+  "handling": "避免联用，尤其大剂量甲氨蝶呤",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "多潘立酮",
+  "b": "胺碘酮",
+  "severity": "major",
+  "mechanism": "QT 间期延长叠加，尖端扭转型室速风险",
+  "handling": "避免联用；必须时监测心电图",
+  "evidence_ref": "DDInter 2.0; 多潘立酮说明书"
+ },
+ {
+  "a": "索利那新",
+  "b": "anticholinergic",
+  "severity": "major",
+  "mechanism": "抗胆碱作用叠加（含其他泌尿抗胆碱药），加重认知损害、便秘与尿潴留",
+  "handling": "避免同类叠加，评估替代方案",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ },
+ {
+  "a": "氯苯那敏",
+  "b": "BZD",
+  "severity": "major",
+  "mechanism": "中枢抑制叠加，过度镇静与跌倒风险",
+  "handling": "避免联用",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "复方甲氧那明",
+  "b": "BZD",
+  "severity": "major",
+  "mechanism": "复方含氯苯那敏，与苯二氮䓬类叠加中枢抑制",
+  "handling": "避免联用，注意夜间跌倒风险",
+  "evidence_ref": "说明书; AGS Beers Criteria 2023"
+ },
+ {
+  "a": "可乐定",
+  "b": "BZD",
+  "severity": "moderate",
+  "mechanism": "镇静作用叠加，跌倒风险增加",
+  "handling": "避免联用或减量",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "阿米替林",
+  "b": "anticholinergic",
+  "severity": "major",
+  "mechanism": "抗胆碱负荷叠加，谵妄与尿潴留风险",
+  "handling": "避免叠加，评估替代",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ },
+ {
+  "a": "帕罗西汀",
+  "b": "华法林",
+  "severity": "moderate",
+  "mechanism": "血小板功能受影响，出血风险增加",
+  "handling": "监测 INR 与出血征象",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "利伐沙班",
+  "b": "NSAID",
+  "severity": "major",
+  "mechanism": "抗凝与抗血小板/黏膜损伤叠加，出血风险",
+  "handling": "避免联用；必须镇痛时选对乙酰氨基酚",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "利伐沙班",
+  "b": "胺碘酮",
+  "severity": "moderate",
+  "mechanism": "P-糖蛋白与 CYP3A4 抑制，利伐沙班暴露增加",
+  "handling": "评估剂量，监测出血征象",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "达比加群酯",
+  "b": "胺碘酮",
+  "severity": "moderate",
+  "mechanism": "P-糖蛋白抑制，达比加群血药浓度升高",
+  "handling": "肾功能不全时减量，监测出血",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "阿司匹林",
+  "b": "NSAID",
+  "severity": "major",
+  "mechanism": "NSAIDs 竞争性抑制 COX-1，削弱阿司匹林抗血小板作用并增加出血",
+  "handling": "避免联用；必须时错开服药时间并评估",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "阿司匹林",
+  "b": "氯吡格雷",
+  "severity": "moderate",
+  "mechanism": "双联抗血小板治疗，出血风险增加，需明确指征与疗程",
+  "handling": "确认支架术后疗程，超期评估降阶",
+  "evidence_ref": "STOPP/START v3"
+ },
+ {
+  "a": "格列美脲",
+  "b": "阿司匹林",
+  "severity": "moderate",
+  "mechanism": "水杨酸类可增强磺脲类降糖作用，低血糖风险增加",
+  "handling": "加强血糖监测",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "骨化三醇",
+  "b": "碳酸钙D3",
+  "severity": "moderate",
+  "mechanism": "维生素 D 活性形式与钙剂叠加，高钙血症风险",
+  "handling": "监测血钙与尿钙",
+  "evidence_ref": "说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "阿奇霉素",
+  "severity": "major",
+  "mechanism": "抗生素影响肠道菌群与 CYP 代谢，可升高 INR",
+  "handling": "联用期间加密监测 INR，注意出血征象",
+  "evidence_ref": "DDInter 2.0; 华法林说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "左氧氟沙星",
+  "severity": "major",
+  "mechanism": "氟喹诺酮抑制 CYP1A2/2C9，可显著升高 INR",
+  "handling": "联用期间监测 INR 与出血征象",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "地高辛",
+  "b": "克拉霉素",
+  "severity": "major",
+  "mechanism": "克拉霉素抑制 P-糖蛋白，地高辛血药浓度升高，易中毒",
+  "handling": "避免联用；必须时地高辛减量并监测血药浓度",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "茶碱",
+  "b": "左氧氟沙星",
+  "severity": "major",
+  "mechanism": "抑制 CYP1A2，茶碱清除下降，中毒风险升高",
+  "handling": "监测茶碱浓度，必要时减量",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "阿托伐他汀",
+  "b": "克拉霉素",
+  "severity": "major",
+  "mechanism": "强效 CYP3A4 抑制，他汀暴露显著升高，肌病/横纹肌溶解风险",
+  "handling": "联用期间暂停他汀或大幅减量，出现肌痛即查肌酸激酶",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "胺碘酮",
+  "b": "左氧氟沙星",
+  "severity": "major",
+  "mechanism": "QT 间期延长叠加，尖端扭转型室速风险",
+  "handling": "避免联用；必须时监测心电图与血钾",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "胺碘酮",
+  "b": "阿奇霉素",
+  "severity": "major",
+  "mechanism": "QT 间期延长叠加",
+  "handling": "避免联用；必须时监测心电图",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "加巴喷丁",
+  "b": "opioid",
+  "severity": "major",
+  "mechanism": "中枢抑制叠加，呼吸抑制与过度镇静风险",
+  "handling": "避免联用或减量，监测呼吸与意识",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "普瑞巴林",
+  "b": "BZD",
+  "severity": "major",
+  "mechanism": "中枢抑制叠加，过度镇静与跌倒风险",
+  "handling": "避免联用或减量",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "曲唑酮",
+  "b": "SSRI",
+  "severity": "major",
+  "mechanism": "5-HT 能作用叠加，5-羟色胺综合征风险",
+  "handling": "避免联用或严格监测",
+  "evidence_ref": "DDInter 2.0"
+ },
+ {
+  "a": "华法林",
+  "b": "甲硝唑",
+  "severity": "major",
+  "mechanism": "甲硝唑抑制 CYP2C9，使华法林代谢减慢、INR 升高",
+  "handling": "联用期间监测 INR，必要时下调华法林剂量",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "氟康唑",
+  "severity": "major",
+  "mechanism": "氟康唑抑制 CYP2C9/3A4，华法林暴露增加",
+  "handling": "联用及停药后 1 周内监测 INR",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "磺胺甲噁唑",
+  "severity": "major",
+  "mechanism": "磺胺甲噁唑抑制 CYP2C9 并置换蛋白结合，游离华法林升高",
+  "handling": "监测 INR，警惕牙龈出血、黑便",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "利福平",
+  "severity": "major",
+  "mechanism": "利福平诱导 CYP2C9/3A4，华法林代谢加快、INR 下降",
+  "handling": "联用及停用利福平后均需监测 INR 并调整剂量",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "莫西沙星",
+  "severity": "major",
+  "mechanism": "氟喹诺酮可抑制华法林代谢并影响肠道维生素 K 合成",
+  "handling": "联用期间复查 INR，注意出血征象",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "克拉霉素",
+  "severity": "major",
+  "mechanism": "大环内酯类抑制华法林代谢，抗凝作用增强",
+  "handling": "监测 INR，必要时减量",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "环丙沙星",
+  "severity": "major",
+  "mechanism": "环丙沙星抑制 CYP1A2/2C9，华法林作用增强",
+  "handling": "联用 3-5 天内复查 INR",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "辛伐他汀",
+  "b": "克拉霉素",
+  "severity": "contraindicated",
+  "mechanism": "克拉霉素强效抑制 CYP3A4，辛伐他汀暴露显著升高，横纹肌溶解风险增加",
+  "handling": "避免联用；需抗感染时换用不抑制 CYP3A4 的抗菌药",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "辛伐他汀",
+  "b": "伊曲康唑",
+  "severity": "contraindicated",
+  "mechanism": "伊曲康唑强效抑制 CYP3A4，辛伐他汀血药浓度大幅升高",
+  "handling": "避免联用，或暂停他汀",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "辛伐他汀",
+  "b": "地尔硫䓬",
+  "severity": "major",
+  "mechanism": "地尔硫䓬抑制 CYP3A4，辛伐他汀暴露增加",
+  "handling": "联用时辛伐他汀不超过 10mg/日并观察肌痛",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "辛伐他汀",
+  "b": "胺碘酮",
+  "severity": "major",
+  "mechanism": "胺碘酮抑制 CYP3A4，他汀肌毒性风险增加",
+  "handling": "限制辛伐他汀剂量，监测肌酸激酶与肌痛",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "胺碘酮",
+  "b": "莫西沙星",
+  "severity": "major",
+  "mechanism": "两药均延长 QT 间期，叠加尖端扭转型室速风险",
+  "handling": "避免联用；必须联用时监测心电图与血钾",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "胺碘酮",
+  "b": "索他洛尔",
+  "severity": "major",
+  "mechanism": "两药均延长动作电位时程，QT 叠加",
+  "handling": "避免联用，改用其他抗心律失常药",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "索他洛尔",
+  "b": "莫西沙星",
+  "severity": "major",
+  "mechanism": "索他洛尔与氟喹诺酮均延长 QT",
+  "handling": "避免联用；监测 QTc 与电解质",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "索他洛尔",
+  "b": "克拉霉素",
+  "severity": "major",
+  "mechanism": "克拉霉素延长 QT 并抑制 CYP3A4",
+  "handling": "避免联用，尤其老年人与低钾患者",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "索他洛尔",
+  "b": "氟康唑",
+  "severity": "major",
+  "mechanism": "氟康唑延长 QT 间期",
+  "handling": "避免联用；监测 QTc",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "氟康唑",
+  "b": "格列美脲",
+  "severity": "major",
+  "mechanism": "氟康唑抑制 CYP2C9，磺脲类降糖作用增强，低血糖风险升高",
+  "handling": "联用初期加强血糖监测，必要时减量",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "磺胺甲噁唑",
+  "b": "格列美脲",
+  "severity": "major",
+  "mechanism": "磺胺类可增强磺脲类降糖作用",
+  "handling": "监测血糖，警惕夜间低血糖",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "磺胺甲噁唑",
+  "b": "甲氨蝶呤",
+  "severity": "major",
+  "mechanism": "磺胺类竞争肾小管分泌并置换蛋白结合，甲氨蝶呤毒性增加",
+  "handling": "避免联用；必须联用时减量并监测血象",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "氯化钾",
+  "b": "依那普利",
+  "severity": "major",
+  "mechanism": "ACEI 减少钾排泄，与补钾药叠加致高钾",
+  "handling": "监测血钾与肾功能，避免常规联用补钾",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "氯化钾",
+  "b": "氯沙坦",
+  "severity": "major",
+  "mechanism": "ARB 减少钾排泄，补钾易致高钾血症",
+  "handling": "监测血钾，尤其是肾功能不全者",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "氯化钾",
+  "b": "螺内酯",
+  "severity": "major",
+  "mechanism": "保钾利尿剂与补钾药叠加，高钾风险显著",
+  "handling": "避免联用；必须联用时密切监测血钾",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "氯化钾",
+  "b": "甲氧苄啶",
+  "severity": "major",
+  "mechanism": "甲氧苄啶阻断远端肾小管排钾，与补钾药叠加致高钾",
+  "handling": "监测血钾，避免长期联用",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "利福平",
+  "b": "辛伐他汀",
+  "severity": "major",
+  "mechanism": "利福平诱导 CYP3A4，他汀疗效下降",
+  "handling": "联用期间监测血脂，必要时调整他汀",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "利福平",
+  "b": "胺碘酮",
+  "severity": "major",
+  "mechanism": "利福平诱导 CYP3A4，胺碘酮血药浓度下降",
+  "handling": "监测心律与胺碘酮疗效",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "莫西沙星",
+  "b": "格列美脲",
+  "severity": "moderate",
+  "mechanism": "氟喹诺酮可能引起血糖波动",
+  "handling": "联用期间加强血糖监测",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "环丙沙星",
+  "b": "格列美脲",
+  "severity": "moderate",
+  "mechanism": "氟喹诺酮可能引起低血糖或高血糖",
+  "handling": "监测血糖，出现心慌出汗及时处理",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "利福平",
+  "b": "格列美脲",
+  "severity": "moderate",
+  "mechanism": "利福平诱导肝药酶，磺脲类降糖作用下降",
+  "handling": "监测血糖，必要时调整降糖方案",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "伊曲康唑",
+  "severity": "major",
+  "mechanism": "伊曲康唑抑制 CYP3A4/2C9，华法林代谢减慢、INR 升高",
+  "handling": "联用期间监测 INR，警惕出血",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "奥美拉唑",
+  "severity": "moderate",
+  "mechanism": "奥美拉唑抑制 CYP2C19，可轻度增强华法林作用",
+  "handling": "联用初期复查 INR",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "氯吡格雷",
+  "severity": "moderate",
+  "mechanism": "抗凝与抗血小板叠加，出血风险增加",
+  "handling": "仅在明确指征下联用，监测出血征象",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "辛伐他汀",
+  "severity": "moderate",
+  "mechanism": "他汀可轻度影响华法林代谢，INR 可能波动",
+  "handling": "联用初期监测 INR",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "对乙酰氨基酚",
+  "severity": "moderate",
+  "mechanism": "长期较大剂量对乙酰氨基酚可增强华法林抗凝作用",
+  "handling": "避免长期大剂量，必要时监测 INR",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "阿奇霉素",
+  "b": "索他洛尔",
+  "severity": "major",
+  "mechanism": "QT 叠加，尤其低钾、心动过缓者风险高",
+  "handling": "避免联用",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "克拉霉素",
+  "b": "胺碘酮",
+  "severity": "major",
+  "mechanism": "两药均延长 QT，且克拉霉素抑制胺碘酮代谢",
+  "handling": "避免联用",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "左氧氟沙星",
+  "b": "索他洛尔",
+  "severity": "major",
+  "mechanism": "QT 间期叠加延长",
+  "handling": "避免联用",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "环丙沙星",
+  "b": "茶碱",
+  "severity": "major",
+  "mechanism": "环丙沙星抑制 CYP1A2，茶碱清除下降，易致中毒",
+  "handling": "监测茶碱浓度与心悸、恶心等表现",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "环丙沙星",
+  "b": "胺碘酮",
+  "severity": "major",
+  "mechanism": "氟喹诺酮延长 QT，与胺碘酮叠加",
+  "handling": "避免联用",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "伊曲康唑",
+  "b": "胺碘酮",
+  "severity": "major",
+  "mechanism": "伊曲康唑延长 QT 并抑制胺碘酮代谢",
+  "handling": "避免联用",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "伊曲康唑",
+  "b": "地高辛",
+  "severity": "major",
+  "mechanism": "伊曲康唑抑制 P-糖蛋白，地高辛浓度升高",
+  "handling": "监测地高辛浓度与心律",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "伊曲康唑",
+  "b": "阿托伐他汀",
+  "severity": "major",
+  "mechanism": "伊曲康唑抑制 CYP3A4，他汀暴露升高",
+  "handling": "联用时限用低剂量他汀并观察肌痛",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "氟康唑",
+  "b": "胺碘酮",
+  "severity": "major",
+  "mechanism": "氟康唑延长 QT，与胺碘酮叠加",
+  "handling": "避免联用；监测 QTc",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "氟康唑",
+  "b": "辛伐他汀",
+  "severity": "major",
+  "mechanism": "氟康唑抑制 CYP3A4/2C9，他汀肌毒性风险增加",
+  "handling": "联用时限用低剂量他汀",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "索他洛尔",
+  "b": "维拉帕米",
+  "severity": "major",
+  "mechanism": "负性频率与负性传导叠加，严重心动过缓/房室阻滞",
+  "handling": "避免联用",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "索他洛尔",
+  "b": "地尔硫䓬",
+  "severity": "major",
+  "mechanism": "负性变时与负性传导叠加",
+  "handling": "避免联用；监测心率",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "胺碘酮",
+  "b": "维拉帕米",
+  "severity": "major",
+  "mechanism": "窦房结抑制与房室传导抑制叠加",
+  "handling": "避免联用，尤其病态窦房结者",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "地高辛",
+  "b": "维拉帕米",
+  "severity": "major",
+  "mechanism": "维拉帕米抑制 P-糖蛋白并减慢心率",
+  "handling": "地高辛减量，监测心率与浓度",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "地高辛",
+  "b": "索他洛尔",
+  "severity": "moderate",
+  "mechanism": "心动过缓与传导抑制叠加",
+  "handling": "监测心率与心电图",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "辛伐他汀",
+  "b": "维拉帕米",
+  "severity": "major",
+  "mechanism": "维拉帕米抑制 CYP3A4，他汀暴露升高",
+  "handling": "辛伐他汀不超过 10mg/日",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "阿托伐他汀",
+  "b": "地尔硫䓬",
+  "severity": "major",
+  "mechanism": "地尔硫䓬抑制 CYP3A4",
+  "handling": "限用低剂量并观察肌痛",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "格列美脲",
+  "b": "克拉霉素",
+  "severity": "moderate",
+  "mechanism": "克拉霉素可增强磺脲类降糖作用",
+  "handling": "监测血糖，警惕低血糖",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "依那普利",
+  "b": "螺内酯",
+  "severity": "major",
+  "mechanism": "ACEI 与保钾利尿剂叠加，高钾血症风险",
+  "handling": "监测血钾与肾功能",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "氯沙坦",
+  "b": "螺内酯",
+  "severity": "major",
+  "mechanism": "ARB 与保钾利尿剂叠加，高钾风险",
+  "handling": "监测血钾与肾功能",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "磺胺甲噁唑",
+  "b": "依那普利",
+  "severity": "major",
+  "mechanism": "甲氧苄啶阻断肾小管排钾，与 ACEI 叠加致高钾",
+  "handling": "监测血钾，避免长期联用",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "磺胺甲噁唑",
+  "b": "氯沙坦",
+  "severity": "major",
+  "mechanism": "甲氧苄啶与 ARB 叠加致高钾",
+  "handling": "监测血钾",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "磺胺甲噁唑",
+  "b": "螺内酯",
+  "severity": "major",
+  "mechanism": "保钾作用叠加，高钾风险显著",
+  "handling": "避免联用或密切监测血钾",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "甲氨蝶呤",
+  "b": "阿司匹林",
+  "severity": "major",
+  "mechanism": "阿司匹林减少甲氨蝶呤肾排泄并置换蛋白结合",
+  "handling": "避免联用；监测血象与口腔溃疡",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "甲氨蝶呤",
+  "b": "布洛芬",
+  "severity": "major",
+  "mechanism": "NSAIDs 减少甲氨蝶呤排泄，骨髓抑制风险",
+  "handling": "避免联用",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "甲氨蝶呤",
+  "b": "奥美拉唑",
+  "severity": "moderate",
+  "mechanism": "PPI 可延缓甲氨蝶呤清除",
+  "handling": "监测血象，必要时减量",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "利福平",
+  "b": "奥美拉唑",
+  "severity": "moderate",
+  "mechanism": "利福平诱导代谢，奥美拉唑抑酸效果下降",
+  "handling": "必要时增加 PPI 剂量",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "利福平",
+  "b": "维拉帕米",
+  "severity": "moderate",
+  "mechanism": "利福平诱导 CYP3A4，维拉帕米浓度下降",
+  "handling": "监测心率与血压",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "利福平",
+  "b": "地高辛",
+  "severity": "moderate",
+  "mechanism": "利福平诱导 P-糖蛋白，地高辛吸收下降",
+  "handling": "监测地高辛疗效与浓度",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "甲硝唑",
+  "b": "茶碱",
+  "severity": "moderate",
+  "mechanism": "甲硝唑抑制 CYP1A2，茶碱清除下降",
+  "handling": "监测茶碱浓度与恶心、心悸",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "塞来昔布",
+  "severity": "major",
+  "mechanism": "NSAID 抑制血小板并抑制 CYP2C9，出血风险叠加",
+  "handling": "避免联用；必要时短期最低剂量并监测 INR",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "双氯芬酸",
+  "severity": "major",
+  "mechanism": "NSAID 损伤胃黏膜并增强华法林作用",
+  "handling": "避免联用；监测出血征象与 INR",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "华法林",
+  "b": "吲哚美辛",
+  "severity": "major",
+  "mechanism": "强效 NSAID，消化道出血与抗凝叠加",
+  "handling": "避免联用",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "利福平",
+  "b": "茶碱",
+  "severity": "moderate",
+  "mechanism": "利福平诱导 CYP1A2，茶碱清除增加、疗效下降",
+  "handling": "监测茶碱浓度，必要时加量",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "氯吡格雷",
+  "b": "兰索拉唑",
+  "severity": "major",
+  "mechanism": "兰索拉唑抑制 CYP2C19，氯吡格雷活化减少",
+  "handling": "换用泮托拉唑或雷贝拉唑",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ },
+ {
+  "a": "甲氨蝶呤",
+  "b": "塞来昔布",
+  "severity": "major",
+  "mechanism": "NSAID 减少甲氨蝶呤肾排泄",
+  "handling": "避免联用；监测血象",
+  "evidence_ref": "DDInter 2.0; 药品说明书"
+ }
+]

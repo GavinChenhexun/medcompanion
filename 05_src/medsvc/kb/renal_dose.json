@@ -1,0 +1,212 @@
+[
+ {
+  "generic": "二甲双胍",
+  "rules": [
+   {
+    "egfr_lt": 30,
+    "level": "禁用",
+    "action": "eGFR < 30 时禁用，改用其他降糖方案"
+   },
+   {
+    "egfr_lt": 45,
+    "level": "减量",
+    "action": "eGFR 30-44 时减量并慎用，监测肾功能"
+   }
+  ]
+ },
+ {
+  "generic": "格列美脲",
+  "rules": [
+   {
+    "egfr_lt": 30,
+    "level": "避免",
+    "action": "eGFR < 30 时避免使用，低血糖风险高"
+   },
+   {
+    "egfr_lt": 45,
+    "level": "慎用",
+    "action": "eGFR 30-44 时起始剂量需下调并加强血糖监测"
+   }
+  ]
+ },
+ {
+  "generic": "格列齐特",
+  "rules": [
+   {
+    "egfr_lt": 30,
+    "level": "避免",
+    "action": "eGFR < 30 时避免使用"
+   }
+  ]
+ },
+ {
+  "generic": "西格列汀",
+  "rules": [
+   {
+    "egfr_lt": 30,
+    "level": "减量",
+    "action": "eGFR < 30 时减为 25 mg/d"
+   },
+   {
+    "egfr_lt": 45,
+    "level": "减量",
+    "action": "eGFR 30-44 时减为 50 mg/d"
+   }
+  ]
+ },
+ {
+  "generic": "达格列净",
+  "rules": [
+   {
+    "egfr_lt": 25,
+    "level": "避免",
+    "action": "eGFR < 25 时不建议起始使用"
+   }
+  ]
+ },
+ {
+  "generic": "利伐沙班",
+  "rules": [
+   {
+    "egfr_lt": 15,
+    "level": "避免",
+    "action": "CrCl < 15 时避免使用"
+   },
+   {
+    "egfr_lt": 50,
+    "level": "减量",
+    "action": "房颤患者 CrCl 15-49 时减为 15 mg qd，并评估出血风险"
+   }
+  ]
+ },
+ {
+  "generic": "达比加群酯",
+  "rules": [
+   {
+    "egfr_lt": 30,
+    "level": "避免",
+    "action": "CrCl < 30 时避免使用"
+   },
+   {
+    "egfr_lt": 50,
+    "level": "减量",
+    "action": "CrCl 30-49 时考虑减为 110 mg bid"
+   }
+  ]
+ },
+ {
+  "generic": "别嘌醇",
+  "rules": [
+   {
+    "egfr_lt": 15,
+    "level": "避免",
+    "action": "eGFR < 15 时避免使用"
+   },
+   {
+    "egfr_lt": 60,
+    "level": "减量",
+    "action": "eGFR < 60 时从 50-100 mg/d 起始，按尿酸与耐受性滴定"
+   }
+  ]
+ },
+ {
+  "generic": "甲氨蝶呤",
+  "rules": [
+   {
+    "egfr_lt": 30,
+    "level": "避免",
+    "action": "CrCl < 30 时避免使用，蓄积毒性显著"
+   }
+  ]
+ },
+ {
+  "generic": "地高辛",
+  "rules": [
+   {
+    "egfr_lt": 50,
+    "level": "减量",
+    "action": "CrCl < 50 即应减量或延长给药间隔，并监测血药浓度与血钾"
+   }
+  ]
+ },
+ {
+  "generic": "法莫替丁",
+  "rules": [
+   {
+    "egfr_lt": 50,
+    "level": "减量",
+    "action": "CrCl < 50 时减量或延长给药间隔"
+   }
+  ]
+ },
+ {
+  "generic": "索利那新",
+  "rules": [
+   {
+    "egfr_lt": 30,
+    "level": "减量",
+    "action": "eGFR < 30 时剂量不超过 5 mg/d"
+   }
+  ]
+ },
+ {
+  "generic": "瑞舒伐他汀",
+  "rules": [
+   {
+    "egfr_lt": 30,
+    "level": "减量",
+    "action": "eGFR < 30 时起始剂量不超过 5 mg"
+   }
+  ]
+ },
+ {
+  "generic": "阿仑膦酸钠",
+  "rules": [
+   {
+    "egfr_lt": 35,
+    "level": "避免",
+    "action": "CrCl < 35 时避免使用"
+   }
+  ]
+ },
+ {
+  "generic": "螺内酯",
+  "rules": [
+   {
+    "egfr_lt": 30,
+    "level": "避免",
+    "action": "eGFR < 30 时避免使用，高钾血症风险显著升高"
+   }
+  ]
+ },
+ {
+  "generic": "曲马多",
+  "rules": [
+   {
+    "egfr_lt": 30,
+    "level": "减量",
+    "action": "CrCl < 30 时延长给药间隔，最大 200 mg/d"
+   }
+  ]
+ },
+ {
+  "generic": "羟考酮",
+  "rules": [
+   {
+    "egfr_lt": 30,
+    "level": "慎用",
+    "action": "肾功能不全时活性代谢物蓄积，需减量"
+   }
+  ]
+ },
+ {
+  "generic": "加巴喷丁",
+  "rules": [
+   {
+    "egfr_lt": 60,
+    "level": "减量",
+    "action": "按肌酐清除率调整剂量"
+   }
+  ]
+ }
+]

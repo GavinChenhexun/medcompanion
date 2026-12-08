@@ -1,0 +1,537 @@
+[
+ {
+  "rule_id": "BEERS2023-BZD-LONG",
+  "source": "AGS Beers Criteria 2023",
+  "title": "苯二氮䓬类长期使用",
+  "match": {
+   "group": [
+    "BZD"
+   ]
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "high",
+  "recommendation": "老年人使用苯二氮䓬类即应评估：增加跌倒、骨折、认知损害与谵妄风险；不建议长期使用，须按渐减方案减停，避免骤停。",
+  "action_type": "taper_or_stop",
+  "taper_id": "TAPER-BZD",
+  "evidence_ref": "AGS Beers Criteria 2023; 中国老年人潜在不适当用药判断标准(2017年版); STOPP/START v3（疗程 >4 周条目）"
+ },
+ {
+  "rule_id": "BEERS2023-ZDRUG",
+  "source": "AGS Beers Criteria 2023",
+  "title": "非苯二氮䓬类催眠药（Z 药）长期使用",
+  "match": {
+   "group": [
+    "Z-drug"
+   ]
+  },
+  "condition": {
+   "min_age": 65,
+   "min_duration_weeks": 4
+  },
+  "risk_level": "high",
+  "recommendation": "老年人使用增加跌倒、骨折与急诊就诊风险；建议评估失眠的非药物干预，并按渐减方案减停。",
+  "action_type": "taper_or_stop",
+  "taper_id": "TAPER-BZD",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ },
+ {
+  "rule_id": "BEERS2023-SU",
+  "source": "AGS Beers Criteria 2023",
+  "title": "磺脲类在老年人中的低血糖风险",
+  "match": {
+   "group": [
+    "SU"
+   ]
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "high",
+  "recommendation": "老年人低血糖风险高，尤其与胰岛素联用时；建议放宽血糖目标，优先选择低血糖风险低的方案，并与医师讨论简化。",
+  "action_type": "reassess_target",
+  "taper_id": "TAPER-SU",
+  "evidence_ref": "AGS Beers Criteria 2023; 中国老年人潜在不适当用药判断标准(2017年版)"
+ },
+ {
+  "rule_id": "BEERS2023-GLIBENCLAMIDE",
+  "source": "AGS Beers Criteria 2023",
+  "title": "格列本脲（长效磺脲类）",
+  "match": {
+   "drug": [
+    "格列本脲"
+   ]
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "high",
+  "recommendation": "长效磺脲类导致严重持续低血糖的风险最高，老年人应避免使用，建议与医师讨论更换。",
+  "action_type": "switch",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ },
+ {
+  "rule_id": "BEERS2023-ANTICHOLINERGIC",
+  "source": "AGS Beers Criteria 2023",
+  "title": "强抗胆碱能药物",
+  "match": {
+   "acb_gte": 2
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "high",
+  "recommendation": "抗胆碱能作用与认知下降、谵妄、便秘、尿潴留及跌倒相关；建议评估替代方案。",
+  "action_type": "reassess_target",
+  "evidence_ref": "AGS Beers Criteria 2023; Anticholinergic Cognitive Burden Scale"
+ },
+ {
+  "rule_id": "BEERS2023-ANTIHISTAMINE1",
+  "source": "AGS Beers Criteria 2023",
+  "title": "第一代抗组胺药",
+  "match": {
+   "group": [
+    "antihistamine1"
+   ]
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "high",
+  "recommendation": "第一代抗组胺药抗胆碱能作用强，易致嗜睡、意识混乱与跌倒；建议改用第二代抗组胺药或非药物措施。",
+  "action_type": "switch",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ },
+ {
+  "rule_id": "BEERS2023-TCA",
+  "source": "AGS Beers Criteria 2023",
+  "title": "三环类抗抑郁药",
+  "match": {
+   "group": [
+    "TCA"
+   ]
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "high",
+  "recommendation": "三环类抗抑郁药抗胆碱能、镇静与体位性低血压作用明显；建议评估更换为 SSRI 等。",
+  "action_type": "switch",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ },
+ {
+  "rule_id": "BEERS2023-NSAID-CHRONIC",
+  "source": "AGS Beers Criteria 2023",
+  "title": "NSAIDs 长期使用",
+  "match": {
+   "group": [
+    "NSAID"
+   ]
+  },
+  "condition": {
+   "min_age": 65,
+   "min_duration_weeks": 8
+  },
+  "risk_level": "high",
+  "recommendation": "老年人长期使用 NSAIDs 增加消化道出血与急性肾损伤风险；建议限制疗程、评估替代镇痛方案。",
+  "action_type": "reassess_target",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ },
+ {
+  "rule_id": "BEERS2023-NSAID-ANTICOAG",
+  "source": "AGS Beers Criteria 2023",
+  "title": "NSAIDs 与抗凝/抗血小板药联用",
+  "match": {
+   "group": [
+    "NSAID"
+   ]
+  },
+  "condition": {
+   "min_age": 65,
+   "with_group": [
+    "anticoagulant",
+    "DOAC",
+    "antiplatelet"
+   ]
+  },
+  "risk_level": "high",
+  "recommendation": "NSAIDs 与抗凝或抗血小板药联用显著增加消化道出血风险；建议避免联用或加用胃黏膜保护并密切监测。",
+  "action_type": "avoid_combination",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ },
+ {
+  "rule_id": "BEERS2023-ANTIPSYCHOTIC-DEMENTIA",
+  "source": "AGS Beers Criteria 2023",
+  "title": "抗精神病药用于痴呆行为症状",
+  "match": {
+   "group": [
+    "antipsychotic"
+   ]
+  },
+  "condition": {
+   "min_age": 65,
+   "comorbidity_any": [
+    "痴呆",
+    "阿尔茨海默",
+    "认知障碍"
+   ]
+  },
+  "risk_level": "high",
+  "recommendation": "抗精神病药增加痴呆患者卒中与死亡风险；建议优先非药物干预，并在获益有限时按渐减方案减停。",
+  "action_type": "taper_or_stop",
+  "taper_id": "TAPER-ANTIPSYCHOTIC",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ },
+ {
+  "rule_id": "BEERS2023-DIGOXIN-DOSE",
+  "source": "AGS Beers Criteria 2023",
+  "title": "地高辛剂量偏大",
+  "match": {
+   "drug": [
+    "地高辛"
+   ]
+  },
+  "condition": {
+   "min_age": 65,
+   "dose_gt": {
+    "unit": "mg",
+    "value": 0.125
+   }
+  },
+  "risk_level": "high",
+  "recommendation": "心衰患者地高辛剂量不应超过 0.125 mg/d；肾功能不全时更易中毒，建议核查剂量与血药浓度。",
+  "action_type": "reduce",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ },
+ {
+  "rule_id": "BEERS2023-PPI-NOINDICATION",
+  "source": "AGS Beers Criteria 2023",
+  "title": "质子泵抑制剂长期使用而缺乏明确指征",
+  "match": {
+   "group": [
+    "PPI"
+   ]
+  },
+  "condition": {
+   "min_age": 65,
+   "min_duration_weeks": 8,
+   "requires_indication": true
+  },
+  "risk_level": "medium",
+  "recommendation": "长期 PPI 与艰难梭菌感染、骨折、低镁相关；缺乏明确指征时建议按降阶方案改为按需服用或停用。",
+  "action_type": "taper_or_stop",
+  "taper_id": "TAPER-PPI",
+  "evidence_ref": "AGS Beers Criteria 2023; Deprescribing PPI guideline (Farrell 2017)"
+ },
+ {
+  "rule_id": "BEERS2023-PROKINETIC",
+  "source": "AGS Beers Criteria 2023",
+  "title": "甲氧氯普胺长期使用",
+  "match": {
+   "drug": [
+    "甲氧氯普胺"
+   ]
+  },
+  "condition": {
+   "min_age": 65,
+   "min_duration_weeks": 12
+  },
+  "risk_level": "high",
+  "recommendation": "长期使用易致锥体外系反应与迟发性运动障碍，老年人风险更高；建议限制疗程。",
+  "action_type": "reassess_target",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ },
+ {
+  "rule_id": "BEERS2023-DOMPERIDONE-QT",
+  "source": "AGS Beers Criteria 2023",
+  "title": "多潘立酮的 QT 间期风险",
+  "match": {
+   "drug": [
+    "多潘立酮"
+   ]
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "high",
+  "recommendation": "多潘立酮可显著延长 QT 间期并增加严重室性心律失常风险，老年人应避免使用，尤其避免与延长 QT 的药物或强 CYP3A4 抑制剂联用。",
+  "action_type": "reassess_target",
+  "evidence_ref": "多潘立酮说明书（QT 间期延长与适应证限制）; EMA 2014 安全性限制"
+ },
+ {
+  "rule_id": "BEERS2023-CLONIDINE",
+  "source": "AGS Beers Criteria 2023",
+  "title": "中枢性降压药（可乐定）",
+  "match": {
+   "drug": [
+    "可乐定"
+   ]
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "medium",
+  "recommendation": "中枢性 α 激动剂易致镇静、体位性低血压与撤药反跳；不建议作为老年人的一线降压选择。",
+  "action_type": "switch",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ },
+ {
+  "rule_id": "BEERS2023-TERAZOSIN",
+  "source": "AGS Beers Criteria 2023",
+  "title": "α1 受体阻滞剂（特拉唑嗪）",
+  "match": {
+   "drug": [
+    "特拉唑嗪"
+   ]
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "medium",
+  "recommendation": "α1 受体阻滞剂不推荐用于老年人高血压治疗，首剂与体位性低血压风险明显。",
+  "action_type": "switch",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ },
+ {
+  "rule_id": "BEERS2023-MUSCLE-RELAXANT",
+  "source": "AGS Beers Criteria 2023",
+  "title": "骨骼肌松弛剂",
+  "match": {
+   "group": [
+    "muscle_relaxant"
+   ]
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "medium",
+  "recommendation": "老年人耐受性差，易致镇静与跌倒，建议避免。",
+  "action_type": "switch",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ },
+ {
+  "rule_id": "STOPP3-DOUBLE-ANTITHROMBOTIC",
+  "source": "STOPP/START v3",
+  "title": "双重抗栓治疗缺乏明确指征或超期",
+  "match": {
+   "group": [
+    "antiplatelet"
+   ]
+  },
+  "condition": {
+   "min_age": 65,
+   "with_group": [
+    "antiplatelet"
+   ]
+  },
+  "risk_level": "high",
+  "recommendation": "两种抗血小板药联用需明确指征与疗程（如支架术后 6-12 个月）；超期联用增加出血，建议与医师确认是否降为单药。",
+  "action_type": "reassess_target",
+  "evidence_ref": "STOPP/START v3 (2023)"
+ },
+ {
+  "rule_id": "STOPP3-NSAID-EGFR",
+  "source": "STOPP/START v3",
+  "title": "肾功能不全时使用 NSAIDs",
+  "match": {
+   "group": [
+    "NSAID"
+   ]
+  },
+  "condition": {
+   "min_age": 65,
+   "egfr_lt": 50
+  },
+  "risk_level": "high",
+  "recommendation": "eGFR < 50 mL/min/1.73m² 时使用 NSAIDs 增加急性肾损伤与高钾风险，建议避免。",
+  "action_type": "avoid_combination",
+  "evidence_ref": "STOPP/START v3 (2023)"
+ },
+ {
+  "rule_id": "STOPP3-SSRI-HYPONATREMIA",
+  "source": "STOPP/START v3",
+  "title": "SSRI 相关低钠血症风险",
+  "match": {
+   "group": [
+    "SSRI"
+   ]
+  },
+  "condition": {
+   "min_age": 65,
+   "with_group": [
+    "diuretic_thiazide"
+   ]
+  },
+  "risk_level": "medium",
+  "recommendation": "SSRI 与噻嗪类利尿剂联用时低钠血症风险明显升高，老年人尤甚；建议起始与联合用药期间监测血钠。",
+  "action_type": "monitor",
+  "evidence_ref": "STOPP/START v3 (2023)"
+ },
+ {
+  "rule_id": "CN2017-GLYCYRRHIZA",
+  "source": "中国老年人潜在不适当用药判断标准(2017年版)",
+  "title": "含甘草制剂（复方甘草片）",
+  "match": {
+   "drug": [
+    "复方甘草片"
+   ]
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "high",
+  "recommendation": "甘草酸可致假性醛固酮增多、低钾血症与血压升高；与利尿剂或地高辛联用时低钾风险叠加，建议避免长期使用。",
+  "action_type": "reassess_target",
+  "evidence_ref": "中国老年人潜在不适当用药判断标准(2017年版)"
+ },
+ {
+  "rule_id": "CN2017-EPHEDRINE",
+  "source": "中国老年人潜在不适当用药判断标准(2017年版)",
+  "title": "含麻黄碱/伪麻黄碱制剂",
+  "match": {
+   "ingredient": [
+    "麻黄",
+    "伪麻黄碱",
+    "麻黄碱"
+   ]
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "high",
+  "recommendation": "麻黄碱类可升高血压、加快心率，老年人高血压与心律失常风险增加；建议避免。",
+  "action_type": "avoid_combination",
+  "evidence_ref": "中国老年人潜在不适当用药判断标准(2017年版)"
+ },
+ {
+  "rule_id": "CN2017-OPIOID-COUGH",
+  "source": "中国老年人潜在不适当用药判断标准(2017年版)",
+  "title": "含阿片成分的复方镇咳药",
+  "match": {
+   "ingredient": [
+    "阿片粉",
+    "可待因"
+   ]
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "medium",
+  "recommendation": "含阿片复方制剂易致便秘、嗜睡与呼吸抑制，与镇静药联用风险叠加；建议限制使用。",
+  "action_type": "reassess_target",
+  "evidence_ref": "中国老年人潜在不适当用药判断标准(2017年版)"
+ },
+ {
+  "rule_id": "CN2017-TCM-COMPOUND",
+  "source": "中国老年人潜在不适当用药判断标准(2017年版)",
+  "title": "中成药与西药成分叠加未核查",
+  "match": {
+   "group": [
+    "tcm_or_compound"
+   ]
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "medium",
+  "recommendation": "复方/中成药常含西药成分（如氯苯那敏、双氯芬酸、氨茶碱），易与处方药叠加产生重复用药与抗胆碱负荷；建议逐盒核对成分。",
+  "action_type": "monitor",
+  "evidence_ref": "老年人多重用药安全管理专家共识"
+ },
+ {
+  "rule_id": "CONSENSUS-POLYPHARMACY",
+  "source": "老年人多重用药安全管理专家共识",
+  "title": "同时使用 5 种及以上药物",
+  "match": {
+   "any": true
+  },
+  "condition": {
+   "min_age": 65,
+   "min_drug_count": 5
+  },
+  "risk_level": "medium",
+  "recommendation": "同时使用 5 种以上药物即属多重用药，10 种以上为超多重用药；建议定期进行用药重整与获益风险评估。",
+  "action_type": "monitor",
+  "evidence_ref": "老年人多重用药安全管理专家共识(2018)"
+ },
+ {
+  "rule_id": "STOPP3-NSAID-HF",
+  "source": "STOPP/START v3",
+  "title": "心衰患者使用 NSAIDs",
+  "match": {
+   "group": [
+    "NSAID"
+   ]
+  },
+  "condition": {
+   "min_age": 65,
+   "comorbidity_any": [
+    "心衰",
+    "心力衰竭",
+    "心功能不全"
+   ]
+  },
+  "risk_level": "high",
+  "recommendation": "NSAIDs 可致水钠潴留并加重心衰，心衰患者应避免；建议改用对乙酰氨基酚等替代镇痛方案。",
+  "action_type": "reassess_target",
+  "evidence_ref": "STOPP/START v3 (2023)"
+ },
+ {
+  "rule_id": "BEERS2023-ANTICHOLINERGIC-DEMENTIA",
+  "source": "AGS Beers Criteria 2023",
+  "title": "痴呆患者使用抗胆碱能药物",
+  "match": {
+   "acb_gte": 2
+  },
+  "condition": {
+   "min_age": 65,
+   "comorbidity_any": [
+    "痴呆",
+    "阿尔茨海默",
+    "认知障碍"
+   ]
+  },
+  "risk_level": "high",
+  "recommendation": "痴呆或认知障碍患者使用抗胆碱能药物可加重认知损害与谵妄，建议停用或换用非抗胆碱能替代方案。",
+  "action_type": "reassess_target",
+  "evidence_ref": "AGS Beers Criteria 2023; Anticholinergic Cognitive Burden Scale"
+ },
+ {
+  "rule_id": "CN2017-ANTICHOLINERGIC-URINARY",
+  "source": "中国老年人潜在不适当用药判断标准(2017年版)",
+  "title": "泌尿抗胆碱能药物在老年人中的风险",
+  "match": {
+   "group": [
+    "anticholinergic_urinary"
+   ]
+  },
+  "condition": {
+   "min_age": 65
+  },
+  "risk_level": "medium",
+  "recommendation": "膀胱过度活动症用药（索利那新、托特罗定）抗胆碱作用明确，老年人易致便秘、尿潴留与认知损害；建议评估行为治疗等替代方案。",
+  "action_type": "reassess_target",
+  "evidence_ref": "中国老年人潜在不适当用药判断标准(2017年版)"
+ },
+ {
+  "rule_id": "STOPP3-OPIOID-NO-LAXATIVE",
+  "source": "STOPP/START v3",
+  "title": "使用阿片类而未同时使用缓泻剂",
+  "match": {
+   "group": [
+    "opioid"
+   ]
+  },
+  "condition": {
+   "min_age": 65,
+   "without_group": [
+    "laxative"
+   ]
+  },
+  "risk_level": "medium",
+  "recommendation": "阿片类药物常规引起便秘，老年人应同时处方缓泻剂；若未使用，建议加用乳果糖等并监测排便情况。",
+  "action_type": "monitor",
+  "evidence_ref": "STOPP/START v3 (2023)"
+ }
+]

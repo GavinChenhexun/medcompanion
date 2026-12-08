@@ -1,0 +1,6174 @@
+[
+ {
+  "generic": "度他雄胺",
+  "aliases": [
+   "安福达",
+   "Avodart",
+   "度他雄胺软胶囊",
+   "安福達"
+  ],
+  "atc": "G04CB02",
+  "group": "5ARI",
+  "ingredients": [
+   "度他雄胺"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，起效需6个月",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "福辛普利",
+  "aliases": [
+   "蒙诺",
+   "Monopril",
+   "福辛普利钠",
+   "蒙諾"
+  ],
+  "atc": "C09AA09",
+  "group": "ACEI",
+  "ingredients": [
+   "福辛普利钠"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，干咳为常见不良反应",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "雷米普利",
+  "aliases": [
+   "瑞泰",
+   "Tritace",
+   "雷米普利片"
+  ],
+  "atc": "C09AA05",
+  "group": "ACEI",
+  "ingredients": [
+   "雷米普利"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，监测肾功能与血钾",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "伏格列波糖",
+  "aliases": [
+   "倍欣",
+   "Voglibose",
+   "伏格列波糖片"
+  ],
+  "atc": "A10BF03",
+  "group": "AGI",
+  "ingredients": [
+   "伏格列波糖"
+  ],
+  "route": "口服",
+  "route_note": "餐前即刻嚼服，注意腹胀",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "米格列醇",
+  "aliases": [
+   "德赛天",
+   "Miglitol",
+   "米格列醇片",
+   "奥恬苹",
+   "Miglibose",
+   "德賽天"
+  ],
+  "atc": "A10BF02",
+  "group": "AGI",
+  "ingredients": [
+   "米格列醇"
+  ],
+  "route": "口服",
+  "route_note": "餐前即刻服，注意腹胀腹泻",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "坎地沙坦",
+  "aliases": [
+   "必洛斯",
+   "Blopress",
+   "坎地沙坦酯"
+  ],
+  "atc": "C09CA06",
+  "group": "ARB",
+  "ingredients": [
+   "坎地沙坦酯"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，注意肾功能与血钾",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "替米沙坦",
+  "aliases": [
+   "美卡素",
+   "Micardis",
+   "替米沙坦片"
+  ],
+  "atc": "C09CA07",
+  "group": "ARB",
+  "ingredients": [
+   "替米沙坦"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，起效慢，注意血钾",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "缬沙坦氨氯地平",
+  "aliases": [
+   "倍博特",
+   "Exforge",
+   "缬沙坦氨氯地平片"
+  ],
+  "atc": "C09DB01",
+  "group": "ARB+CCB复方",
+  "ingredients": [
+   "缬沙坦",
+   "氨氯地平"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，复方制剂注意血钾与血压",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氯沙坦钾氢氯噻嗪",
+  "aliases": [
+   "海捷亚",
+   "Hyzaar",
+   "氯沙坦钾氢氯噻嗪片",
+   "氯沙坦鉀氢氯噻嗪"
+  ],
+  "atc": "C09DA01",
+  "group": "ARB+利尿复方",
+  "ingredients": [
+   "氯沙坦钾",
+   "氢氯噻嗪"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，注意电解质",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "卡维地洛",
+  "aliases": [
+   "达利全",
+   "Dilatrend",
+   "卡维地洛片",
+   "卡維地洛"
+  ],
+  "atc": "C07AG02",
+  "group": "BB",
+  "ingredients": [
+   "卡维地洛"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，α/β双阻滞，注意体位性低血压",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "普萘洛尔",
+  "aliases": [
+   "心得安",
+   "Inderal",
+   "盐酸普萘洛尔",
+   "普萘洛爾"
+  ],
+  "atc": "C07AA05",
+  "group": "BB",
+  "ingredients": [
+   "盐酸普萘洛尔"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，非选择性，哮喘禁用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "艾司洛尔注射液",
+  "aliases": [
+   "爱络",
+   "Esmolol",
+   "艾司洛爾注射液"
+  ],
+  "atc": "C07AB09",
+  "group": "BB",
+  "ingredients": [
+   "艾司洛尔"
+  ],
+  "route": "注射",
+  "route_note": "静脉泵入，短效，注意血压与心率",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "阿替洛尔",
+  "aliases": [
+   "氨酰心安",
+   "Tenormin",
+   "阿替洛尔片",
+   "阿替洛爾"
+  ],
+  "atc": "C07AB03",
+  "group": "BB",
+  "ingredients": [
+   "阿替洛尔"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，肾排，注意心动过缓",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "咪达唑仑注射液",
+  "aliases": [
+   "力月西",
+   "Midazolam",
+   "咪達唑仑注射液"
+  ],
+  "atc": "N05CD08",
+  "group": "BZD",
+  "ingredients": [
+   "咪达唑仑"
+  ],
+  "route": "注射",
+  "route_note": "静脉给药，短效，需监测呼吸",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "地西泮注射液",
+  "aliases": [
+   "安定注射液",
+   "Diazepam",
+   "地西泮针"
+  ],
+  "atc": "N05BA01",
+  "group": "BZD",
+  "ingredients": [
+   "地西泮"
+  ],
+  "route": "注射",
+  "route_note": "缓慢静注，注意呼吸抑制",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C19"
+ },
+ {
+  "generic": "氯硝西泮",
+  "aliases": [
+   "氯硝安定",
+   "Rivotril",
+   "氯硝西泮片",
+   "Clonazepam"
+  ],
+  "atc": "N05CD02",
+  "group": "BZD",
+  "ingredients": [
+   "氯硝西泮"
+  ],
+  "route": "口服",
+  "route_note": "每晚服，注意跌倒与呼吸抑制",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "尼群地平",
+  "aliases": [
+   "尼群地平片",
+   "Nitrendipine",
+   "舒麦特"
+  ],
+  "atc": "C08CA08",
+  "group": "CCB-DHP",
+  "ingredients": [
+   "尼群地平"
+  ],
+  "route": "口服",
+  "route_note": "每日1-2次，短效制剂注意血压波动",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "左旋氨氯地平",
+  "aliases": [
+   "施慧达",
+   "Levamlodipine",
+   "苯磺酸左旋氨氯地平",
+   "施慧達"
+  ],
+  "atc": "C08CA02",
+  "group": "CCB-DHP",
+  "ingredients": [
+   "苯磺酸左旋氨氯地平"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，注意踝部水肿",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "拉西地平",
+  "aliases": [
+   "乐息平",
+   "Lacidipine",
+   "拉西地平片",
+   "樂息平"
+  ],
+  "atc": "C08CA13",
+  "group": "CCB-DHP",
+  "ingredients": [
+   "拉西地平"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，脂溶性高、起效平稳",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "贝尼地平",
+  "aliases": [
+   "可力洛",
+   "Benidipine",
+   "盐酸贝尼地平",
+   "貝尼地平"
+  ],
+  "atc": "C08CA15",
+  "group": "CCB-DHP",
+  "ingredients": [
+   "盐酸贝尼地平"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，兼有肾保护",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "尼莫地平",
+  "aliases": [
+   "尼莫同",
+   "Nimotop",
+   "尼膜同",
+   "尼莫通"
+  ],
+  "atc": "C08CA06",
+  "group": "CCB-NDHP",
+  "ingredients": [
+   "尼莫地平"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，用于脑血管痉挛，注意低血压",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "沙格列汀",
+  "aliases": [
+   "安立泽",
+   "Onglyza",
+   "沙格列汀片",
+   "Saxagliptin"
+  ],
+  "atc": "A10BH03",
+  "group": "DPP4",
+  "ingredients": [
+   "沙格列汀"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，注意心衰与胰腺炎",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "维格列汀",
+  "aliases": [
+   "佳维乐",
+   "Galvus",
+   "维格列汀片",
+   "Vildagliptin",
+   "維格列汀"
+  ],
+  "atc": "A10BH02",
+  "group": "DPP4",
+  "ingredients": [
+   "维格列汀"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，肾功能不全减量",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "阿格列汀",
+  "aliases": [
+   "尼欣那",
+   "Nesina",
+   "阿格列汀片",
+   "Alogliptin"
+  ],
+  "atc": "A10BH04",
+  "group": "DPP4",
+  "ingredients": [
+   "阿格列汀"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，肾排需调整",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "利拉鲁肽",
+  "aliases": [
+   "诺和力",
+   "Victoza",
+   "利拉魯肽"
+  ],
+  "atc": "A10BJ01",
+  "group": "GLP-1受体激动剂",
+  "ingredients": [
+   "利拉鲁肽"
+  ],
+  "route": "注射",
+  "route_note": "每日一次皮下注射，起始0.6mg",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "司美格鲁肽",
+  "aliases": [
+   "诺和泰",
+   "Ozempic",
+   "司美格魯肽"
+  ],
+  "atc": "A10BJ06",
+  "group": "GLP-1受体激动剂",
+  "ingredients": [
+   "司美格鲁肽"
+  ],
+  "route": "注射",
+  "route_note": "每周一次皮下注射，注意胃肠道反应",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "司美格鲁肽片",
+  "aliases": [
+   "诺和泰口服",
+   "Rybelsus",
+   "口服司美格鲁肽",
+   "诺和泰口服片",
+   "司美格魯肽片"
+  ],
+  "atc": "A10BJ06",
+  "group": "GLP-1受体激动剂",
+  "ingredients": [
+   "司美格鲁肽"
+  ],
+  "route": "口服",
+  "route_note": "晨起空腹少量水送服，30分钟后进食",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "度拉糖肽",
+  "aliases": [
+   "度易达",
+   "Trulicity",
+   "度易達"
+  ],
+  "atc": "A10BJ05",
+  "group": "GLP-1受体激动剂",
+  "ingredients": [
+   "度拉糖肽"
+  ],
+  "route": "注射",
+  "route_note": "每周一次皮下注射",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "西咪替丁",
+  "aliases": [
+   "泰胃美",
+   "Tagamet",
+   "甲氰咪胍",
+   "Cimetidine"
+  ],
+  "atc": "A02BA01",
+  "group": "H2RA",
+  "ingredients": [
+   "西咪替丁"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，CYP抑制明显，老年人慎用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "雷尼替丁",
+  "aliases": [
+   "善胃得",
+   "Zantac",
+   "呋喃硝胺",
+   "Ranitidine"
+  ],
+  "atc": "A02BA02",
+  "group": "H2RA",
+  "ingredients": [
+   "雷尼替丁"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，肾排需调整",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "罗沙司他",
+  "aliases": [
+   "爱瑞卓",
+   "Roxadustat",
+   "罗沙司他胶囊",
+   "羅沙司他"
+  ],
+  "atc": "B03XA",
+  "group": "HIF-PHI",
+  "ingredients": [
+   "罗沙司他"
+  ],
+  "route": "口服",
+  "route_note": "每周三次，用于肾性贫血",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "布地奈德雾化吸入",
+  "aliases": [
+   "普米克令舒",
+   "Pulmicort",
+   "布地奈德混悬液",
+   "布地奈德雾化液"
+  ],
+  "atc": "R03BA02",
+  "group": "ICS",
+  "ingredients": [
+   "布地奈德"
+  ],
+  "route": "吸入",
+  "route_note": "雾化吸入，吸后漱口",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "沙美特罗替卡松",
+  "aliases": [
+   "舒利迭",
+   "Seretide",
+   "沙美特罗/替卡松",
+   "沙美特罗替卡松粉吸入剂",
+   "沙美特羅替卡松"
+  ],
+  "atc": "R03AK06",
+  "group": "ICS+LABA复方",
+  "ingredients": [
+   "沙美特罗",
+   "丙酸氟替卡松"
+  ],
+  "route": "吸入",
+  "route_note": "每日两次，吸后漱口",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "乌美溴铵维兰特罗",
+  "aliases": [
+   "欧乐欣",
+   "Anoro",
+   "乌美溴铵/维兰特罗",
+   "乌美溴铵维兰特罗吸入粉雾剂",
+   "乌美溴铵維兰特羅"
+  ],
+  "atc": "R03AL03",
+  "group": "LAMA+LABA复方",
+  "ingredients": [
+   "乌美溴铵",
+   "维兰特罗"
+  ],
+  "route": "吸入",
+  "route_note": "每日一次，吸后漱口",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "帕瑞昔布注射液",
+  "aliases": [
+   "特耐",
+   "Dynastat",
+   "帕瑞昔布钠"
+  ],
+  "atc": "M01AH04",
+  "group": "NSAID",
+  "ingredients": [
+   "帕瑞昔布钠"
+  ],
+  "route": "注射",
+  "route_note": "静注或肌注，术后短期使用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氟比洛芬酯注射液",
+  "aliases": [
+   "凯纷",
+   "Flurbiprofen Axetil"
+  ],
+  "atc": "M01AE",
+  "group": "NSAID",
+  "ingredients": [
+   "氟比洛芬酯"
+  ],
+  "route": "注射",
+  "route_note": "静注，术后镇痛",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "洛索洛芬",
+  "aliases": [
+   "乐松",
+   "Loxoprofen",
+   "洛索洛芬钠",
+   "Loxonin",
+   "樂松"
+  ],
+  "atc": "M01AE",
+  "group": "NSAID",
+  "ingredients": [
+   "洛索洛芬钠"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，餐后服，注意肾与胃肠",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "兰索拉唑",
+  "aliases": [
+   "达克普隆",
+   "Lansoprazole",
+   "兰索拉唑肠溶片",
+   "達克普隆"
+  ],
+  "atc": "A02BC03",
+  "group": "PPI",
+  "ingredients": [
+   "兰索拉唑"
+  ],
+  "route": "口服",
+  "route_note": "早餐前服，长期用注意低镁与骨折",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C19"
+ },
+ {
+  "generic": "兰索拉唑注射液",
+  "aliases": [
+   "达克普隆注射液",
+   "兰索拉唑针",
+   "達克普隆注射液"
+  ],
+  "atc": "A02BC03",
+  "group": "PPI",
+  "ingredients": [
+   "兰索拉唑"
+  ],
+  "route": "注射",
+  "route_note": "静滴，现配现用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C19"
+ },
+ {
+  "generic": "奥美拉唑注射液",
+  "aliases": [
+   "奥美拉唑钠",
+   "奥美拉唑针",
+   "奥美拉唑钠注射液",
+   "奧美拉唑注射液"
+  ],
+  "atc": "A02BC01",
+  "group": "PPI",
+  "ingredients": [
+   "奥美拉唑钠"
+  ],
+  "route": "注射",
+  "route_note": "静脉滴注，用前现配，不与酸性液配伍",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "泮托拉唑注射液",
+  "aliases": [
+   "潘妥洛克注射液",
+   "Pantoprazole",
+   "泮托拉唑针"
+  ],
+  "atc": "A02BC02",
+  "group": "PPI",
+  "ingredients": [
+   "泮托拉唑钠"
+  ],
+  "route": "注射",
+  "route_note": "静滴，相互作用较少",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "艾普拉唑",
+  "aliases": [
+   "壹丽安",
+   "Ilaprazole",
+   "艾普拉唑肠溶片",
+   "壹麗安"
+  ],
+  "atc": "A02BC07",
+  "group": "PPI",
+  "ingredients": [
+   "艾普拉唑"
+  ],
+  "route": "口服",
+  "route_note": "晨起服，相互作用较少",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "地舒单抗",
+  "aliases": [
+   "普罗力",
+   "Prolia",
+   "普羅力"
+  ],
+  "atc": "M05BX04",
+  "group": "RANKL抑制剂",
+  "ingredients": [
+   "地舒单抗"
+  ],
+  "route": "注射",
+  "route_note": "每6个月皮下注射一次，不可随意停药",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "沙丁胺醇气雾剂",
+  "aliases": [
+   "Ventolin",
+   "硫酸沙丁胺醇气雾剂",
+   "沙丁胺醇吸入气雾剂",
+   "沙丁胺醇气雾劑"
+  ],
+  "atc": "R03AC02",
+  "group": "SABA",
+  "ingredients": [
+   "硫酸沙丁胺醇"
+  ],
+  "route": "吸入",
+  "route_note": "按需吸入，急救用药，注意心悸",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "雷洛昔芬",
+  "aliases": [
+   "易维特",
+   "Evista",
+   "盐酸雷洛昔芬",
+   "Raloxifene",
+   "雷洛昔芬片",
+   "易維特"
+  ],
+  "atc": "G03XC01",
+  "group": "SERM",
+  "ingredients": [
+   "盐酸雷洛昔芬"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，注意静脉血栓风险",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "卡格列净",
+  "aliases": [
+   "怡可安",
+   "Invokana",
+   "卡格列净片",
+   "Canagliflozin",
+   "卡格列淨"
+  ],
+  "atc": "A10BK02",
+  "group": "SGLT2",
+  "ingredients": [
+   "卡格列净"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，注意泌尿生殖感染与容量不足",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "氟伏沙明",
+  "aliases": [
+   "兰释",
+   "Fluvoxamine",
+   "氟伏沙明马来酸盐",
+   "兰釋"
+  ],
+  "atc": "N06AB08",
+  "group": "SSRI",
+  "ingredients": [
+   "马来酸氟伏沙明"
+  ],
+  "route": "口服",
+  "route_note": "每晚一次，CYP1A2强抑制，注意药物相互作用",
+  "acb": 1,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP1A2"
+ },
+ {
+  "generic": "格列吡嗪",
+  "aliases": [
+   "瑞易宁",
+   "Glucotrol",
+   "美吡达",
+   "格列吡嗪控释片",
+   "瑞易寧"
+  ],
+  "atc": "A10BB07",
+  "group": "SU",
+  "ingredients": [
+   "格列吡嗪"
+  ],
+  "route": "口服",
+  "route_note": "餐前30分钟服，注意低血糖",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "多塞平",
+  "aliases": [
+   "多虑平",
+   "Doxepin",
+   "盐酸多塞平",
+   "多塞平片"
+  ],
+  "atc": "N06AA12",
+  "group": "TCA",
+  "ingredients": [
+   "盐酸多塞平"
+  ],
+  "route": "口服",
+  "route_note": "睡前服，抗胆碱作用强，老年人慎用",
+  "acb": 3,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "吡格列酮",
+  "aliases": [
+   "艾可拓",
+   "Actos",
+   "吡格列酮片",
+   "Pioglitazone"
+  ],
+  "atc": "A10BG03",
+  "group": "TZD",
+  "ingredients": [
+   "盐酸吡格列酮"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，心衰、骨折风险者慎用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C8"
+ },
+ {
+  "generic": "罗格列酮",
+  "aliases": [
+   "文迪雅",
+   "Avandia",
+   "罗格列酮片",
+   "Rosiglitazone",
+   "羅格列酮"
+  ],
+  "atc": "A10BG02",
+  "group": "TZD",
+  "ingredients": [
+   "马来酸罗格列酮"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，心衰禁用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C8"
+ },
+ {
+  "generic": "赛洛多辛",
+  "aliases": [
+   "优利福",
+   "Silodosin",
+   "赛洛多辛胶囊",
+   "Urief",
+   "賽洛多辛"
+  ],
+  "atc": "G04CA04",
+  "group": "alpha1_blocker",
+  "ingredients": [
+   "赛洛多辛"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，注意体位性低血压与射精异常",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "阿夫唑嗪",
+  "aliases": [
+   "桑塔",
+   "Alfuzosin",
+   "盐酸阿夫唑嗪"
+  ],
+  "atc": "G04CA01",
+  "group": "alpha1_blocker",
+  "ingredients": [
+   "盐酸阿夫唑嗪"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，睡前服，注意体位性低血压",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "尼可地尔",
+  "aliases": [
+   "喜格迈",
+   "Nicorandil",
+   "尼可地尔片",
+   "硝酸异山梨酯烟酰胺",
+   "尼可地爾"
+  ],
+  "atc": "C01DX16",
+  "group": "antianginal",
+  "ingredients": [
+   "尼可地尔"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，注意头痛与口腔溃疡",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "胺碘酮注射液",
+  "aliases": [
+   "可达龙注射液",
+   "Cordarone",
+   "可達龍注射液"
+  ],
+  "atc": "C01BD01",
+  "group": "antiarrhythmic",
+  "ingredients": [
+   "盐酸胺碘酮"
+  ],
+  "route": "注射",
+  "route_note": "静脉泵入，注意血压与静脉炎",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "东莨菪碱注射液",
+  "aliases": [
+   "海俄辛",
+   "Scopolamine",
+   "东莨菪鹼注射液"
+  ],
+  "atc": "A03BB01",
+  "group": "anticholinergic",
+  "ingredients": [
+   "氢溴酸东莨菪碱"
+  ],
+  "route": "注射",
+  "route_note": "皮下注射，晕动病与解痉",
+  "acb": 3,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "阿托品注射液",
+  "aliases": [
+   "硫酸阿托品",
+   "Atropine"
+  ],
+  "atc": "A03BA01",
+  "group": "anticholinergic",
+  "ingredients": [
+   "硫酸阿托品"
+  ],
+  "route": "注射",
+  "route_note": "皮下/静注，解救有机磷中毒与术前给药",
+  "acb": 3,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "秋水仙碱",
+  "aliases": [
+   "秋水仙碱片",
+   "Colchicine",
+   "秋水仙鹼"
+  ],
+  "atc": "M04AC01",
+  "group": "antigout",
+  "ingredients": [
+   "秋水仙碱"
+  ],
+  "route": "口服",
+  "route_note": "急性期小剂量，注意腹泻与肾肝功",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "苯溴马隆",
+  "aliases": [
+   "立加利仙",
+   "Benzbromarone",
+   "苯溴马隆片"
+  ],
+  "atc": "M04AB03",
+  "group": "antigout",
+  "ingredients": [
+   "苯溴马隆"
+  ],
+  "route": "口服",
+  "route_note": "早餐后服，需多饮水，肾结石者慎用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "赛庚啶",
+  "aliases": [
+   "赛庚啶片",
+   "Periactin",
+   "盐酸赛庚啶",
+   "Cyproheptadine",
+   "賽庚啶"
+  ],
+  "atc": "R06AX",
+  "group": "antihistamine1",
+  "ingredients": [
+   "盐酸赛庚啶"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，嗜睡与抗胆碱作用明显",
+  "acb": 2,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "酮替芬",
+  "aliases": [
+   "酮替芬片",
+   "Zaditen",
+   "富马酸酮替芬",
+   "Ketotifen"
+  ],
+  "atc": "R06AX17",
+  "group": "antihistamine1",
+  "ingredients": [
+   "富马酸酮替芬"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，注意嗜睡",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "依巴斯汀",
+  "aliases": [
+   "开思亭",
+   "Ebastine",
+   "依巴斯汀片",
+   "開思亭"
+  ],
+  "atc": "R06AE07",
+  "group": "antihistamine2",
+  "ingredients": [
+   "依巴斯汀"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，嗜睡较轻",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "非索非那定",
+  "aliases": [
+   "莱多菲",
+   "Fexofenadine",
+   "非索非那定片"
+  ],
+  "atc": "R06AX26",
+  "group": "antihistamine2",
+  "ingredients": [
+   "盐酸非索非那定"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，不与果汁同服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "西洛他唑",
+  "aliases": [
+   "培达",
+   "Pletal",
+   "西洛他唑片",
+   "培達"
+  ],
+  "atc": "B01AC23",
+  "group": "antiplatelet",
+  "ingredients": [
+   "西洛他唑"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，注意心悸与出血",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "贝前列素钠",
+  "aliases": [
+   "德纳",
+   "Beraprost",
+   "贝前列素钠片",
+   "貝前列素鈉"
+  ],
+  "atc": "B01AC19",
+  "group": "antiplatelet",
+  "ingredients": [
+   "贝前列素钠"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，用于外周动脉病",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "奋乃静",
+  "aliases": [
+   "羟哌氯丙嗪",
+   "Perphenazine",
+   "过非那嗪",
+   "奋乃靜"
+  ],
+  "atc": "N05AB03",
+  "group": "antipsychotic",
+  "ingredients": [
+   "奋乃静"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，锥体外系反应明显",
+  "acb": 2,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "帕利哌酮",
+  "aliases": [
+   "芮达",
+   "Invega",
+   "帕利哌酮缓释片",
+   "Paliperidone",
+   "芮達"
+  ],
+  "atc": "N05AX13",
+  "group": "antipsychotic",
+  "ingredients": [
+   "帕利哌酮"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，注意锥体外系与代谢",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "氨磺必利",
+  "aliases": [
+   "索里昂",
+   "Solian",
+   "氨磺必利片",
+   "Amisulpride"
+  ],
+  "atc": "N05AL05",
+  "group": "antipsychotic",
+  "ingredients": [
+   "氨磺必利"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，注意QT与催乳素升高",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "氯丙嗪",
+  "aliases": [
+   "氯丙嗪片",
+   "Wintermin",
+   "冬眠灵",
+   "氯普马嗪",
+   "Chlorpromazine"
+  ],
+  "atc": "N05AA01",
+  "group": "antipsychotic",
+  "ingredients": [
+   "盐酸氯丙嗪"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，镇静与体位性低血压明显，老年人慎用",
+  "acb": 3,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "氯氮平",
+  "aliases": [
+   "氯氮平片",
+   "Clozaril",
+   "氯扎平",
+   "Clozapine"
+  ],
+  "atc": "N05AH02",
+  "group": "antipsychotic",
+  "ingredients": [
+   "氯氮平"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，需监测血常规，老年痴呆者禁用",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP1A2"
+ },
+ {
+  "generic": "舒必利",
+  "aliases": [
+   "舒必利片",
+   "Sulpiride",
+   "止呕灵"
+  ],
+  "atc": "N05AL01",
+  "group": "antipsychotic",
+  "ingredients": [
+   "舒必利"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，注意锥体外系反应",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "阿立哌唑",
+  "aliases": [
+   "安律凡",
+   "Abilify",
+   "阿立哌唑片",
+   "Aripiprazole"
+  ],
+  "atc": "N05AX12",
+  "group": "antipsychotic",
+  "ingredients": [
+   "阿立哌唑"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，代谢影响较小",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "齐拉西酮",
+  "aliases": [
+   "力复君安",
+   "Geodon",
+   "卓乐定",
+   "齐拉西酮胶囊",
+   "Ziprasidone",
+   "齊拉西酮"
+  ],
+  "atc": "N05AE04",
+  "group": "antipsychotic",
+  "ingredients": [
+   "盐酸齐拉西酮"
+  ],
+  "route": "口服",
+  "route_note": "餐时服，注意QT延长",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "米拉贝隆缓释片",
+  "aliases": [
+   "Mirabegron",
+   "Betmiga",
+   "米拉貝隆緩釋片"
+  ],
+  "atc": "G04BD12",
+  "group": "beta3",
+  "ingredients": [
+   "米拉贝隆"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，注意血压升高",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "利塞膦酸钠",
+  "aliases": [
+   "安妥",
+   "Actonel",
+   "利塞膦酸钠片",
+   "Risedronate Sodium",
+   "利塞膦酸鈉"
+  ],
+  "atc": "M05BA07",
+  "group": "bisphosphonate",
+  "ingredients": [
+   "利塞膦酸钠"
+  ],
+  "route": "口服",
+  "route_note": "晨起空腹直立服药，30分钟内不进食",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "甲基多巴",
+  "aliases": [
+   "甲基多巴片",
+   "Aldomet",
+   "爱道美",
+   "Methyldopa",
+   "α-甲基多巴"
+  ],
+  "atc": "C02AB01",
+  "group": "central_alpha",
+  "ingredients": [
+   "甲基多巴"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，注意嗜睡与体位性低血压",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "头孢他啶注射液",
+  "aliases": [
+   "复达欣",
+   "Fortum",
+   "头孢他啶钠",
+   "頭孢他啶注射液"
+  ],
+  "atc": "J01DD02",
+  "group": "cephalosporin",
+  "ingredients": [
+   "头孢他啶"
+  ],
+  "route": "注射",
+  "route_note": "静滴，肾排需调整",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "头孢克洛",
+  "aliases": [
+   "希刻劳",
+   "Ceclor",
+   "头孢克洛胶囊",
+   "头孢氯氨苄",
+   "頭孢克洛"
+  ],
+  "atc": "J01DC04",
+  "group": "cephalosporin",
+  "ingredients": [
+   "头孢克洛"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，注意过敏",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "头孢唑林注射液",
+  "aliases": [
+   "先锋五号",
+   "Cefazolin",
+   "头孢唑林钠",
+   "頭孢唑林注射液"
+  ],
+  "atc": "J01DB04",
+  "group": "cephalosporin",
+  "ingredients": [
+   "头孢唑林钠"
+  ],
+  "route": "注射",
+  "route_note": "静滴，术前预防常用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "头孢地尼",
+  "aliases": [
+   "Cefdinir",
+   "头孢地尼胶囊",
+   "全泽复",
+   "头孢地尼分散片",
+   "頭孢地尼"
+  ],
+  "atc": "J01DD15",
+  "group": "cephalosporin",
+  "ingredients": [
+   "头孢地尼"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，与铁剂间隔2小时",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "头孢氨苄",
+  "aliases": [
+   "先锋四号",
+   "Keflex",
+   "先锋霉素Ⅳ",
+   "Cephalexin",
+   "头孢力新",
+   "頭孢氨苄"
+  ],
+  "atc": "J01DB01",
+  "group": "cephalosporin",
+  "ingredients": [
+   "头孢氨苄"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，空腹服吸收好",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "加兰他敏",
+  "aliases": [
+   "力益临",
+   "Reminyl",
+   "氢溴酸加兰他敏",
+   "Galantamine",
+   "利忆灵"
+  ],
+  "atc": "N06DA04",
+  "group": "cholinesterase_inhibitor",
+  "ingredients": [
+   "氢溴酸加兰他敏"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，注意心动过缓",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "泼尼松龙",
+  "aliases": [
+   "强的松龙",
+   "Prednisolone",
+   "泼尼松龙片",
+   "泼尼松龍"
+  ],
+  "atc": "H02AB06",
+  "group": "corticosteroid",
+  "ingredients": [
+   "泼尼松龙"
+  ],
+  "route": "口服",
+  "route_note": "晨起顿服，长期用需渐减与护胃",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "托拉塞米注射液",
+  "aliases": [
+   "特苏尼注射液",
+   "托拉塞米针"
+  ],
+  "atc": "C03CA04",
+  "group": "diuretic_loop",
+  "ingredients": [
+   "托拉塞米"
+  ],
+  "route": "注射",
+  "route_note": "静注，监测电解质与容量",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "氯噻酮",
+  "aliases": [
+   "氯噻酮片",
+   "Chlorthalidone"
+  ],
+  "atc": "C03BA04",
+  "group": "diuretic_thiazide",
+  "ingredients": [
+   "氯噻酮"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，注意低钠低钾",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "苯扎贝特",
+  "aliases": [
+   "阿贝他",
+   "Bezalip",
+   "苯扎贝特片",
+   "Bezafibrate",
+   "苯扎貝特"
+  ],
+  "atc": "C10AB02",
+  "group": "fibrate",
+  "ingredients": [
+   "苯扎贝特"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，与他汀联用需谨慎",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "利那洛肽",
+  "aliases": [
+   "令泽舒",
+   "Linaclotide",
+   "利那洛肽胶囊"
+  ],
+  "atc": "A06AX04",
+  "group": "laxative",
+  "ingredients": [
+   "利那洛肽"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，空腹服，注意腹泻",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "比沙可啶",
+  "aliases": [
+   "便塞停",
+   "Bisacodyl",
+   "比沙可啶肠溶片"
+  ],
+  "atc": "A06AB02",
+  "group": "laxative",
+  "ingredients": [
+   "比沙可啶"
+  ],
+  "route": "口服",
+  "route_note": "肠溶片整片吞服，避免长期使用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "聚乙二醇4000散",
+  "aliases": [
+   "Forlax",
+   "Macrogol 4000"
+  ],
+  "atc": "A06AD15",
+  "group": "laxative",
+  "ingredients": [
+   "聚乙二醇4000"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，溶于水后服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "孟鲁司特钠",
+  "aliases": [
+   "Singulair",
+   "白三烯受体拮抗剂孟鲁司特钠",
+   "孟魯司特鈉"
+  ],
+  "atc": "R03DC03",
+  "group": "leukotriene",
+  "ingredients": [
+   "孟鲁司特钠"
+  ],
+  "route": "口服",
+  "route_note": "睡前服，注意神经精神症状",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "克林霉素",
+  "aliases": [
+   "克林霉素胶囊",
+   "Dalacin",
+   "盐酸克林霉素",
+   "Clindamycin",
+   "氯洁霉素",
+   "克林黴素"
+  ],
+  "atc": "J01FF01",
+  "group": "lincosamide",
+  "ingredients": [
+   "盐酸克林霉素"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，注意伪膜性肠炎",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "克林霉素注射液",
+  "aliases": [
+   "克林霉素磷酸酯",
+   "克林霉素针",
+   "克林黴素注射液"
+  ],
+  "atc": "J01FF01",
+  "group": "lincosamide",
+  "ingredients": [
+   "克林霉素磷酸酯"
+  ],
+  "route": "注射",
+  "route_note": "静滴，注意伪膜性肠炎",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "红霉素",
+  "aliases": [
+   "红霉素肠溶片",
+   "Erythrocin",
+   "Erythromycin",
+   "红霉素眼膏",
+   "红黴素"
+  ],
+  "atc": "J01FA01",
+  "group": "macrolide",
+  "ingredients": [
+   "红霉素"
+  ],
+  "route": "口服",
+  "route_note": "空腹服，CYP3A4抑制，注意胃肠道反应",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "阿奇霉素注射液",
+  "aliases": [
+   "希舒美注射液",
+   "Azithromycin",
+   "阿奇黴素注射液"
+  ],
+  "atc": "J01FA10",
+  "group": "macrolide",
+  "ingredients": [
+   "阿奇霉素"
+  ],
+  "route": "注射",
+  "route_note": "静滴，注意QT延长",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "乙酰半胱氨酸",
+  "aliases": [
+   "富露施",
+   "ACC",
+   "Acetylcysteine",
+   "乙醯半胱氨酸"
+  ],
+  "atc": "R05CB01",
+  "group": "mucolytic",
+  "ingredients": [
+   "乙酰半胱氨酸"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，泡腾片溶解后服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氨溴索口服液",
+  "aliases": [
+   "Mucosolvan",
+   "Ambroxol Oral Solution"
+  ],
+  "atc": "R05CB06",
+  "group": "mucolytic",
+  "ingredients": [
+   "盐酸氨溴索"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，餐后服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氯唑沙宗",
+  "aliases": [
+   "氯唑沙宗片",
+   "Chlorzoxazone"
+  ],
+  "atc": "M03BB03",
+  "group": "muscle_relaxant",
+  "ingredients": [
+   "氯唑沙宗"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，注意嗜睡与肝功",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "硝酸异山梨酯注射液",
+  "aliases": [
+   "消心痛注射液",
+   "Isoket"
+  ],
+  "atc": "C01DA08",
+  "group": "nitrate",
+  "ingredients": [
+   "硝酸异山梨酯"
+  ],
+  "route": "注射",
+  "route_note": "静脉泵入，避光",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "阿莫西林克拉维酸钾",
+  "aliases": [
+   "奥格门汀",
+   "Augmentin",
+   "阿莫西林/克拉维酸钾",
+   "安灭菌",
+   "阿莫西林克拉維酸鉀"
+  ],
+  "atc": "J01CR02",
+  "group": "penicillin",
+  "ingredients": [
+   "阿莫西林",
+   "克拉维酸"
+  ],
+  "route": "口服",
+  "route_note": "餐前服，注意青霉素过敏与腹泻",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "双歧杆菌三联活菌",
+  "aliases": [
+   "培菲康",
+   "Bifid Triple",
+   "双歧三联活菌",
+   "金双歧",
+   "Bifid Triple Viable",
+   "雙歧杆菌三联活菌"
+  ],
+  "atc": "A07FA01",
+  "group": "probiotic",
+  "ingredients": [
+   "长双歧杆菌",
+   "嗜酸乳杆菌",
+   "粪肠球菌"
+  ],
+  "route": "口服",
+  "route_note": "餐后温水服，避免与抗菌药同服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "曲美布汀",
+  "aliases": [
+   "援生力维",
+   "Trimebutine",
+   "马来酸曲美布汀",
+   "援生力維"
+  ],
+  "atc": "A03AX05",
+  "group": "prokinetic",
+  "ingredients": [
+   "马来酸曲美布汀"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，餐前服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "甲氧氯普胺注射液",
+  "aliases": [
+   "胃复安注射液",
+   "Primperan",
+   "甲氧氯普胺针",
+   "胃復安注射液"
+  ],
+  "atc": "A03FA01",
+  "group": "prokinetic",
+  "ingredients": [
+   "甲氧氯普胺"
+  ],
+  "route": "注射",
+  "route_note": "肌注或静注，注意锥体外系反应",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "匹伐他汀",
+  "aliases": [
+   "力清之",
+   "Livalo",
+   "匹伐他汀钙",
+   "Pitavastatin"
+  ],
+  "atc": "C10AA08",
+  "group": "statin",
+  "ingredients": [
+   "匹伐他汀钙"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，少量经CYP2C9代谢",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氟伐他汀",
+  "aliases": [
+   "来适可",
+   "Lescol",
+   "氟伐他汀钠",
+   "Fluvastatin",
+   "來適可"
+  ],
+  "atc": "C10AA04",
+  "group": "statin",
+  "ingredients": [
+   "氟伐他汀钠"
+  ],
+  "route": "口服",
+  "route_note": "每晚一次，相互作用较少",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "洛伐他汀",
+  "aliases": [
+   "美降之",
+   "Mevacor",
+   "洛伐他汀片",
+   "Lovastatin"
+  ],
+  "atc": "C10AA02",
+  "group": "statin",
+  "ingredients": [
+   "洛伐他汀"
+  ],
+  "route": "口服",
+  "route_note": "晚餐时服，注意肌痛与肝酶",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "叶酸",
+  "aliases": [
+   "叶酸片",
+   "Folic Acid",
+   "维生素B9",
+   "葉酸"
+  ],
+  "atc": "B03BB01",
+  "group": "supplement",
+  "ingredients": [
+   "叶酸"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，与甲氨蝶呤联用需间隔24小时",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "复合维生素B",
+  "aliases": [
+   "复合维生素B片",
+   "Vitamin B Complex",
+   "复方维生素B",
+   "復合維生素B"
+  ],
+  "atc": "A11EB",
+  "group": "supplement",
+  "ingredients": [
+   "维生素B1",
+   "维生素B2",
+   "维生素B6",
+   "烟酰胺",
+   "泛酸钙"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，餐后服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "碳酸钙",
+  "aliases": [
+   "Calcium",
+   "碳酸钙片",
+   "Calcium Carbonate",
+   "碳酸鈣"
+  ],
+  "atc": "A12AA04",
+  "group": "supplement",
+  "ingredients": [
+   "碳酸钙"
+  ],
+  "route": "口服",
+  "route_note": "餐后服，与左甲状腺素间隔4小时",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "维生素B1",
+  "aliases": [
+   "硫胺素",
+   "Thiamine",
+   "维生素B1片",
+   "維生素B1"
+  ],
+  "atc": "A11DA01",
+  "group": "supplement",
+  "ingredients": [
+   "维生素B1"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，餐后服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "维生素B6",
+  "aliases": [
+   "吡哆醇",
+   "Pyridoxine",
+   "维生素B6片",
+   "維生素B6"
+  ],
+  "atc": "A11HA02",
+  "group": "supplement",
+  "ingredients": [
+   "维生素B6"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，长期大剂量可致周围神经病",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "维生素C注射液",
+  "aliases": [
+   "Vitamin C",
+   "抗坏血酸",
+   "維生素C注射液"
+  ],
+  "atc": "A11GA01",
+  "group": "supplement",
+  "ingredients": [
+   "维生素C"
+  ],
+  "route": "注射",
+  "route_note": "静注或静滴，大剂量注意草酸盐",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "谷维素",
+  "aliases": [
+   "谷维素片",
+   "Oryzanol",
+   "Gamma-Oryzanol",
+   "谷維素"
+  ],
+  "atc": "A11",
+  "group": "supplement",
+  "ingredients": [
+   "谷维素"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，用于自主神经功能紊乱",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "三金片",
+  "aliases": [
+   "三金",
+   "Sanjin Pian",
+   "三金片(桂林三金)",
+   "三金胶囊"
+  ],
+  "atc": "G04BX",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "金樱根",
+   "菝葜",
+   "羊开口",
+   "金沙藤",
+   "积雪草"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，用于尿路感染辅助治疗",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "六味地黄丸",
+  "aliases": [
+   "六味地黄",
+   "Liuwei Dihuang",
+   "Liuwei Dihuang Wan",
+   "六味地黄丸（浓缩丸）"
+  ],
+  "atc": "A16AX",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "熟地黄",
+   "山茱萸",
+   "山药",
+   "泽泻",
+   "牡丹皮",
+   "茯苓"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，脾胃虚寒者慎用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "参松养心胶囊",
+  "aliases": [
+   "参松养心",
+   "Shensong Yangxin",
+   "参松养心胶囊(以岭)",
+   "參松养心膠囊"
+  ],
+  "atc": "C01EB",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "人参",
+   "麦冬",
+   "山茱萸",
+   "丹参",
+   "酸枣仁",
+   "桑寄生",
+   "赤芍",
+   "土鳖虫",
+   "甘松",
+   "黄连",
+   "南五味子",
+   "龙骨"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，用于心悸失眠",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "复方丹参滴丸",
+  "aliases": [
+   "丹参滴丸",
+   "Fufang Danshen",
+   "Compound Danshen Dripping Pills",
+   "復方丹參滴丸"
+  ],
+  "atc": "C01EB",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "丹参",
+   "三七",
+   "冰片"
+  ],
+  "route": "口服",
+  "route_note": "舌下含服或吞服，注意与抗凝药联用出血风险",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "尿毒清颗粒",
+  "aliases": [
+   "尿毒清",
+   "Niaoduqing",
+   "尿毒清颗粒剂",
+   "尿毒清颗粒(无糖型)",
+   "尿毒清顆粒"
+  ],
+  "atc": "A16AX",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "大黄",
+   "黄芪",
+   "丹参",
+   "茯苓",
+   "白术",
+   "制何首乌",
+   "白芍",
+   "川芎"
+  ],
+  "route": "口服",
+  "route_note": "每日四次，开水冲服，用于慢性肾衰",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "普适泰",
+  "aliases": [
+   "舍尼通",
+   "Cernilton",
+   "Prostat",
+   "花粉提取物",
+   "普適泰"
+  ],
+  "atc": "G04CX",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "花粉提取物"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，用于前列腺增生辅助治疗",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "杞菊地黄丸",
+  "aliases": [
+   "杞菊地黄",
+   "Qiju Dihuang",
+   "杞菊地黄丸(浓缩丸)",
+   "杞菊地黄丸(水蜜丸)"
+  ],
+  "atc": "A16AX",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "枸杞子",
+   "菊花",
+   "熟地黄",
+   "山茱萸",
+   "山药",
+   "泽泻",
+   "牡丹皮",
+   "茯苓"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，用于肝肾阴虚",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "百令胶囊",
+  "aliases": [
+   "百令",
+   "Bailing",
+   "百令胶囊(华东医药)",
+   "发酵冬虫夏草菌粉胶囊",
+   "百令膠囊"
+  ],
+  "atc": "L03AX",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "发酵冬虫夏草菌粉"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，用于肺肾两虚",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "稳心颗粒",
+  "aliases": [
+   "稳心",
+   "Wenxin Keli",
+   "稳心颗粒剂",
+   "稳心颗粒(步长)",
+   "穩心顆粒"
+  ],
+  "atc": "C01EB",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "党参",
+   "黄精",
+   "三七",
+   "琥珀",
+   "甘松"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，开水冲服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "血塞通",
+  "aliases": [
+   "血塞通软胶囊",
+   "Xuesaitong",
+   "三七总皂苷",
+   "血塞通注射液",
+   "三七总皂苷制剂",
+   "血塞通软膠囊"
+  ],
+  "atc": "C01EB",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "三七总皂苷"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，与抗凝药联用注意出血",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "逍遥丸",
+  "aliases": [
+   "逍遥",
+   "Xiaoyao Wan",
+   "逍遥丸(浓缩丸)",
+   "加味逍遥丸",
+   "逍遥散"
+  ],
+  "atc": "A16AX",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "柴胡",
+   "当归",
+   "白芍",
+   "白术",
+   "茯苓",
+   "薄荷",
+   "生姜",
+   "甘草"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，用于肝郁脾虚",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "通心络胶囊",
+  "aliases": [
+   "通心络",
+   "Tongxinluo",
+   "Tongxinluo Capsules",
+   "通心络膠囊"
+  ],
+  "atc": "C01EB",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "人参",
+   "水蛭",
+   "全蝎",
+   "土鳖虫",
+   "蜈蚣",
+   "蝉蜕",
+   "冰片",
+   "赤芍"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，与抗凝药联用需监测",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "速效救心丸",
+  "aliases": [
+   "速效救心",
+   "Suxiao Jiuxin",
+   "Suxiao Jiuxin Wan",
+   "速效救心丸（滴丸）"
+  ],
+  "atc": "C01EB",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "川芎",
+   "冰片"
+  ],
+  "route": "舌下",
+  "route_note": "急性发作时舌下含服，一次4-6丸",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "金匮肾气丸",
+  "aliases": [
+   "金匮肾气",
+   "Jingui Shenqi",
+   "八味地黄丸",
+   "金匮肾气丸(水蜜丸)",
+   "桂附地黄丸类方",
+   "金匮腎气丸"
+  ],
+  "atc": "A16AX",
+  "group": "tcm_or_compound",
+  "ingredients": [
+   "地黄",
+   "山药",
+   "山茱萸",
+   "泽泻",
+   "茯苓",
+   "牡丹皮",
+   "桂枝",
+   "附子"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，阴虚火旺者慎用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "左甲状腺素钠片",
+  "aliases": [
+   "Euthyrox",
+   "左甲状腺素钠",
+   "左甲状腺素鈉片"
+  ],
+  "atc": "H03AA01",
+  "group": "thyroid",
+  "ingredients": [
+   "左甲状腺素钠"
+  ],
+  "route": "口服",
+  "route_note": "晨起空腹服，间隔钙铁4小时",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "阿法骨化醇",
+  "aliases": [
+   "阿法迪三",
+   "Alfacalcidol",
+   "法能"
+  ],
+  "atc": "A11CC03",
+  "group": "vitaminD",
+  "ingredients": [
+   "阿法骨化醇"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，监测血钙",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "乌拉地尔注射液",
+  "aliases": [
+   "压宁定",
+   "Ebrantil",
+   "乌拉地爾注射液"
+  ],
+  "atc": "C02CA06",
+  "group": "α阻滞",
+  "ingredients": [
+   "乌拉地尔"
+  ],
+  "route": "注射",
+  "route_note": "静脉泵入降压，监测血压",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "哌拉西林他唑巴坦注射液",
+  "aliases": [
+   "特治星",
+   "Tazocin"
+  ],
+  "atc": "J01CR05",
+  "group": "β内酰胺酶抑制剂复方",
+  "ingredients": [
+   "哌拉西林",
+   "他唑巴坦"
+  ],
+  "route": "注射",
+  "route_note": "静滴，按肾功能调整剂量",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "伊曲康唑",
+  "aliases": [
+   "斯皮仁诺",
+   "Sporanox",
+   "Itraconazole",
+   "伊曲康唑胶囊",
+   "斯皮仁諾"
+  ],
+  "atc": "J02AC02",
+  "group": "三唑类抗真菌",
+  "ingredients": [
+   "伊曲康唑"
+  ],
+  "route": "口服",
+  "route_note": "餐后即服，胶囊需酸性环境",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "伏立康唑注射液",
+  "aliases": [
+   "威凡",
+   "Vfend"
+  ],
+  "atc": "J02AC03",
+  "group": "三唑类抗真菌",
+  "ingredients": [
+   "伏立康唑"
+  ],
+  "route": "注射",
+  "route_note": "静滴，注意视觉异常与CYP抑制",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C19"
+ },
+ {
+  "generic": "氟康唑注射液",
+  "aliases": [
+   "氟康唑氯化钠",
+   "大扶康注射液",
+   "氟康唑氯化鈉"
+  ],
+  "atc": "J02AC01",
+  "group": "三唑类抗真菌",
+  "ingredients": [
+   "氟康唑"
+  ],
+  "route": "注射",
+  "route_note": "静滴，注意CYP抑制与QT",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "依诺肝素",
+  "aliases": [
+   "克赛",
+   "Clexane",
+   "依諾肝素"
+  ],
+  "atc": "B01AB05",
+  "group": "低分子肝素",
+  "ingredients": [
+   "依诺肝素钠"
+  ],
+  "route": "注射",
+  "route_note": "皮下注射，按体重与肾功能调整，禁肌注",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "那屈肝素",
+  "aliases": [
+   "速碧林",
+   "Fraxiparine"
+  ],
+  "atc": "B01AB06",
+  "group": "低分子肝素",
+  "ingredients": [
+   "那屈肝素钙"
+  ],
+  "route": "注射",
+  "route_note": "皮下注射，按体重调整，监测血小板",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "复方甘草酸苷",
+  "aliases": [
+   "美能",
+   "Stronger Neo-Minophagen",
+   "复方甘草酸苷片",
+   "Stronger Neo-Minophagen C",
+   "甘草酸苷复方制剂",
+   "復方甘草酸苷"
+  ],
+  "atc": "A05BA",
+  "group": "保肝",
+  "ingredients": [
+   "甘草酸苷",
+   "甘氨酸",
+   "蛋氨酸"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，注意低钾与血压",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "多烯磷脂酰胆碱",
+  "aliases": [
+   "易善复",
+   "Essentiale",
+   "多烯磷脂酰胆碱胶囊",
+   "多烯磷脂醯膽鹼"
+  ],
+  "atc": "A05BA",
+  "group": "保肝",
+  "ingredients": [
+   "多烯磷脂酰胆碱"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，餐后服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "水飞蓟宾葡甲胺",
+  "aliases": [
+   "西利宾胺",
+   "Silymarin",
+   "水飞蓟宾",
+   "水飞蓟宾葡甲胺片",
+   "Silibinin Meglumine"
+  ],
+  "atc": "A05BA",
+  "group": "保肝",
+  "ingredients": [
+   "水飞蓟宾"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，餐后服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "静注人免疫球蛋白",
+  "aliases": [
+   "IVIG",
+   "丙种球蛋白",
+   "靜注人免疫球蛋白"
+  ],
+  "atc": "J06BA02",
+  "group": "免疫球蛋白",
+  "ingredients": [
+   "人免疫球蛋白"
+  ],
+  "route": "注射",
+  "route_note": "静脉输注，注意输注速度与肾负荷",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "胸腺肽注射液",
+  "aliases": [
+   "Thymopeptide",
+   "胸腺五肽"
+  ],
+  "atc": "L03AX",
+  "group": "免疫调节",
+  "ingredients": [
+   "胸腺肽"
+  ],
+  "route": "注射",
+  "route_note": "皮下或肌注，注意过敏",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "玻璃酸钠注射液",
+  "aliases": [
+   "施沛特",
+   "Sodium Hyaluronate",
+   "玻璃酸鈉注射液"
+  ],
+  "atc": "M09AX01",
+  "group": "关节腔注射",
+  "ingredients": [
+   "玻璃酸钠"
+  ],
+  "route": "注射",
+  "route_note": "关节腔内注射，每周一次",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "熊去氧胆酸",
+  "aliases": [
+   "优思弗",
+   "Ursofalk",
+   "熊去氧胆酸胶囊",
+   "UDCA",
+   "熊去氧膽酸"
+  ],
+  "atc": "A05AA02",
+  "group": "利胆",
+  "ingredients": [
+   "熊去氧胆酸"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，餐时服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "去甲肾上腺素注射液",
+  "aliases": [
+   "Levophed",
+   "去甲肾上腺素针",
+   "重酒石酸去甲肾上腺素",
+   "去甲腎上腺素注射液"
+  ],
+  "atc": "C01CA03",
+  "group": "升压药",
+  "ingredients": [
+   "重酒石酸去甲肾上腺素"
+  ],
+  "route": "注射",
+  "route_note": "中心静脉泵入，防外渗坏死",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "多巴胺注射液",
+  "aliases": [
+   "Dopamine",
+   "多巴胺针",
+   "盐酸多巴胺注射液"
+  ],
+  "atc": "C01CA04",
+  "group": "升压药",
+  "ingredients": [
+   "盐酸多巴胺"
+  ],
+  "route": "注射",
+  "route_note": "静脉泵入，按血压调整",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "唑来膦酸注射液",
+  "aliases": [
+   "密固达",
+   "Aclasta",
+   "唑來膦酸注射液"
+  ],
+  "atc": "M05BA08",
+  "group": "双膦酸盐",
+  "ingredients": [
+   "唑来膦酸"
+  ],
+  "route": "注射",
+  "route_note": "每年一次静脉输注，输注前充分水化",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "异丙托溴铵",
+  "aliases": [
+   "爱全乐",
+   "Atrovent",
+   "异丙托溴铵气雾剂",
+   "Ipratropium Bromide",
+   "爱全樂"
+  ],
+  "atc": "R03BB01",
+  "group": "吸入抗胆碱",
+  "ingredients": [
+   "异丙托溴铵"
+  ],
+  "route": "吸入",
+  "route_note": "每日三至四次，吸后漱口",
+  "acb": 1,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "利奈唑胺注射液",
+  "aliases": [
+   "斯沃",
+   "Zyvox"
+  ],
+  "atc": "J01XX08",
+  "group": "噁唑烷酮类",
+  "ingredients": [
+   "利奈唑胺"
+  ],
+  "route": "注射",
+  "route_note": "静滴，注意血小板与5-HT能作用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "四环素",
+  "aliases": [
+   "四环素片",
+   "Tetracycline",
+   "四環素"
+  ],
+  "atc": "J01AA07",
+  "group": "四环素类",
+  "ingredients": [
+   "四环素"
+  ],
+  "route": "口服",
+  "route_note": "餐后服，避免与钙铁同服，8岁以下禁用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "替加环素注射液",
+  "aliases": [
+   "泰阁",
+   "Tygacil",
+   "替加環素注射液"
+  ],
+  "atc": "J01AA12",
+  "group": "四环素类",
+  "ingredients": [
+   "替加环素"
+  ],
+  "route": "注射",
+  "route_note": "静滴，广谱，注意恶心呕吐",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "复方氨酚烷胺片",
+  "aliases": [
+   "感康",
+   "Compound Paracetamol",
+   "Compound Paracetamol and Amantadine Tablets",
+   "復方氨酚烷胺片"
+  ],
+  "atc": "R05X",
+  "group": "复方感冒药",
+  "ingredients": [
+   "对乙酰氨基酚",
+   "金刚烷胺",
+   "人工牛黄",
+   "咖啡因",
+   "氯苯那敏"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，含氯苯那敏注意嗜睡",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "感冒灵颗粒",
+  "aliases": [
+   "999感冒灵",
+   "Ganmaoling",
+   "Ganmaoling Granules",
+   "感冒靈顆粒"
+  ],
+  "atc": "R05X",
+  "group": "复方感冒药",
+  "ingredients": [
+   "对乙酰氨基酚",
+   "氯苯那敏",
+   "咖啡因",
+   "三叉苦",
+   "金盏银盘",
+   "野菊花"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，含对乙酰氨基酚勿与退热药叠加",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "酚麻美敏片",
+  "aliases": [
+   "泰诺感冒片",
+   "Tylenol Cold",
+   "泰诺",
+   "泰諾感冒片"
+  ],
+  "atc": "R05X",
+  "group": "复方感冒药",
+  "ingredients": [
+   "对乙酰氨基酚",
+   "伪麻黄碱",
+   "右美沙芬",
+   "氯苯那敏"
+  ],
+  "route": "口服",
+  "route_note": "每日不超过4次，含氯苯那敏注意嗜睡",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氟哌噻吨美利曲辛",
+  "aliases": [
+   "黛力新",
+   "Deanxit",
+   "氟哌噻吨美利曲辛片",
+   "氟哌噻吨/美利曲辛",
+   "Flupentixol/Melitracen"
+  ],
+  "atc": "N06CA",
+  "group": "复方抗抑郁",
+  "ingredients": [
+   "氟哌噻吨",
+   "美利曲辛"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，老年人慎用",
+  "acb": 1,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "双氯芬酸二乙胺乳胶剂",
+  "aliases": [
+   "Voltaren",
+   "Diclofenac diethylamine gel",
+   "雙氯芬酸二乙胺乳膠劑"
+  ],
+  "atc": "M02AA15",
+  "group": "外用-NSAID",
+  "ingredients": [
+   "双氯芬酸二乙胺"
+  ],
+  "route": "外用",
+  "route_note": "每日三至四次，避免破损皮肤",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "尿素乳膏",
+  "aliases": [
+   "尿素霜",
+   "Urea Cream",
+   "尿素软膏",
+   "10%尿素乳膏"
+  ],
+  "atc": "D02AE01",
+  "group": "外用-保湿",
+  "ingredients": [
+   "尿素"
+  ],
+  "route": "外用",
+  "route_note": "每日多次，皲裂处厚涂",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "他克莫司软膏",
+  "aliases": [
+   "普特彼",
+   "Protopic",
+   "他克莫司",
+   "普特彼软膏",
+   "他克莫司乳膏",
+   "Tacrolimus Ointment"
+  ],
+  "atc": "D11AX14",
+  "group": "外用-免疫调节",
+  "ingredients": [
+   "他克莫司"
+  ],
+  "route": "外用",
+  "route_note": "每日两次，避光，不用于感染部位",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "莫匹罗星软膏",
+  "aliases": [
+   "百多邦",
+   "Bactroban",
+   "莫匹罗星",
+   "Mupirocin ointment",
+   "莫匹羅星软膏"
+  ],
+  "atc": "D06AX09",
+  "group": "外用-抗菌",
+  "ingredients": [
+   "莫匹罗星"
+  ],
+  "route": "外用",
+  "route_note": "每日三次，局部涂抹",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "炉甘石洗剂",
+  "aliases": [
+   "炉甘石",
+   "Calamine",
+   "复方炉甘石",
+   "复方炉甘石洗剂",
+   "炉甘石洗液",
+   "Calamine Lotion",
+   "炉甘石洗劑"
+  ],
+  "atc": "D04AA",
+  "group": "外用-止痒",
+  "ingredients": [
+   "炉甘石",
+   "氧化锌",
+   "甘油"
+  ],
+  "route": "外用",
+  "route_note": "每日多次，摇匀后涂",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "卤米松乳膏",
+  "aliases": [
+   "澳能",
+   "Halometasone",
+   "卤米松",
+   "澳能乳膏",
+   "卤米松三氯生乳膏",
+   "Halometasone Cream"
+  ],
+  "atc": "D07AC12",
+  "group": "外用-糖皮质激素",
+  "ingredients": [
+   "卤米松"
+  ],
+  "route": "外用",
+  "route_note": "每日一至两次，薄涂，避免长期大面积",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "糠酸莫米松乳膏",
+  "aliases": [
+   "艾洛松",
+   "Elocon",
+   "糠酸莫米松",
+   "Mometasone furoate cream"
+  ],
+  "atc": "D07AC13",
+  "group": "外用-糖皮质激素",
+  "ingredients": [
+   "糠酸莫米松"
+  ],
+  "route": "外用",
+  "route_note": "每日一次，薄涂，面部与皱褶处慎用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "头孢呋辛注射液",
+  "aliases": [
+   "Zinacef",
+   "头孢呋辛钠",
+   "頭孢呋辛注射液"
+  ],
+  "atc": "J01DC02",
+  "group": "头孢菌素",
+  "ingredients": [
+   "头孢呋辛钠"
+  ],
+  "route": "注射",
+  "route_note": "静脉给药，肾功能不全需减量",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "头孢曲松注射液",
+  "aliases": [
+   "罗氏芬",
+   "Rocephin",
+   "頭孢曲松注射液"
+  ],
+  "atc": "J01DD04",
+  "group": "头孢菌素",
+  "ingredients": [
+   "头孢曲松钠"
+  ],
+  "route": "注射",
+  "route_note": "每日一次静滴，与含钙输液不可同管",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "头孢哌酮舒巴坦注射液",
+  "aliases": [
+   "舒普深",
+   "Sulperazon",
+   "頭孢哌酮舒巴坦注射液"
+  ],
+  "atc": "J01DD62",
+  "group": "头孢菌素复方",
+  "ingredients": [
+   "头孢哌酮",
+   "舒巴坦"
+  ],
+  "route": "注射",
+  "route_note": "静滴，注意凝血功能与双硫仑样反应",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "康柏西普注射液",
+  "aliases": [
+   "朗沐",
+   "Conbercept",
+   "康柏西普眼用注射液"
+  ],
+  "atc": "S01LA05",
+  "group": "抗VEGF",
+  "ingredients": [
+   "康柏西普"
+  ],
+  "route": "注射",
+  "route_note": "玻璃体腔注射，注意眼内感染",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "司来吉兰",
+  "aliases": [
+   "金思平",
+   "Selegiline",
+   "盐酸司来吉兰",
+   "司立吉林",
+   "咪多吡",
+   "司來吉兰"
+  ],
+  "atc": "N04BD01",
+  "group": "抗帕金森",
+  "ingredients": [
+   "盐酸司来吉兰"
+  ],
+  "route": "口服",
+  "route_note": "早餐后服，避免夜间使用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "多巴丝肼",
+  "aliases": [
+   "美多芭",
+   "Madopar",
+   "左旋多巴/苄丝肼"
+  ],
+  "atc": "N04BA02",
+  "group": "抗帕金森",
+  "ingredients": [
+   "左旋多巴",
+   "苄丝肼"
+  ],
+  "route": "口服",
+  "route_note": "餐前服，与蛋白餐间隔，注意剂末现象",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "恩他卡朋",
+  "aliases": [
+   "珂丹",
+   "Comtan",
+   "Entacapone"
+  ],
+  "atc": "N04BX02",
+  "group": "抗帕金森",
+  "ingredients": [
+   "恩他卡朋"
+  ],
+  "route": "口服",
+  "route_note": "与左旋多巴同服，尿色变深",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "普拉克索",
+  "aliases": [
+   "森福罗",
+   "Sifrol",
+   "Pramipexole",
+   "森福羅"
+  ],
+  "atc": "N04BC05",
+  "group": "抗帕金森",
+  "ingredients": [
+   "普拉克索"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，注意嗜睡与冲动控制障碍",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "罗匹尼罗",
+  "aliases": [
+   "力奥来素",
+   "Requip",
+   "力备",
+   "Ropinirole",
+   "羅匹尼羅"
+  ],
+  "atc": "N04BC04",
+  "group": "抗帕金森",
+  "ingredients": [
+   "盐酸罗匹尼罗"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，注意嗜睡与体位性低血压",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "罗替高汀",
+  "aliases": [
+   "纽普罗",
+   "Neupro",
+   "罗替高汀贴剂",
+   "罗替戈汀",
+   "Rotigotine",
+   "优普洛",
+   "羅替高汀"
+  ],
+  "atc": "N04BC09",
+  "group": "抗帕金森",
+  "ingredients": [
+   "罗替高汀"
+  ],
+  "route": "外用",
+  "route_note": "每日一次贴敷，注意皮肤反应与嗜睡",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "金刚烷胺",
+  "aliases": [
+   "金刚烷胺片",
+   "Amantadine",
+   "盐酸金刚烷胺",
+   "Symmetrel"
+  ],
+  "atc": "N04BB01",
+  "group": "抗帕金森",
+  "ingredients": [
+   "盐酸金刚烷胺"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，肾排需调整，注意幻觉",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "伊伐布雷定",
+  "aliases": [
+   "可兰特",
+   "Procoralan",
+   "盐酸伊伐布雷定",
+   "Ivabradine"
+  ],
+  "atc": "C01EB17",
+  "group": "抗心衰",
+  "ingredients": [
+   "盐酸伊伐布雷定"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，餐时服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "沙库巴曲缬沙坦",
+  "aliases": [
+   "诺欣妥",
+   "Entresto",
+   "沙库巴曲缬沙坦钠",
+   "沙库巴曲/缬沙坦",
+   "LCZ696",
+   "諾欣妥"
+  ],
+  "atc": "C09DX04",
+  "group": "抗心衰ARNI",
+  "ingredients": [
+   "沙库巴曲",
+   "缬沙坦"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，与ACEI互换需间隔36小时",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "阿戈美拉汀",
+  "aliases": [
+   "维度新",
+   "Valdoxan",
+   "阿戈美拉汀片",
+   "Agomelatine",
+   "維度新"
+  ],
+  "atc": "N06AX22",
+  "group": "抗抑郁",
+  "ingredients": [
+   "阿戈美拉汀"
+  ],
+  "route": "口服",
+  "route_note": "睡前服，监测肝功能",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP1A2"
+ },
+ {
+  "generic": "丁螺环酮",
+  "aliases": [
+   "奇比特",
+   "Buspirone",
+   "盐酸丁螺环酮",
+   "布斯哌隆",
+   "Buspar",
+   "丁螺环酮片",
+   "丁螺環酮"
+  ],
+  "atc": "N05BE01",
+  "group": "抗焦虑",
+  "ingredients": [
+   "盐酸丁螺环酮"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，起效需约2周",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "坦度螺酮",
+  "aliases": [
+   "希德",
+   "Tandospirone",
+   "枸橼酸坦度螺酮",
+   "坦度螺酮片",
+   "Sediel"
+  ],
+  "atc": "N05BE02",
+  "group": "抗焦虑",
+  "ingredients": [
+   "枸橼酸坦度螺酮"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，餐后服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "丙硫氧嘧啶",
+  "aliases": [
+   "丙赛优",
+   "PTU",
+   "丙硫氧嘧啶片",
+   "Propylthiouracil",
+   "丙賽優"
+  ],
+  "atc": "H03BB02",
+  "group": "抗甲状腺药",
+  "ingredients": [
+   "丙硫氧嘧啶"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，警惕肝损伤与粒细胞缺乏",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "甲巯咪唑",
+  "aliases": [
+   "赛治",
+   "Tapazole",
+   "他巴唑",
+   "甲巯咪唑片",
+   "賽治"
+  ],
+  "atc": "H03BB02",
+  "group": "抗甲状腺药",
+  "ingredients": [
+   "甲巯咪唑"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，警惕粒细胞缺乏",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "伐昔洛韦",
+  "aliases": [
+   "明竹欣",
+   "Valtrex",
+   "盐酸伐昔洛韦",
+   "Valacyclovir",
+   "维德思",
+   "伐昔洛韋"
+  ],
+  "atc": "J05AB11",
+  "group": "抗病毒",
+  "ingredients": [
+   "盐酸伐昔洛韦"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，充分水化",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "利巴韦林",
+  "aliases": [
+   "病毒唑",
+   "Ribavirin",
+   "利巴韦林片",
+   "三氮唑核苷",
+   "Rebetol",
+   "Copegus",
+   "利巴韋林"
+  ],
+  "atc": "J05AB04",
+  "group": "抗病毒",
+  "ingredients": [
+   "利巴韦林"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，注意溶血与致畸",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "富马酸替诺福韦",
+  "aliases": [
+   "韦瑞德",
+   "Tenofovir",
+   "替诺福韦",
+   "替诺福韦二吡呋酯",
+   "富马酸替诺福韦二吡呋酯",
+   "TDF",
+   "Viread",
+   "富马酸替諾福韋"
+  ],
+  "atc": "J05AF07",
+  "group": "抗病毒",
+  "ingredients": [
+   "富马酸替诺福韦二吡呋酯"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，注意肾与骨密度",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "恩替卡韦",
+  "aliases": [
+   "博路定",
+   "Baraclude",
+   "恩替卡韦片",
+   "Entecavir",
+   "恩替卡韦分散片",
+   "恩替卡韋"
+  ],
+  "atc": "J05AF10",
+  "group": "抗病毒",
+  "ingredients": [
+   "恩替卡韦"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，空腹服，肾排需调整",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "更昔洛韦注射液",
+  "aliases": [
+   "赛美维",
+   "Cymevene",
+   "更昔洛韋注射液"
+  ],
+  "atc": "J05AB06",
+  "group": "抗病毒",
+  "ingredients": [
+   "更昔洛韦钠"
+  ],
+  "route": "注射",
+  "route_note": "静滴，骨髓抑制，需充分水化",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "阿昔洛韦注射液",
+  "aliases": [
+   "阿昔洛韦钠",
+   "无环鸟苷注射液",
+   "阿昔洛韋注射液"
+  ],
+  "atc": "J05AB01",
+  "group": "抗病毒",
+  "ingredients": [
+   "阿昔洛韦"
+  ],
+  "route": "注射",
+  "route_note": "静滴，充分水化防结晶性肾病",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "丙戊酸钠",
+  "aliases": [
+   "德巴金",
+   "Depakine",
+   "丙戊酸",
+   "Sodium Valproate",
+   "丙戊酸鈉"
+  ],
+  "atc": "N03AG01",
+  "group": "抗癫痫",
+  "ingredients": [
+   "丙戊酸钠"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，监测肝功与血药浓度",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "卡马西平",
+  "aliases": [
+   "得理多",
+   "Tegretol",
+   "卡马西平片",
+   "Carbamazepine"
+  ],
+  "atc": "N03AF01",
+  "group": "抗癫痫",
+  "ingredients": [
+   "卡马西平"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，强CYP诱导剂，注意低钠",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4"
+ },
+ {
+  "generic": "奥卡西平",
+  "aliases": [
+   "曲莱",
+   "Trileptal",
+   "奥卡西平片",
+   "Oxcarbazepine",
+   "奧卡西平"
+  ],
+  "atc": "N03AF02",
+  "group": "抗癫痫",
+  "ingredients": [
+   "奥卡西平"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，注意低钠血症",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "左乙拉西坦",
+  "aliases": [
+   "开浦兰",
+   "Keppra",
+   "左乙拉西坦片",
+   "Levetiracetam",
+   "開浦兰"
+  ],
+  "atc": "N03AX14",
+  "group": "抗癫痫",
+  "ingredients": [
+   "左乙拉西坦"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，肾排需调整，注意情绪行为改变",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "托吡酯",
+  "aliases": [
+   "妥泰",
+   "Topamax",
+   "托吡酯片",
+   "Topiramate"
+  ],
+  "atc": "N03AX11",
+  "group": "抗癫痫",
+  "ingredients": [
+   "托吡酯"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，注意肾结石与认知影响",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "拉莫三嗪",
+  "aliases": [
+   "利必通",
+   "Lamictal",
+   "拉莫三嗪片",
+   "Lamotrigine"
+  ],
+  "atc": "N03AX09",
+  "group": "抗癫痫",
+  "ingredients": [
+   "拉莫三嗪"
+  ],
+  "route": "口服",
+  "route_note": "小剂量起始缓慢加量，警惕皮疹",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "苯巴比妥",
+  "aliases": [
+   "鲁米那",
+   "Phenobarbital",
+   "Luminal",
+   "魯米那"
+  ],
+  "atc": "N03AA02",
+  "group": "抗癫痫",
+  "ingredients": [
+   "苯巴比妥"
+  ],
+  "route": "口服",
+  "route_note": "睡前服，老年人易蓄积，注意跌倒",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C9"
+ },
+ {
+  "generic": "特比萘芬",
+  "aliases": [
+   "兰美抒",
+   "Lamisil",
+   "盐酸特比萘芬"
+  ],
+  "atc": "D01AE15",
+  "group": "抗真菌",
+  "ingredients": [
+   "盐酸特比萘芬"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，监测肝功",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "倍他司汀",
+  "aliases": [
+   "敏使朗",
+   "Betahistine",
+   "Betaserc",
+   "甲磺酸倍他司汀"
+  ],
+  "atc": "N07CA01",
+  "group": "抗眩晕",
+  "ingredients": [
+   "甲磺酸倍他司汀"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，餐后服，消化性溃疡者慎用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "呋喃妥因",
+  "aliases": [
+   "呋喃妥因片",
+   "Macrobid",
+   "呋喃坦啶",
+   "硝呋妥因",
+   "Nitrofurantoin",
+   "Macrodantin"
+  ],
+  "atc": "J01XE01",
+  "group": "抗菌",
+  "ingredients": [
+   "呋喃妥因"
+  ],
+  "route": "口服",
+  "route_note": "餐时服，用于下尿路感染",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "肝素钠",
+  "aliases": [
+   "肝素",
+   "Heparin",
+   "肝素鈉"
+  ],
+  "atc": "B01AB01",
+  "group": "普通肝素",
+  "ingredients": [
+   "肝素钠"
+  ],
+  "route": "注射",
+  "route_note": "静脉或皮下给药，监测APTT与血小板",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "卡泊芬净注射液",
+  "aliases": [
+   "科赛斯",
+   "Cancidas",
+   "卡泊芬淨注射液"
+  ],
+  "atc": "J02AX04",
+  "group": "棘白菌素",
+  "ingredients": [
+   "醋酸卡泊芬净"
+  ],
+  "route": "注射",
+  "route_note": "静滴，肝功异常者调整",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "蒙脱石散",
+  "aliases": [
+   "思密达",
+   "Smecta",
+   "蒙脱石",
+   "思密達"
+  ],
+  "atc": "A07BC05",
+  "group": "止泻",
+  "ingredients": [
+   "蒙脱石"
+  ],
+  "route": "口服",
+  "route_note": "餐前空腹服，与其他药间隔1小时",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "卡络磺钠注射液",
+  "aliases": [
+   "Carbazochrome",
+   "卡络磺钠针",
+   "卡络磺鈉注射液"
+  ],
+  "atc": "B02BX",
+  "group": "止血药",
+  "ingredients": [
+   "卡络磺钠"
+  ],
+  "route": "注射",
+  "route_note": "静滴，用于出血辅助治疗",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氨甲环酸",
+  "aliases": [
+   "妥塞敏",
+   "Tranexamic Acid",
+   "氨甲环酸片",
+   "氨甲环酸注射液",
+   "氨甲環酸"
+  ],
+  "atc": "B02AA02",
+  "group": "止血药",
+  "ingredients": [
+   "氨甲环酸"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，血栓风险者慎用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "蛇毒血凝酶注射液",
+  "aliases": [
+   "巴曲亭",
+   "Hemocoagulase",
+   "血凝酶"
+  ],
+  "atc": "B02BX",
+  "group": "止血药",
+  "ingredients": [
+   "蛇毒血凝酶"
+  ],
+  "route": "注射",
+  "route_note": "静注或肌注，注意过敏",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "左氧氟沙星注射液",
+  "aliases": [
+   "可乐必妥注射液",
+   "左克",
+   "左氧氟沙星氯化钠",
+   "可樂必妥注射液"
+  ],
+  "atc": "J01MA12",
+  "group": "氟喹诺酮",
+  "ingredients": [
+   "左氧氟沙星"
+  ],
+  "route": "注射",
+  "route_note": "静滴，避免与含铝镁制剂同服，注意肌腱与QT",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "莫西沙星注射液",
+  "aliases": [
+   "莫西沙星氯化钠",
+   "盐酸莫西沙星",
+   "莫西沙星氯化鈉"
+  ],
+  "atc": "J01MA14",
+  "group": "氟喹诺酮",
+  "ingredients": [
+   "盐酸莫西沙星"
+  ],
+  "route": "注射",
+  "route_note": "静滴，注意QT延长，不与含铝镁制剂同用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "复方消化酶",
+  "aliases": [
+   "达吉",
+   "Combizym",
+   "复方消化酶胶囊",
+   "復方消化酶"
+  ],
+  "atc": "A09AA02",
+  "group": "消化酶",
+  "ingredients": [
+   "胃蛋白酶",
+   "胰酶",
+   "淀粉酶"
+  ],
+  "route": "口服",
+  "route_note": "餐后服，勿嚼碎",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "甘油果糖注射液",
+  "aliases": [
+   "固利压",
+   "Glycerol Fructose",
+   "固利壓"
+  ],
+  "atc": "B05BC",
+  "group": "渗透性利尿",
+  "ingredients": [
+   "甘油",
+   "果糖"
+  ],
+  "route": "注射",
+  "route_note": "静滴，用于降颅压",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "甘露醇注射液",
+  "aliases": [
+   "Mannitol",
+   "甘露醇针"
+  ],
+  "atc": "B05BC01",
+  "group": "渗透性利尿",
+  "ingredients": [
+   "甘露醇"
+  ],
+  "route": "注射",
+  "route_note": "快速静滴，监测尿量与电解质",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "溴芬酸钠滴眼液",
+  "aliases": [
+   "普罗纳克",
+   "Bromfenac",
+   "溴芬酸钠眼液",
+   "普罗纳克滴眼液",
+   "溴芬酸滴眼液",
+   "Bromfenac Eye Drops",
+   "溴芬酸鈉滴眼液"
+  ],
+  "atc": "S01BC11",
+  "group": "滴眼-NSAID",
+  "ingredients": [
+   "溴芬酸钠"
+  ],
+  "route": "滴眼",
+  "route_note": "每日两次，术后抗炎",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "卡替洛尔滴眼液",
+  "aliases": [
+   "美开朗",
+   "Mikelan",
+   "盐酸卡替洛尔",
+   "美开朗滴眼液",
+   "盐酸卡替洛尔滴眼液",
+   "Carteolol Eye Drops",
+   "卡替洛爾滴眼液"
+  ],
+  "atc": "S01ED04",
+  "group": "滴眼-β阻滞",
+  "ingredients": [
+   "盐酸卡替洛尔"
+  ],
+  "route": "滴眼",
+  "route_note": "每日两次，哮喘患者慎用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "噻吗洛尔滴眼液",
+  "aliases": [
+   "噻吗心安",
+   "Timoptic",
+   "马来酸噻吗洛尔滴眼液",
+   "Timolol",
+   "噻吗心安滴眼液",
+   "噻吗洛爾滴眼液"
+  ],
+  "atc": "S01ED01",
+  "group": "滴眼-β阻滞",
+  "ingredients": [
+   "马来酸噻吗洛尔"
+  ],
+  "route": "滴眼",
+  "route_note": "每日两次，滴后压迫泪囊，哮喘慎用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "玻璃酸钠滴眼液",
+  "aliases": [
+   "爱丽",
+   "Hyalein",
+   "海露",
+   "透明质酸钠滴眼液",
+   "玻璃酸鈉滴眼液"
+  ],
+  "atc": "S01XA20",
+  "group": "滴眼-人工泪液",
+  "ingredients": [
+   "玻璃酸钠"
+  ],
+  "route": "滴眼",
+  "route_note": "每日多次，缓解干眼",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "拉坦前列素滴眼液",
+  "aliases": [
+   "适利达",
+   "Xalatan",
+   "拉坦前列素",
+   "Latanoprost",
+   "適利達"
+  ],
+  "atc": "S01EE01",
+  "group": "滴眼-前列腺素",
+  "ingredients": [
+   "拉坦前列素"
+  ],
+  "route": "滴眼",
+  "route_note": "每晚一次，注意虹膜色素加深",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "妥布霉素滴眼液",
+  "aliases": [
+   "托百士",
+   "Tobrex",
+   "妥布霉素眼液",
+   "托百士滴眼液",
+   "Tobramycin Eye Drops",
+   "妥布黴素滴眼液"
+  ],
+  "atc": "S01AA12",
+  "group": "滴眼-抗菌",
+  "ingredients": [
+   "妥布霉素"
+  ],
+  "route": "滴眼",
+  "route_note": "每日三至四次，注意耐药",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "左氧氟沙星滴眼液",
+  "aliases": [
+   "可乐必妥滴眼液",
+   "Cravit",
+   "左氧氟沙星眼液",
+   "利复星滴眼液",
+   "Levofloxacin Eye Drops",
+   "可樂必妥滴眼液"
+  ],
+  "atc": "S01AE05",
+  "group": "滴眼-抗菌",
+  "ingredients": [
+   "左氧氟沙星"
+  ],
+  "route": "滴眼",
+  "route_note": "每日三至五次，滴后压迫泪囊",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "布林佐胺滴眼液",
+  "aliases": [
+   "派立明",
+   "Azopt",
+   "布林佐胺",
+   "Brinzolamide"
+  ],
+  "atc": "S01EC04",
+  "group": "滴眼-碳酸酐酶抑制剂",
+  "ingredients": [
+   "布林佐胺"
+  ],
+  "route": "滴眼",
+  "route_note": "每日两次，滴后压迫泪囊",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "羟甲唑啉滴鼻液",
+  "aliases": [
+   "达芬霖",
+   "Otrivin",
+   "羟甲唑啉鼻喷雾剂",
+   "Oxymetazoline",
+   "羥甲唑啉滴鼻液"
+  ],
+  "atc": "R01AA05",
+  "group": "滴鼻-减充血剂",
+  "ingredients": [
+   "盐酸羟甲唑啉"
+  ],
+  "route": "滴鼻",
+  "route_note": "每日不超过2次，连续使用不超过7天",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "奥曲肽",
+  "aliases": [
+   "善宁",
+   "Sandostatin",
+   "奧曲肽"
+  ],
+  "atc": "H01CB02",
+  "group": "生长抑素类似物",
+  "ingredients": [
+   "奥曲肽"
+  ],
+  "route": "注射",
+  "route_note": "皮下或静脉给药，抑制分泌",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "生长抑素",
+  "aliases": [
+   "思他宁",
+   "Stilamin",
+   "生長抑素"
+  ],
+  "atc": "H01CB01",
+  "group": "生长抑素类似物",
+  "ingredients": [
+   "生长抑素"
+  ],
+  "route": "注射",
+  "route_note": "静脉泵入，用于消化道出血",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氯化钾注射液",
+  "aliases": [
+   "Potassium Chloride",
+   "补钾液",
+   "氯化鉀注射液"
+  ],
+  "atc": "A12BA01",
+  "group": "电解质",
+  "ingredients": [
+   "氯化钾"
+  ],
+  "route": "注射",
+  "route_note": "稀释后静滴，禁静推，监测血钾",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "硫酸镁注射液",
+  "aliases": [
+   "Magnesium Sulfate",
+   "硫酸镁针",
+   "硫酸鎂注射液"
+  ],
+  "atc": "A12CC02",
+  "group": "电解质",
+  "ingredients": [
+   "硫酸镁"
+  ],
+  "route": "注射",
+  "route_note": "稀释静滴，监测呼吸与腱反射",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "葡萄糖酸钙注射液",
+  "aliases": [
+   "Calcium Gluconate",
+   "葡萄糖酸钙针",
+   "葡萄糖酸鈣注射液"
+  ],
+  "atc": "A12AA03",
+  "group": "电解质",
+  "ingredients": [
+   "葡萄糖酸钙"
+  ],
+  "route": "注射",
+  "route_note": "缓慢静注，注意心律失常",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "门冬氨酸钾镁注射液",
+  "aliases": [
+   "脉安定",
+   "Potassium Magnesium Aspartate",
+   "门冬氨酸鉀鎂注射液"
+  ],
+  "atc": "A12BA30",
+  "group": "电解质",
+  "ingredients": [
+   "门冬氨酸钾",
+   "门冬氨酸镁"
+  ],
+  "route": "注射",
+  "route_note": "静滴，注意血钾与心率",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "替硝唑",
+  "aliases": [
+   "替硝唑片",
+   "Tinidazole",
+   "服净"
+  ],
+  "atc": "J01XD02",
+  "group": "硝基咪唑类",
+  "ingredients": [
+   "替硝唑"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，用药期间禁酒",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "替硝唑注射液",
+  "aliases": [
+   "替硝唑针",
+   "替硝唑注射剂"
+  ],
+  "atc": "J01XD02",
+  "group": "硝基咪唑类",
+  "ingredients": [
+   "替硝唑"
+  ],
+  "route": "注射",
+  "route_note": "静滴，用药期间禁酒",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "甲硝唑注射液",
+  "aliases": [
+   "甲硝唑氯化钠",
+   "灭滴灵注射液",
+   "甲硝唑氯化鈉"
+  ],
+  "atc": "J01XD01",
+  "group": "硝基咪唑类",
+  "ingredients": [
+   "甲硝唑"
+  ],
+  "route": "注射",
+  "route_note": "静滴，用药期间禁酒",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "单硝酸异山梨酯缓释片",
+  "aliases": [
+   "依姆多",
+   "Isosorbide",
+   "单硝酸异山梨酯緩釋片"
+  ],
+  "atc": "C01DA14",
+  "group": "硝酸酯",
+  "ingredients": [
+   "单硝酸异山梨酯"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，需留无硝酸酯间期",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "硝酸甘油注射液",
+  "aliases": [
+   "Nitrostat IV",
+   "硝酸甘油针"
+  ],
+  "atc": "C01DA02",
+  "group": "硝酸酯",
+  "ingredients": [
+   "硝酸甘油"
+  ],
+  "route": "注射",
+  "route_note": "静脉泵入，避光，警惕低血压与耐药",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "硝酸甘油片",
+  "aliases": [
+   "耐绞宁",
+   "Nitrostat",
+   "硝酸甘油",
+   "Nitroglycerin Tablets",
+   "耐绞寧"
+  ],
+  "atc": "C01DA02",
+  "group": "硝酸酯",
+  "ingredients": [
+   "硝酸甘油"
+  ],
+  "route": "舌下",
+  "route_note": "发作时舌下含服，坐位用药防跌倒",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "亚胺培南西司他丁注射液",
+  "aliases": [
+   "泰能",
+   "Tienam"
+  ],
+  "atc": "J01DH51",
+  "group": "碳青霉烯",
+  "ingredients": [
+   "亚胺培南",
+   "西司他丁"
+  ],
+  "route": "注射",
+  "route_note": "静滴，中枢不良反应风险，癫痫史慎用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "美罗培南注射液",
+  "aliases": [
+   "美平",
+   "Meropenem",
+   "美羅培南注射液"
+  ],
+  "atc": "J01DH02",
+  "group": "碳青霉烯",
+  "ingredients": [
+   "美罗培南"
+  ],
+  "route": "注射",
+  "route_note": "静滴，按肾功能调整",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "司维拉姆",
+  "aliases": [
+   "雷诺捷",
+   "Renagel",
+   "盐酸司维拉姆",
+   "碳酸司维拉姆",
+   "司維拉姆"
+  ],
+  "atc": "V03AE02",
+  "group": "磷结合剂",
+  "ingredients": [
+   "盐酸司维拉姆"
+  ],
+  "route": "口服",
+  "route_note": "餐中服，注意胃肠道反应",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "碳酸镧",
+  "aliases": [
+   "福斯利诺",
+   "Fosrenol",
+   "碳酸镧咀嚼片",
+   "福斯利諾"
+  ],
+  "atc": "V03AE03",
+  "group": "磷结合剂",
+  "ingredients": [
+   "碳酸镧"
+  ],
+  "route": "口服",
+  "route_note": "餐中嚼服，用于高磷血症",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "磷霉素氨丁三醇",
+  "aliases": [
+   "磷霉素",
+   "Monuril",
+   "磷霉素氨丁三醇散",
+   "磷霉素氨丁三醇颗粒",
+   "磷黴素氨丁三醇"
+  ],
+  "atc": "J01XX01",
+  "group": "磷霉素类",
+  "ingredients": [
+   "磷霉素氨丁三醇"
+  ],
+  "route": "口服",
+  "route_note": "空腹溶服，用于单纯性尿路感染",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "奥拉西坦",
+  "aliases": [
+   "欧兰同",
+   "Oxiracetam",
+   "奥拉西坦胶囊",
+   "奧拉西坦"
+  ],
+  "atc": "N06BX03",
+  "group": "神经营养",
+  "ingredients": [
+   "奥拉西坦"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，肾排需调整",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "胞磷胆碱",
+  "aliases": [
+   "胞二磷胆碱",
+   "Citicoline",
+   "CDPC",
+   "胞磷膽鹼"
+  ],
+  "atc": "N06BX06",
+  "group": "神经营养",
+  "ingredients": [
+   "胞磷胆碱钠"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，餐后服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "艾地苯醌",
+  "aliases": [
+   "金博瑞",
+   "Idebenone",
+   "艾地苯醌片"
+  ],
+  "atc": "N06BX13",
+  "group": "神经营养",
+  "ingredients": [
+   "艾地苯醌"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，餐后服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "地塞米松注射液",
+  "aliases": [
+   "氟美松",
+   "Dexamethasone"
+  ],
+  "atc": "H02AB02",
+  "group": "糖皮质激素",
+  "ingredients": [
+   "地塞米松磷酸钠"
+  ],
+  "route": "注射",
+  "route_note": "可静注或肌注，注意血糖与感染风险",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "甲泼尼龙注射液",
+  "aliases": [
+   "甲强龙",
+   "Solu-Medrol",
+   "甲泼尼龍注射液"
+  ],
+  "atc": "H02AB04",
+  "group": "糖皮质激素",
+  "ingredients": [
+   "甲泼尼龙琥珀酸钠"
+  ],
+  "route": "注射",
+  "route_note": "静脉给药，长期用需渐减，监测血糖血压",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "万古霉素注射液",
+  "aliases": [
+   "稳可信",
+   "Vancomycin",
+   "万古黴素注射液"
+  ],
+  "atc": "J01XA01",
+  "group": "糖肽类抗菌药",
+  "ingredients": [
+   "盐酸万古霉素"
+  ],
+  "route": "注射",
+  "route_note": "静滴时间≥60分钟，监测谷浓度与肾功能",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "甲钴胺注射液",
+  "aliases": [
+   "弥可保注射液",
+   "甲基维生素B12",
+   "甲钴胺针"
+  ],
+  "atc": "B03BA03",
+  "group": "维生素B12",
+  "ingredients": [
+   "甲钴胺"
+  ],
+  "route": "注射",
+  "route_note": "肌肉注射，避光",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "维生素K1注射液",
+  "aliases": [
+   "phytomenadione",
+   "维生素K1针",
+   "維生素K1注射液"
+  ],
+  "atc": "B02BA01",
+  "group": "维生素K",
+  "ingredients": [
+   "维生素K1"
+  ],
+  "route": "注射",
+  "route_note": "肌注或缓慢静注，拮抗华法林过量",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "替普瑞酮",
+  "aliases": [
+   "施维舒",
+   "Teprenone",
+   "替普瑞酮胶囊",
+   "施維舒"
+  ],
+  "atc": "A02BX06",
+  "group": "胃黏膜保护",
+  "ingredients": [
+   "替普瑞酮"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，餐后服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "枸橼酸铋钾",
+  "aliases": [
+   "丽珠得乐",
+   "Bismuth",
+   "胶体次枸橼酸铋",
+   "Bismuth Potassium Citrate",
+   "枸橼酸铋鉀"
+  ],
+  "atc": "A02BX05",
+  "group": "胃黏膜保护",
+  "ingredients": [
+   "枸橼酸铋钾"
+  ],
+  "route": "口服",
+  "route_note": "每日四次，服用期间大便变黑",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "瑞巴派特",
+  "aliases": [
+   "膜固思达",
+   "Rebamipide",
+   "瑞巴派特片",
+   "膜固思達"
+  ],
+  "atc": "A02BX14",
+  "group": "胃黏膜保护",
+  "ingredients": [
+   "瑞巴派特"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，餐后服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "硫糖铝",
+  "aliases": [
+   "胃溃宁",
+   "Sucralfate",
+   "舒可捷",
+   "硫糖铝混悬液",
+   "胃溃寧"
+  ],
+  "atc": "A02BX02",
+  "group": "胃黏膜保护",
+  "ingredients": [
+   "硫糖铝"
+  ],
+  "route": "口服",
+  "route_note": "餐前空腹嚼服，避免与其他药同服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "赖脯胰岛素",
+  "aliases": [
+   "优泌乐",
+   "Humalog",
+   "赖脯胰岛素注射液",
+   "賴脯胰岛素"
+  ],
+  "atc": "A10AB04",
+  "group": "胰岛素-速效",
+  "ingredients": [
+   "赖脯胰岛素"
+  ],
+  "route": "注射",
+  "route_note": "餐前0-15分钟皮下注射",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "门冬胰岛素",
+  "aliases": [
+   "诺和锐",
+   "速秀霖",
+   "NovoRapid",
+   "諾和锐"
+  ],
+  "atc": "A10AB05",
+  "group": "胰岛素-速效",
+  "ingredients": [
+   "门冬胰岛素"
+  ],
+  "route": "注射",
+  "route_note": "餐前即刻皮下注射",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "德谷胰岛素",
+  "aliases": [
+   "诺和达",
+   "Tresiba",
+   "諾和達"
+  ],
+  "atc": "A10AE06",
+  "group": "胰岛素-长效",
+  "ingredients": [
+   "德谷胰岛素"
+  ],
+  "route": "注射",
+  "route_note": "每日一次皮下注射，剂量按空腹血糖调整",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "甘精胰岛素",
+  "aliases": [
+   "来得时",
+   "长秀霖",
+   "Lantus",
+   "來得时"
+  ],
+  "atc": "A10AE04",
+  "group": "胰岛素-长效",
+  "ingredients": [
+   "甘精胰岛素"
+  ],
+  "route": "注射",
+  "route_note": "每日固定时间皮下注射一次",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "达托霉素注射液",
+  "aliases": [
+   "克必信",
+   "Cubicin",
+   "達托黴素注射液"
+  ],
+  "atc": "J01XX09",
+  "group": "脂肽类",
+  "ingredients": [
+   "达托霉素"
+  ],
+  "route": "注射",
+  "route_note": "静滴，不可用于肺部感染",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "丁苯酞",
+  "aliases": [
+   "恩必普",
+   "Butylphthalide",
+   "NBP",
+   "丁苯酞软胶囊"
+  ],
+  "atc": "N07XX",
+  "group": "脑血管药",
+  "ingredients": [
+   "丁苯酞"
+  ],
+  "route": "口服",
+  "route_note": "每日三次，餐前服，用于缺血性卒中",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "多索茶碱",
+  "aliases": [
+   "安赛玛",
+   "Doxofylline",
+   "多索茶碱片",
+   "多索茶鹼"
+  ],
+  "atc": "R03DA11",
+  "group": "茶碱类",
+  "ingredients": [
+   "多索茶碱"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，治疗窗较宽",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氨茶碱注射液",
+  "aliases": [
+   "Aminophylline",
+   "氨茶碱针",
+   "氨茶碱",
+   "氨茶鹼注射液"
+  ],
+  "atc": "R03DA05",
+  "group": "茶碱类",
+  "ingredients": [
+   "氨茶碱"
+  ],
+  "route": "注射",
+  "route_note": "稀释后缓慢静滴，治疗窗窄",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "复方α酮酸",
+  "aliases": [
+   "开同",
+   "Ketosteril",
+   "复方α-酮酸片",
+   "復方α酮酸"
+  ],
+  "atc": "V06DD",
+  "group": "营养制剂",
+  "ingredients": [
+   "必需氨基酸",
+   "酮酸"
+  ],
+  "route": "口服",
+  "route_note": "餐时服，配合低蛋白饮食",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "复方氨基酸注射液",
+  "aliases": [
+   "18AA",
+   "Compound Amino Acid",
+   "復方氨基酸注射液"
+  ],
+  "atc": "B05BA10",
+  "group": "营养制剂",
+  "ingredients": [
+   "复方氨基酸"
+  ],
+  "route": "注射",
+  "route_note": "静滴，注意氮质血症",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "脂肪乳注射液",
+  "aliases": [
+   "英脱利匹特",
+   "Intralipid"
+  ],
+  "atc": "B05BA02",
+  "group": "营养制剂",
+  "ingredients": [
+   "脂肪乳"
+  ],
+  "route": "注射",
+  "route_note": "静滴，注意甘油三酯与脂肪超载",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "乌司他丁注射液",
+  "aliases": [
+   "天普洛安",
+   "Ulinastatin"
+  ],
+  "atc": "B02BX",
+  "group": "蛋白酶抑制剂",
+  "ingredients": [
+   "乌司他丁"
+  ],
+  "route": "注射",
+  "route_note": "静滴，用于胰腺炎与休克",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "人血白蛋白",
+  "aliases": [
+   "白蛋白",
+   "Albumin"
+  ],
+  "atc": "B05AA01",
+  "group": "血浆代用品",
+  "ingredients": [
+   "人血白蛋白"
+  ],
+  "route": "注射",
+  "route_note": "静脉输注，按指征使用，不作为营养品",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "右旋糖酐40注射液",
+  "aliases": [
+   "低分子右旋糖酐",
+   "Dextran 40",
+   "右旋糖酐"
+  ],
+  "atc": "B05AA05",
+  "group": "血浆代用品",
+  "ingredients": [
+   "右旋糖酐40"
+  ],
+  "route": "注射",
+  "route_note": "静滴，注意过敏与肾负荷",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "前列地尔注射液",
+  "aliases": [
+   "凯时",
+   "Alprostadil",
+   "前列地爾注射液"
+  ],
+  "atc": "C01EA01",
+  "group": "血管扩张",
+  "ingredients": [
+   "前列地尔"
+  ],
+  "route": "注射",
+  "route_note": "静滴或静注，注意低血压",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "米诺地尔",
+  "aliases": [
+   "米诺地尔片",
+   "Minoxidil",
+   "长压定",
+   "敏乐啶",
+   "落健",
+   "米諾地爾"
+  ],
+  "atc": "C02DC01",
+  "group": "血管扩张",
+  "ingredients": [
+   "米诺地尔"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，用于难治性高血压",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "肼屈嗪",
+  "aliases": [
+   "肼苯哒嗪",
+   "Hydralazine",
+   "肼屈嗪片",
+   "阿普利素"
+  ],
+  "atc": "C02DB02",
+  "group": "血管扩张",
+  "ingredients": [
+   "盐酸肼屈嗪"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，注意狼疮样反应",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "呋塞米注射液",
+  "aliases": [
+   "速尿注射液",
+   "Lasix",
+   "呋塞米针"
+  ],
+  "atc": "C03CA01",
+  "group": "袢利尿剂",
+  "ingredients": [
+   "呋塞米"
+  ],
+  "route": "注射",
+  "route_note": "静脉缓推，监测电解质与尿量",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "托拉塞米",
+  "aliases": [
+   "特苏尼",
+   "Torasemide",
+   "托拉塞米片"
+  ],
+  "atc": "C03CA04",
+  "group": "袢利尿剂",
+  "ingredients": [
+   "托拉塞米"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，监测电解质与容量",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": ""
+ },
+ {
+  "generic": "雷美替胺",
+  "aliases": [
+   "瑞美替昂",
+   "Rozerem",
+   "Ramelteon"
+  ],
+  "atc": "N05CH02",
+  "group": "褪黑素受体激动剂",
+  "ingredients": [
+   "雷美替胺"
+  ],
+  "route": "口服",
+  "route_note": "睡前服，无明显依赖",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "还原型谷胱甘肽注射液",
+  "aliases": [
+   "泰特",
+   "Glutathione"
+  ],
+  "atc": "V03AB32",
+  "group": "解毒剂",
+  "ingredients": [
+   "还原型谷胱甘肽"
+  ],
+  "route": "注射",
+  "route_note": "静脉滴注，用于肝损伤与解毒",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "鱼精蛋白",
+  "aliases": [
+   "硫酸鱼精蛋白",
+   "Protamine"
+  ],
+  "atc": "V03AB14",
+  "group": "解毒剂",
+  "ingredients": [
+   "硫酸鱼精蛋白"
+  ],
+  "route": "注射",
+  "route_note": "缓慢静注，中和肝素，警惕过敏",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "黄酮哌酯",
+  "aliases": [
+   "泌尿灵",
+   "Flavoxate",
+   "盐酸黄酮哌酯",
+   "泌尿靈"
+  ],
+  "atc": "G04BD02",
+  "group": "解痉",
+  "ingredients": [
+   "盐酸黄酮哌酯"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，用于膀胱痉挛",
+  "acb": 1,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氨基葡萄糖",
+  "aliases": [
+   "维骨力",
+   "Glucosamine",
+   "硫酸氨基葡萄糖",
+   "維骨力"
+  ],
+  "atc": "M01AX05",
+  "group": "软骨保护",
+  "ingredients": [
+   "硫酸氨基葡萄糖"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，餐后服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "重组人促红素注射液",
+  "aliases": [
+   "益比奥",
+   "EPO",
+   "促红素",
+   "益比奧"
+  ],
+  "atc": "B03XA01",
+  "group": "造血药",
+  "ingredients": [
+   "重组人促红素"
+  ],
+  "route": "注射",
+  "route_note": "皮下或静脉给药，注意血压与血栓",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "氟桂利嗪",
+  "aliases": [
+   "西比灵",
+   "Flunarizine",
+   "Sibelium",
+   "氟桂嗪",
+   "西比靈"
+  ],
+  "atc": "N07CA03",
+  "group": "钙拮抗-眩晕",
+  "ingredients": [
+   "盐酸氟桂利嗪"
+  ],
+  "route": "口服",
+  "route_note": "每晚一次，老年人易致嗜睡与锥体外系反应",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "多糖铁复合物",
+  "aliases": [
+   "力蜚能",
+   "Polysaccharide Iron",
+   "多糖铁",
+   "多糖铁复合物胶囊",
+   "Iron Polysaccharide Complex",
+   "多糖鐵復合物"
+  ],
+  "atc": "B03AB",
+  "group": "铁剂",
+  "ingredients": [
+   "多糖铁复合物"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，餐后服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "琥珀酸亚铁",
+  "aliases": [
+   "速力菲",
+   "Ferrous Succinate",
+   "琥珀酸亚铁片",
+   "琥珀酸亚鐵"
+  ],
+  "atc": "B03AA",
+  "group": "铁剂",
+  "ingredients": [
+   "琥珀酸亚铁"
+  ],
+  "route": "口服",
+  "route_note": "餐后服，避免与钙剂同服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "硫酸亚铁",
+  "aliases": [
+   "硫酸亚铁片",
+   "Ferrous Sulfate",
+   "硫酸亚铁缓释片",
+   "硫酸亚鐵"
+  ],
+  "atc": "B03AA07",
+  "group": "铁剂",
+  "ingredients": [
+   "硫酸亚铁"
+  ],
+  "route": "口服",
+  "route_note": "餐后服，与维生素C同服促吸收",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "右美沙芬",
+  "aliases": [
+   "右美沙芬片",
+   "DXM",
+   "氢溴酸右美沙芬",
+   "美沙芬",
+   "Dextromethorphan"
+  ],
+  "atc": "R05DA09",
+  "group": "镇咳",
+  "ingredients": [
+   "氢溴酸右美沙芬"
+  ],
+  "route": "口服",
+  "route_note": "每日分次，与SSRI合用注意5-HT作用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2D6"
+ },
+ {
+  "generic": "水合氯醛",
+  "aliases": [
+   "水合氯醛合剂",
+   "Chloral",
+   "水化氯醛",
+   "Chloral hydrate",
+   "含水氯醛",
+   "水合氯醛合劑"
+  ],
+  "atc": "N05CC01",
+  "group": "镇静催眠",
+  "ingredients": [
+   "水合氯醛"
+  ],
+  "route": "口服",
+  "route_note": "睡前服，老年人慎用，注意呼吸抑制",
+  "acb": 0,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "复方利血平氨苯蝶啶片",
+  "aliases": [
+   "0号",
+   "0号降压片",
+   "复方利血平片",
+   "復方利血平氨苯蝶啶片"
+  ],
+  "atc": "C02LA01",
+  "group": "降压复方",
+  "ingredients": [
+   "利血平",
+   "氢氯噻嗪",
+   "氨苯蝶啶"
+  ],
+  "route": "口服",
+  "route_note": "每日一次，含利血平，老年人慎用",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "普罗布考",
+  "aliases": [
+   "畅泰",
+   "Probucol",
+   "普罗布考片",
+   "之乐",
+   "普罗布可",
+   "普羅布考"
+  ],
+  "atc": "C10AX02",
+  "group": "降脂",
+  "ingredients": [
+   "普罗布考"
+  ],
+  "route": "口服",
+  "route_note": "每日两次，餐时服，注意QT延长",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "鲑降钙素鼻喷",
+  "aliases": [
+   "密盖息",
+   "Miacalcic",
+   "鲑降钙素鼻喷剂",
+   "密盖息鼻喷剂",
+   "鲑鱼降钙素鼻喷雾剂",
+   "Salmon Calcitonin Nasal Spray",
+   "鲑降鈣素鼻喷"
+  ],
+  "atc": "H05BA01",
+  "group": "降钙素",
+  "ingredients": [
+   "鲑降钙素"
+  ],
+  "route": "滴鼻",
+  "route_note": "每日一至两次，喷鼻，注意低钙",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "蔗糖铁注射液",
+  "aliases": [
+   "维乐福",
+   "Venofer",
+   "蔗糖鐵注射液"
+  ],
+  "atc": "B03AC",
+  "group": "静脉铁剂",
+  "ingredients": [
+   "蔗糖铁"
+  ],
+  "route": "注射",
+  "route_note": "静脉滴注，首次需观察过敏反应",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "维C银翘片",
+  "aliases": [
+   "维C银翘片",
+   "維C銀翹片",
+   "银翘片",
+   "VC银翘片",
+   "维C银翘"
+  ],
+  "atc": "",
+  "group": "复方感冒药",
+  "ingredients": [
+   "对乙酰氨基酚",
+   "维生素C",
+   "金银花",
+   "连翘",
+   "荆芥"
+  ],
+  "route": "口服",
+  "route_note": "含对乙酰氨基酚，避免与其他退烧药叠加",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "复方伪麻黄碱",
+  "aliases": [
+   "新康泰克",
+   "复方伪麻黄碱",
+   "復方偽麻黃鹼",
+   "康泰克"
+  ],
+  "atc": "",
+  "group": "复方感冒药",
+  "ingredients": [
+   "伪麻黄碱",
+   "氯苯那敏"
+  ],
+  "route": "口服",
+  "route_note": "含伪麻黄碱，血压高者慎用",
+  "acb": 2,
+  "sedative": true,
+  "hypo": false,
+  "renal": false,
+  "cyp": ""
+ },
+ {
+  "generic": "甲硝唑",
+  "aliases": [
+   "灭滴灵",
+   "甲硝哒唑",
+   "Flagyl",
+   "甲硝唑片"
+  ],
+  "atc": "P01AB01",
+  "group": "nitroimidazole",
+  "ingredients": [
+   "甲硝唑"
+  ],
+  "route": "口服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP2C9",
+  "route_note": "口服，厌氧菌感染常用 0.2-0.4g 每日 3 次，疗程遵医嘱"
+ },
+ {
+  "generic": "氟康唑",
+  "aliases": [
+   "大扶康",
+   "氟康那",
+   "Diflucan",
+   "氟康唑胶囊"
+  ],
+  "atc": "J02AC01",
+  "group": "azole_antifungal",
+  "ingredients": [
+   "氟康唑"
+  ],
+  "route": "口服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "CYP2C9/CYP3A4",
+  "route_note": "口服，念珠菌感染常用 50-150mg 每日 1 次，肾功能不全需减量"
+ },
+ {
+  "generic": "利福平",
+  "aliases": [
+   "利福平胶囊",
+   "Rifampin",
+   "Rifampicin",
+   "力复平"
+  ],
+  "atc": "J04AB02",
+  "group": "rifamycin",
+  "ingredients": [
+   "利福平"
+  ],
+  "route": "口服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": false,
+  "cyp": "CYP3A4 诱导",
+  "route_note": "口服，晨起空腹顿服，需警惕肝毒性"
+ },
+ {
+  "generic": "氯化钾",
+  "aliases": [
+   "氯化钾缓释片",
+   "补达秀",
+   "施乐凯",
+   "KCl",
+   "氯化钾片"
+  ],
+  "atc": "A12BA01",
+  "group": "electrolyte",
+  "ingredients": [
+   "氯化钾"
+  ],
+  "route": "口服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "",
+  "route_note": "口服，缓释片整片吞服，监测血钾与肾功能"
+ },
+ {
+  "generic": "索他洛尔",
+  "aliases": [
+   "施太可",
+   "Sotalol",
+   "盐酸索他洛尔"
+  ],
+  "atc": "C07AA07",
+  "group": "antiarrhythmic",
+  "ingredients": [
+   "索他洛尔"
+  ],
+  "route": "口服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "",
+  "route_note": "口服，每日 2 次，需监测 QTc 与肾功能"
+ },
+ {
+  "generic": "莫西沙星",
+  "aliases": [
+   "拜复乐",
+   "Avelox",
+   "莫西沙星片"
+  ],
+  "atc": "J01MA14",
+  "group": "fluoroquinolone",
+  "ingredients": [
+   "莫西沙星"
+  ],
+  "route": "口服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": false,
+  "cyp": "",
+  "route_note": "口服，每日 1 次，老年人注意 QT 与血糖波动"
+ },
+ {
+  "generic": "环丙沙星",
+  "aliases": [
+   "悉复欢",
+   "Cipro",
+   "环丙沙星片",
+   "盐酸环丙沙星"
+  ],
+  "atc": "J01MA02",
+  "group": "fluoroquinolone",
+  "ingredients": [
+   "环丙沙星"
+  ],
+  "route": "口服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": true,
+  "cyp": "CYP1A2",
+  "route_note": "口服，每日 2 次，肾功能不全需调整剂量"
+ },
+ {
+  "generic": "厄贝沙坦氢氯噻嗪",
+  "aliases": [
+   "安博诺",
+   "厄贝沙坦氢氯噻嗪片",
+   "Irbesartan/HCTZ"
+  ],
+  "atc": "C09DA04",
+  "group": "ARB",
+  "ingredients": [
+   "厄贝沙坦",
+   "氢氯噻嗪"
+  ],
+  "route": "口服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": false,
+  "renal": true,
+  "cyp": "",
+  "route_note": "口服，每日 1 次，监测血压、血钾与肾功能"
+ },
+ {
+  "generic": "西格列汀二甲双胍",
+  "aliases": [
+   "捷诺达",
+   "Janumet",
+   "西格列汀二甲双胍片"
+  ],
+  "atc": "A10BD07",
+  "group": "DPP4",
+  "ingredients": [
+   "西格列汀",
+   "二甲双胍"
+  ],
+  "route": "口服",
+  "acb": 0,
+  "sedative": false,
+  "hypo": true,
+  "renal": true,
+  "cyp": "",
+  "route_note": "口服，每日 2 次随餐，肾功能不全需调整"
+ }
+]

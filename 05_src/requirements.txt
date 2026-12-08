@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn>=0.27
+pydantic>=2.5
+pypinyin>=0.51
+pystray>=0.19
+Pillow>=10.0
+python-multipart>=0.0.9

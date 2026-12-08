@@ -1,0 +1,38 @@
+# äºŒè¿›åˆ¶ä¸æœ¬åœ°ç¯å¢ƒ
+*.zip
+*.mp4
+*.7z
+*.rar
+*.exe
+*.dll
+*.pyd
+*.pyc
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.log
+*.bak
+*.tmp
+*.part
+
+# å¯†é’¥ä¸æœ¬æœºæ•°æ®
+.env
+.env.*
+!.env.example
+.anxin/
+api_token.txt
+*.sqlite
+*.db
+
+# ç¼–è¾‘å™¨
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# README ÀïµÄÒ»¼üÔËĞĞ°üĞèÒª½ø²Ö¿â
+!MedCompanion-Ò»¼üÔËĞĞ.zip
+

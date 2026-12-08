@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta http-equiv="Cache-Control" content="no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>药相安 MedCompanion</title>
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/assets/team.css?v=20261207g">
+<link rel="stylesheet" href="/assets/zone.css">
+<link rel="stylesheet" href="/assets/charts.css?v=20261207g">
+</head>
+<body>
+
+<div id="splash">
+  <div class="splash-mark"><img src="/assets/logo.png" alt="药相安"></div>
+  <div class="splash-name">药相安</div>
+  <div class="splash-sub">MedCompanion</div>
+    <div class="splash-line"></div>
+  <div class="splash-tip" id="splashTip">正在把档案准备好…</div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+  <symbol id="i-pill" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="m8.5 8.5 7 7"/></symbol>
+  <symbol id="i-bowl" viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-16 0Z"/><path d="M9 7c0-1.5 1-2 1-3M13 7c0-1.5 1-2 1-3"/></symbol>
+  <symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13" cy="4.5" r="1.8"/><path d="m11 8 3 1 1 4 3 2M11 8 9 13l-2 2M14 13l-2 4-2 3"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l2-6 3 12 2-6h7"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.3-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.7-7 9-7 9Z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></symbol>
+<symbol id="i-out" viewBox="0 0 24 24"><path d="M15 4h4v16h-4"/><path d="M10 8l-4 4 4 4"/><path d="M6 12h9"/></symbol>
+<symbol id="i-volume" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9a4 4 0 0 1 0 6"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M17 6a3 3 0 0 1 0 6"/><path d="M18 20a6 6 0 0 0-3-5"/></symbol>
+<symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14a5 5 0 0 0 8 0"/><circle cx="9" cy="10" r=".8"/><circle cx="15" cy="10" r=".8"/></symbol>
+<symbol id="i-brain" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-1 6 3 3 0 0 0 4 4 3 3 0 0 0 3-3V6a2 2 0 0 0-3-2Z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 1 6 3 3 0 0 1-4 4 3 3 0 0 1-3-3V6a2 2 0 0 1 3-2Z"/></symbol>
+<symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5"/><path d="M7 8h10v3a5 5 0 0 1-10 0z"/><path d="M12 16v5"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14a8 8 0 1 1-10-10 7 7 0 0 0 10 10Z"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3c3 4 6 6.5 6 9.5A6 6 0 0 1 6 12.5C6 9.5 9 7 12 3Z"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 9 4 16c0 2 1 4 1 4s2-9 15-12"/><path d="M4 20c4-8 9-11 16-16"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12 20 4l-6 16-3-7z"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="M21 16l-5-5L7 20"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="17" cy="6" r="2.4"/><circle cx="7" cy="12" r="2.4"/><circle cx="17" cy="18" r="2.4"/><path d="m9 11 6-3.4M9 13l6 3.4"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 9a6 6 0 1 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 19a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1-4 4-5 7-5s6 1 7 5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></symbol>
+</defs></svg>
+
+<header class="topbar">
+  <div class="brand">
+    <img class="brand-logo" src="/assets/logo.png" alt="药相安">
+    <div>药相安<small>MedCompanion</small></div>
+  </div>
+  <div class="top-date" id="topDate"></div>
+  <div class="top-actions">
+    <button class="ghost-btn" id="btnCompanion"><svg class="ic" width="14" height="14"><use href="#i-heart"/></svg>情感陪伴</button>
+    <button class="ghost-btn" id="btnRemind"><svg class="ic" width="14" height="14"><use href="#i-bell"/></svg>用药提醒</button>
+    <button class="ghost-btn" id="btnPlugins"><svg class="ic" width="14" height="14"><use href="#i-spark"/></svg>插件</button>
+    <button class="ghost-btn" id="btnCare"><span class="dot"></span>极简模式</button>
+    <button class="ghost-btn" id="btnProfile"><svg class="ic" width="14" height="14"><use href="#i-user"/></svg>档案</button>
+    <button class="theme-btn" id="btnTheme" title="白天 / 黑夜">
+      <svg class="ic-moon" width="17" height="17"><use href="#i-moon"/></svg>
+      <svg class="ic-sun" width="17" height="17"><use href="#i-sun"/></svg>
+    </button>
+    <button class="ghost-btn" id="btnExit"><svg class="ic" width="14" height="14"><use href="#i-out"/></svg>退出</button>
+  </div>
+</header>
+
+<div class="layout">
+    <aside class="care-rail" id="careRail"></aside>
+  <!-- 左：这个人今天怎么样 -->
+  <aside class="rail rail-left">
+    <section class="rail-card" id="personCard"></section>
+
+    <section class="rail-card">
+      <div class="rail-title"><b>今天</b>
+        <span style="display:flex;gap:6px;align-items:center">
+          <span id="ctxDate"></span>
+          <button class="mini-btn" id="btnVital">记指标</button>
+        <button class="mini-btn" id="btnDevice">从设备读取</button>
+        </span>
+      </div>
+      <div class="ctx-grid" id="ctxGrid"></div>
+      <div style="margin-top:10px" class="dose-list" id="doseList"></div>
+    </section>
+
+    <section class="rail-card">
+      <div class="rail-title"><b>可以直接问</b></div>
+      <div class="quick" id="quickAsk"></div>
+    </section>
+  </aside>
+
+  <!-- 中：会诊 -->
+  <main class="chat">
+    <div class="chat-tabs">
+            <button class="ct" id="btnNewChat" title="开一段新的会话">新会话</button>
+      <button class="ct" id="btnHistory" title="看以前的会话">历史会话</button>
+      <button class="ct on" id="tabTeam">顾问团</button>
+      
+      <button class="ct hidden" id="tabAgent"></button>
+    </div>
+    <div class="chat-head">
+      <div class="who" id="teamAvatars"></div>
+      <div>
+        <h1 id="chatTitle">健康顾问团</h1>
+        <p id="headSub">6 位顾问在线，会诊一次大约 5 秒</p>
+      </div>
+      <div class="right">
+        <button class="ghost-btn" id="btnCtx" title="这轮上下文由什么组成"><svg class="ic" width="14" height="14"><use href="#i-brain"/></svg>上下文</button>
+      <button class="ghost-btn is-on" id="btnThink" title="展开每位的思考过程"><svg width="14" height="14"><use href="#i-spark"/></svg>思考过程</button>
+        <button class="ghost-btn" id="btnReport"><svg class="ic" width="14" height="14"><use href="#i-file"/></svg>今日报告</button>
+        <button class="ghost-btn" id="btnSeed" title="评委演示：载入完整病例">演示档案</button>
+      </div>
+    </div>
+
+    <div class="stream" id="stream"></div>
+
+    <div class="xl hidden" id="xlView">
+      <div class="xl-head">
+        <img class="xl-face" id="xlFace" src="/assets/pet_states/normal.png" alt="小安">
+        <div>
+          <div class="xl-name">小安 <span class="xl-tag">情感陪伴</span></div>
+          <div class="xl-state" id="xlState">在听</div>
+        </div>
+      </div>
+      <div class="xl-stream" id="xlStream"></div>
+      <div class="xl-sugs" id="xlSugs"></div>
+    </div>
+
+    <div class="composer">
+      <div class="focusbar hidden" id="focusBar"></div>
+      <div id="queueBar" class="queue-bar hidden"></div>
+      
+      <div class="chips hidden" id="attachChips"></div>
+      <div class="input-row">
+        <button class="tool" id="btnPhoto" title="拍药单 / 体检单"><svg width="19" height="19"><use href="#i-camera"/></svg></button>
+        <button class="tool" id="btnChatImg" title="发一张图片"><svg width="18" height="18"><use href="#i-image"/></svg></button>
+        <button class="tool" id="btnVoice" title="语音输入"><svg width="18" height="18"><use href="#i-mic"/></svg></button>
+        <button class="tool" id="btnFile" title="上传文件"><svg width="18" height="18"><use href="#i-file"/></svg></button>
+        <textarea id="input" rows="1" placeholder="说说今天哪儿不舒服，或者问我该注意什么…"></textarea>
+        <button class="send" id="btnSend"><span class="spin"></span><span class="lbl"><svg width="15" height="15"><use href="#i-send"/></svg>发送</span></button>
+      </div>
+<input type="file" id="chatImgInput" accept="image/*" class="hidden">
+<input type="file" id="fileInput" accept="image/*" class="hidden">
+<input type="file" id="docInput" accept=".txt,.md,.csv,.json,image/*" class="hidden">
+    </div>
+  </main>
+
+  <!-- 右：团队 / 洞察 / 记忆 / 家人 -->
+  <aside class="rail rail-right">
+    <section class="rail-card">
+      <div class="rail-title"><b>顾问团</b><span>点名字单独问</span></div>
+      <div class="agent-list" id="agentList"></div>
+    </section>
+
+    <section class="rail-card">
+      <div class="rail-title"><b>今日洞察</b><span id="insightAt"></span></div>
+      <div id="insightList"></div>
+    </section>
+
+    <section class="rail-card">
+      <div class="rail-title"><b>我记得的事</b><span style="flex:1"></span><button class="mini-btn" id="btnMem"><svg width="11" height="11"><use href="#i-brain"/></svg>全局记忆和规则</button><button class="mini-btn" id="btnAddMem"><svg width="11" height="11"><use href="#i-plus"/></svg>记一条</button></div>
+      <div id="memList"></div>
+    </section>
+
+    <section class="rail-card">
+      <div class="rail-title"><b>家人同步</b></div>
+      <div id="familyBox"></div>
+      <div class="report-btns">
+        <button class="ghost-btn" id="btnPreview"><svg width="13" height="13"><use href="#i-file"/></svg>看报告</button>
+        <button class="ghost-btn" id="btnSendReport"><svg width="13" height="13"><use href="#i-share"/></svg>发给孩子</button>
+      </div>
+      <div class="sync-state" id="syncState"><i></i><span>企业微信未配置</span></div>
+    </section>
+  </aside>
+</div>
+
+<nav class="mobile-nav">
+  <button data-mob="chat" class="on"><svg width="18" height="18"><use href="#i-compass"/></svg>对话</button>
+  <button data-mob="team"><svg width="18" height="18"><use href="#i-user"/></svg>顾问团</button>
+  <button data-mob="companion"><svg width="18" height="18"><use href="#i-heart"/></svg>小安</button>
+  <button data-mob="today"><svg width="18" height="18"><use href="#i-pulse"/></svg>今日</button>
+  <button data-mob="me"><svg width="18" height="18"><use href="#i-bell"/></svg>我的</button>
+</nav>
+
+<!-- 用药提醒：同一个窗口里切换成排班页 -->
+<div class="sched hidden" id="schedView">
+  <div class="sched-head">
+    <button class="ghost-btn" id="schedBack"><svg class="ic" width="14" height="14"><use href="#i-compass"/></svg>返回顾问团</button>
+    <div class="t">用药提醒</div>
+  </div>
+  <iframe class="sched-frame" id="schedFrame" title="用药提醒"></iframe>
+</div>
+
+<!-- 情感陪伴专区 -->
+<div class="zone hidden" id="zone">
+  <div class="zone-head">
+    <button class="ghost-btn" id="zoneBack"><svg class="ic" width="14" height="14"><use href="#i-compass"/></svg>返回顾问团</button>
+    <div class="t">小安 <small>情感陪伴 · 只陪说话，不给看病</small></div>
+    <div class="right">
+      <button class="ghost-btn" id="btnDeskpet"><svg class="ic" width="14" height="14"><use href="#i-spark"/></svg><span>把小安放到桌面</span></button>
+      <button class="ghost-btn" id="zoneCare"><svg class="ic" width="14" height="14"><use href="#i-bell"/></svg><span>关怀模式</span></button>
+    </div>
+  </div>
+  <div class="zone-body">
+    <div class="zone-col zone-left">
+      <div class="pet-stage">
+        <img class="pet-svg" src="/assets/pet_character.png" alt="小安">
+        <div class="pet-name">小安</div>
+        <div class="pet-role">情感陪伴</div>
+        <div class="pet-actions">
+          <button class="ghost-btn" id="petTalk">说说话</button>
+          <button class="ghost-btn" id="petQuiet">安静一会儿</button>
+        </div>
+      </div>
+      <div class="rail-card">
+        <div class="rail-title"><b>今天心情怎么样</b><span id="moodHint"></span></div>
+        <div class="mood-row" id="moodRow">
+          <button data-s="5"><span>😊</span>挺好</button>
+          <button data-s="4"><span>🙂</span>还行</button>
+          <button data-s="3"><span>😐</span>一般</button>
+          <button data-s="2"><span>😔</span>不太好</button>
+          <button data-s="1"><span>😣</span>很难受</button>
+        </div>
+        <div class="mood-bars" id="moodBars"></div>
+        <div class="mood-legend"><span>最近两周</span><span id="moodAvg"></span></div>
+        <div class="mood-note">
+          <input type="text" id="moodNote" placeholder="想补一句？可不填">
+          <button id="moodSave">记下</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="zone-col">
+      <div class="zchat">
+        <div class="zchat-hd">
+          <span class="avatar" style="background:#FDF3F4;color:#BE123C"><svg class="ic" width="15" height="15"><use href="#i-heart"/></svg></span>
+          <div><div class="tt">和小安说说话</div><div class="ts" id="zoneSub"></div></div>
+        </div>
+        <div class="zstream" id="zstream"></div>
+        <div class="zsugs" id="zsugs"></div>
+        <div class="zcomposer">
+          <textarea id="zinput" rows="1" placeholder="今天想说什么？"></textarea>
+          <button class="send" id="zsend" style="height:42px;padding:0 16px"><span class="lbl">说</span><span class="spin"></span></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="zone-col zone-right">
+      <div class="rail-card">
+        <div class="rail-title"><b>小安记得的事</b></div>
+        <div class="zmem" id="zmem"></div>
+      </div>
+      <div class="rail-card">
+        <div class="rail-title"><b>家里人</b></div>
+        <div id="zfamily"></div>
+      </div>
+      <div class="rail-card">
+        <div class="rail-title"><b>什么时候该找人</b></div>
+        <div class="note" style="margin:0;font-size:12px;line-height:1.7">
+          要是觉得活着没意思、几天吃不下、整夜睡不着，别自己扛。<br>
+          跟小安说一声，也给女儿打个电话；撑不住就打 120。
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 首次建档 -->
+<div class="mask" id="onboardMask">
+  <div class="modal">
+    <div class="modal-hd">
+      <div style="flex:1">
+        <div class="ob-step" id="obStepLabel">01 / 05</div>
+        <h3 id="obTitle">先认识一下</h3>
+        <p id="obSub">这些只存在你自己的电脑里，用来让顾问团记得你。</p>
+      </div>
+      <button class="tool" id="obClose" style="width:32px;height:32px;flex:none"><svg width="15" height="15"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="steps" id="obSteps"><i class="on"></i><i></i><i></i><i></i></div>
+    <div class="modal-bd" id="obBody"></div>
+    <div class="modal-ft">
+      <button class="ghost-btn" id="obBack">上一步</button>
+      <div class="grow"></div>
+      <button class="ghost-btn" id="obSkip">以后再说</button>
+      <button class="send" id="obNext" style="height:38px;padding:0 16px">下一步</button>
+    </div>
+  </div>
+</div>
+
+<!-- 通用弹层（报告 / 单聊 / 档案 / 提醒 / 记忆） -->
+<div class="mask" id="sheetMask">
+  <div class="modal" id="sheetModal">
+    <div class="modal-hd">
+      <div style="flex:1"><h3 id="sheetTitle">标题</h3><p id="sheetSub"></p></div>
+      <button class="tool" id="sheetClose" style="width:32px;height:32px;flex:none"><svg width="15" height="15"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="modal-bd" id="sheetBody"></div>
+    <div class="modal-ft" id="sheetFoot"></div>
+  </div>
+</div>
+
+<button class="ctx-fab" id="ctxBtn" title="上下文洞察"><svg class="ic" width="15" height="15"><use href="#i-pulse"/></svg>洞察</button>
+<div class="cd-mask hidden" id="ctxDash">
+  <section class="cd" role="dialog" aria-label="上下文洞察">
+    <header class="cd-hd">
+      <h2>上下文洞察</h2><span class="cd-sub" id="cdSub">实时 · 本机</span>
+      <span class="cd-sp"></span><span class="cd-range">最近 7 天</span>
+      <button class="cd-x" id="ctxClose" aria-label="关闭">×</button>
+    </header>
+    <div class="cd-kpis" id="cdKpis"></div>
+    <div class="cd-row cd-row-2">
+      <div class="cd-card"><div class="cd-card-hd"><h3>近 7 天用量</h3><span id="cdDaysSub"></span></div><div id="cdBars" class="cd-bars"></div></div>
+      <div class="cd-card"><div class="cd-card-hd"><h3>活跃度</h3><span>按小时</span></div><div id="cdHeat" class="cd-heat"></div></div>
+    </div>
+    <div class="cd-row cd-row-2">
+      <div class="cd-card"><div class="cd-card-hd"><h3>Token 构成</h3><span id="cdTokTotal"></span></div>
+        <div class="cd-donut-wrap"><div class="cd-donut" id="cdDonutTok"></div><div class="cd-legend" id="cdLegTok"></div></div></div>
+      <div class="cd-card"><div class="cd-card-hd"><h3>耗时分布</h3><span>按环节</span></div>
+        <div class="cd-donut-wrap"><div class="cd-donut" id="cdDonutTime"></div><div class="cd-legend" id="cdLegTime"></div></div></div>
+    </div>
+    <div class="cd-row cd-row-2">
+      <div class="cd-card"><div class="cd-card-hd"><h3>按环节</h3><span>tokens · 命中率</span></div><div id="cdTags" class="cd-list"></div></div>
+      <div class="cd-card"><div class="cd-card-hd"><h3>工具调用</h3><span id="cdToolTotal"></span></div><div id="cdTools" class="cd-list"></div></div>
+    </div>
+  </section>
+</div>
+
+<div class="hist-mask hidden" id="histMask">
+  <section class="hist" role="dialog" aria-label="历史会话">
+    <header><h3>历史会话</h3><button id="histClose" aria-label="关闭">×</button></header>
+    <div class="hist-list" id="histList"></div>
+  </section>
+</div>
+
+<div id="toast"></div>
+
+<button class="api-fab" id="btnApi" title="接口"><svg class="ic" width="15" height="15"><use href="#i-plug"/></svg>接口</button>
+
+<footer class="foot">
+  <a id="lnkLib">资料库</a>
+  <a id="lnkLaw">声明</a>
+  <span class="sp"></span>
+  <a id="lnkVer">v2.1.0</a>
+</footer>
+
+<script src="/assets/team.js?v=20261207g"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+[
+ {
+  "allergy": "青霉素",
+  "label": "青霉素类过敏",
+  "match_drugs": [],
+  "match_groups": [
+   "penicillin"
+  ],
+  "cross_note": "β-内酰胺类之间存在交叉过敏风险，头孢类需按侧链结构评估，严重速发型反应者应避免全部 β-内酰胺类",
+  "severity": "contraindicated",
+  "evidence_ref": "药品说明书; 抗菌药物临床应用指导原则"
+ },
+ {
+  "allergy": "头孢",
+  "label": "头孢菌素类过敏",
+  "match_drugs": [],
+  "match_groups": [
+   "cephalosporin"
+  ],
+  "cross_note": "与青霉素交叉过敏约 1%-3%（取决于侧链）；严重速发型青霉素过敏者应避免头孢，其余需个体化评估",
+  "severity": "major",
+  "evidence_ref": "药品说明书"
+ },
+ {
+  "allergy": "磺胺",
+  "label": "磺胺类过敏",
+  "match_drugs": [
+   "复方磺胺甲噁唑"
+  ],
+  "match_groups": [],
+  "cross_note": "磺胺类抗菌药之间交叉过敏明确；与噻嗪类利尿剂、磺脲类的交叉反应证据较弱，需个体化评估",
+  "severity": "contraindicated",
+  "evidence_ref": "药品说明书"
+ },
+ {
+  "allergy": "阿司匹林",
+  "label": "阿司匹林/NSAIDs 过敏（含阿司匹林哮喘）",
+  "match_drugs": [],
+  "match_groups": [
+   "NSAID"
+  ],
+  "cross_note": "阿司匹林哮喘（AERD）患者对全部 NSAIDs 存在类效应，应完全避免；对乙酰氨基酚通常可耐受但需小剂量起始",
+  "severity": "contraindicated",
+  "evidence_ref": "药品说明书; AGS Beers Criteria 2023"
+ },
+ {
+  "allergy": "他汀",
+  "label": "他汀类不耐受（肌痛/肌病）",
+  "match_drugs": [],
+  "match_groups": [
+   "statin"
+  ],
+  "cross_note": "换用其他他汀、减量或隔日服用；需与肌酸激酶结果联合判断",
+  "severity": "major",
+  "evidence_ref": "药品说明书; 血脂异常防治指南"
+ },
+ {
+  "allergy": "ACEI",
+  "label": "ACEI 相关干咳",
+  "match_drugs": [],
+  "match_groups": [
+   "ACEI"
+  ],
+  "cross_note": "ACEI 干咳发生率约 5%-20%，换用 ARB 通常可缓解",
+  "severity": "major",
+  "evidence_ref": "药品说明书"
+ },
+ {
+  "allergy": "苯二氮䓬",
+  "label": "苯二氮䓬类不良反应史（跌倒/意识混乱）",
+  "match_drugs": [],
+  "match_groups": [
+   "BZD",
+   "Z-drug"
+  ],
+  "cross_note": "同类药物存在类效应，应避免再次使用",
+  "severity": "major",
+  "evidence_ref": "AGS Beers Criteria 2023"
+ }
+]

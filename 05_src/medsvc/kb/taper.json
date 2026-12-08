@@ -1,0 +1,161 @@
+{
+ "_note": "渐减方案模板：仅收录指南有明确推荐的三类，其余一律输出「需人工制定」，不允许模型自由生成。",
+ "TAPER-BZD": {
+  "drug_class": "苯二氮䓬类 / Z 药",
+  "principle": "先换算为等效剂量，再每 2 周减少约 25%，末段可放缓；全程避免骤停。",
+  "steps": [
+   {
+    "step": 1,
+    "dose_percent": 75,
+    "duration_weeks": 2,
+    "note": "观察反跳性失眠与焦虑"
+   },
+   {
+    "step": 2,
+    "dose_percent": 50,
+    "duration_weeks": 2,
+    "note": "可同时引入睡眠限制等非药物干预"
+   },
+   {
+    "step": 3,
+    "dose_percent": 25,
+    "duration_weeks": 4,
+    "note": "末段减量放缓，按需延长"
+   },
+   {
+    "step": 4,
+    "dose_percent": 0,
+    "duration_weeks": 0,
+    "note": "停药后随访 4 周"
+   }
+  ],
+  "withdrawal_symptoms": [
+   "反跳性失眠",
+   "焦虑加重",
+   "震颤",
+   "出汗、心悸",
+   "癫痫（罕见但严重，尤其骤停时）"
+  ],
+  "monitoring": [
+   "睡眠日记",
+   "焦虑自评量表",
+   "每 2 周随访一次",
+   "跌倒风险评估"
+  ],
+  "rescue": "出现严重反跳症状时恢复上一阶梯剂量，并与医师讨论延长减量周期",
+  "evidence_ref": "deprescribing.org BZRA 渐减指引; Pottie K, et al. Can Fam Physician 2018"
+ },
+ "TAPER-PPI": {
+  "drug_class": "质子泵抑制剂",
+  "principle": "缺乏明确指征时改为按需服用或降阶至 H2 受体拮抗剂，注意反跳性酸分泌。",
+  "steps": [
+   {
+    "step": 1,
+    "dose_percent": 50,
+    "duration_weeks": 2,
+    "note": "改为半量或隔日服用"
+   },
+   {
+    "step": 2,
+    "dose_percent": 25,
+    "duration_weeks": 2,
+    "note": "改为按需服用"
+   },
+   {
+    "step": 3,
+    "dose_percent": 0,
+    "duration_weeks": 0,
+    "note": "症状复发时可短期恢复并按需使用"
+   }
+  ],
+  "withdrawal_symptoms": [
+   "反跳性烧心",
+   "上腹不适",
+   "消化不良"
+  ],
+  "monitoring": [
+   "消化道症状日记",
+   "必要时复查胃镜指征",
+   "关注镁、维生素 B12 与骨折风险"
+  ],
+  "rescue": "症状明显反跳时短期恢复原剂量，2 周后再次尝试降阶",
+  "evidence_ref": "Deprescribing proton pump inhibitors guideline; Farrell B, et al. Can Fam Physician 2017"
+ },
+ "TAPER-SU": {
+  "drug_class": "磺脲类降糖药",
+  "principle": "先放宽血糖目标，再逐步减量；优先保留低血糖风险低的药物，长效磺脲类建议直接换药而非渐减。",
+  "steps": [
+   {
+    "step": 1,
+    "dose_percent": 50,
+    "duration_weeks": 4,
+    "note": "同步放宽 HbA1c 目标至 7.5%-8.0%（个体化）"
+   },
+   {
+    "step": 2,
+    "dose_percent": 25,
+    "duration_weeks": 4,
+    "note": "复查血糖与低血糖症状"
+   },
+   {
+    "step": 3,
+    "dose_percent": 0,
+    "duration_weeks": 0,
+    "note": "停药后 2 周复查血糖与 HbA1c"
+   }
+  ],
+  "withdrawal_symptoms": [
+   "血糖升高（通常可耐受）"
+  ],
+  "monitoring": [
+   "空腹与餐后血糖",
+   "HbA1c（3 个月）",
+   "低血糖症状与夜间出汗"
+  ],
+  "rescue": "血糖持续高于个体化目标时，与医师讨论加用低血糖风险低的药物",
+  "evidence_ref": "AGS Beers Criteria 2023; 中国老年糖尿病诊疗指南"
+ },
+ "TAPER-ANTIPSYCHOTIC": {
+  "drug_class": "抗精神病药（痴呆行为症状）",
+  "principle": "非药物干预优先；症状稳定 3 个月以上可尝试缓慢减停，减量期间监测行为症状。",
+  "steps": [
+   {
+    "step": 1,
+    "dose_percent": 75,
+    "duration_weeks": 4,
+    "note": "记录行为症状频率与强度"
+   },
+   {
+    "step": 2,
+    "dose_percent": 50,
+    "duration_weeks": 4,
+    "note": "继续非药物干预"
+   },
+   {
+    "step": 3,
+    "dose_percent": 25,
+    "duration_weeks": 8,
+    "note": "末段极慢，注意激越反跳"
+   },
+   {
+    "step": 4,
+    "dose_percent": 0,
+    "duration_weeks": 0,
+    "note": "停药后每月随访"
+   }
+  ],
+  "withdrawal_symptoms": [
+   "激越加重",
+   "行为症状复发",
+   "睡眠紊乱",
+   "锥体外系症状波动"
+  ],
+  "monitoring": [
+   "行为症状量表（NPI）",
+   "每月随访",
+   "代谢指标与心电图"
+  ],
+  "rescue": "症状明显复发时恢复最低有效剂量，并重新评估非药物干预方案",
+  "evidence_ref": "deprescribing.org 抗精神病药减量指引; AGS Beers Criteria 2023"
+ }
+}

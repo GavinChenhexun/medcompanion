@@ -1,0 +1,88 @@
+{
+  "version": "med-term-2026.11",
+  "updated": "2026-11-30",
+  "what": "药名归一表：老人/家属口中的商品名、俗名、英文名 → 通用名（INN 中文名）",
+  "schema": {
+    "alias": "输入说法（商品名 / 通用名全称 / 俗名 / 英文名），匹配时忽略空格与剂型剂量",
+    "generic": "归一后的通用名，与 kb/drugs.json 的 generic 尽量同名",
+    "alias_type": "商品名 | 通用名全称 | 俗名 | 英文名",
+    "class": "药理组，可空；与 kb 的分组名保持一致",
+    "note": "口径说明：同名不同成分、盐基、复方组分等容易出错的地方写在这里",
+    "source": "出处；每条必填，供「资料库」页逐条回溯"
+  },
+  "entries": [
+    {"alias": "络活喜", "generic": "氨氯地平", "alias_type": "商品名", "class": "CCB-DHP", "note": "辉瑞苯磺酸氨氯地平片；同成分别名还有「安内真」「压氏达」", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "拜阿司匹灵", "generic": "阿司匹林", "alias_type": "商品名", "class": "antiplatelet", "note": "拜耳阿司匹林肠溶片；同成分说法「乙酰水杨酸」", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "波立维", "generic": "氯吡格雷", "alias_type": "商品名", "class": "antiplatelet", "note": "赛诺菲硫酸氢氯吡格雷片；国内同成分「泰嘉」", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "格华止", "generic": "二甲双胍", "alias_type": "商品名", "class": "biguanide", "note": "中美上海施贵宝盐酸二甲双胍片；国内同成分「美迪康」", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "呋塞米", "generic": "呋塞米", "alias_type": "通用名全称", "class": "diuretic_loop", "note": "袢利尿剂；俗名「速尿」、旧名「呋喃苯胺酸」", "source": "国家药监局（NMPA）公开药品说明书：通用名"},
+    {"alias": "艾司唑仑", "generic": "艾司唑仑", "alias_type": "通用名全称", "class": "BZD", "note": "第二类精神药品；俗名「舒乐安定」；长期使用需渐减，见 kb/taper.json", "source": "国家药监局（NMPA）公开药品说明书：通用名"},
+    {"alias": "立普妥", "generic": "阿托伐他汀", "alias_type": "商品名", "class": "statin", "note": "辉瑞；说明书通用名全称「阿托伐他汀钙」", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "倍他乐克", "generic": "美托洛尔", "alias_type": "商品名", "class": "BB", "note": "阿斯利康；分酒石酸（平片）与琥珀酸（缓释）两种盐，换算时注意", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "蒙诺", "generic": "福辛普利", "alias_type": "商品名", "class": "ACEI", "note": "百时美施贵宝；说明书通用名全称「福辛普利钠」", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "代文", "generic": "缬沙坦", "alias_type": "商品名", "class": "ARB", "note": "诺华缬沙坦胶囊", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "拜糖平", "generic": "阿卡波糖", "alias_type": "商品名", "class": "AGI", "note": "说明书写作「拜唐苹」，「拜糖平」是常见的同音误写；两种写法归一到同一通用名，以免药单里同一盒药被算成两种", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照；误写形为临床常见写法"},
+    {"alias": "泰诺", "generic": "对乙酰氨基酚", "alias_type": "商品名", "class": "analgesic", "note": "单方缓释片；复方的「泰诺感冒片」含伪麻黄碱等，另条登记，不可与单方混为一谈", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+
+    {"alias": "拜唐苹", "generic": "阿卡波糖", "alias_type": "商品名", "class": "AGI", "note": "拜耳阿卡波糖片，说明书用字；与误写「拜糖平」同归一", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "卡博平", "generic": "阿卡波糖", "alias_type": "商品名", "class": "AGI", "note": "华东医药阿卡波糖片", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+
+    {"alias": "泰诺林", "generic": "对乙酰氨基酚", "alias_type": "商品名", "class": "analgesic", "note": "强生对乙酰氨基酚缓释片", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "必理通", "generic": "对乙酰氨基酚", "alias_type": "商品名", "class": "analgesic", "note": "中美史克/GSK 对乙酰氨基酚片", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "扑热息痛", "generic": "对乙酰氨基酚", "alias_type": "俗名", "class": "analgesic", "note": "英文 paracetamol 的音译俗名，老人常说", "source": "临床常用俗名（说明书未载该写法），仅用于归一提示"},
+    {"alias": "泰诺感冒片", "generic": "酚麻美敏", "alias_type": "商品名", "class": "复方感冒药", "note": "复方制剂：对乙酰氨基酚+伪麻黄碱+氯苯那敏+右美沙芬。与单方「泰诺」不是同一种药，重复用药核查必须分开", "source": "国家药监局（NMPA）公开药品说明书：复方制剂组分"},
+
+    {"alias": "拜新同", "generic": "硝苯地平", "alias_type": "商品名", "class": "CCB-DHP", "note": "拜耳硝苯地平控释片；kb 药库按剂型登记为「硝苯地平控释片」", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "伲福达", "generic": "硝苯地平", "alias_type": "商品名", "class": "CCB-DHP", "note": "硝苯地平缓释片", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "波依定", "generic": "非洛地平", "alias_type": "商品名", "class": "CCB-DHP", "note": "阿斯利康非洛地平缓释片", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "施慧达", "generic": "左旋氨氯地平", "alias_type": "商品名", "class": "CCB-DHP", "note": "说明书通用名为「苯磺酸左氨氯地平」，按左旋体计剂量，2.5mg 不等于氨氯地平 2.5mg", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "安内真", "generic": "氨氯地平", "alias_type": "商品名", "class": "CCB-DHP", "note": "苯磺酸氨氯地平片", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "压氏达", "generic": "氨氯地平", "alias_type": "商品名", "class": "CCB-DHP", "note": "苯磺酸氨氯地平片", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "苯磺酸氨氯地平", "generic": "氨氯地平", "alias_type": "通用名全称", "class": "CCB-DHP", "note": "处方与药盒上的完整通用名，去盐基后即「氨氯地平」", "source": "国家药监局（NMPA）公开药品说明书：通用名"},
+
+    {"alias": "安博维", "generic": "厄贝沙坦", "alias_type": "商品名", "class": "ARB", "note": "赛诺菲厄贝沙坦片", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "科素亚", "generic": "氯沙坦", "alias_type": "商品名", "class": "ARB", "note": "默沙东氯沙坦钾片", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "诺欣妥", "generic": "沙库巴曲缬沙坦", "alias_type": "商品名", "class": "ARNI", "note": "诺华；含缬沙坦成分，与 ARB 叠加属重复用药", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "福辛普利钠", "generic": "福辛普利", "alias_type": "通用名全称", "class": "ACEI", "note": "去盐基后即「福辛普利」", "source": "国家药监局（NMPA）公开药品说明书：通用名"},
+
+    {"alias": "舒降之", "generic": "辛伐他汀", "alias_type": "商品名", "class": "statin", "note": "默沙东辛伐他汀片", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "可定", "generic": "瑞舒伐他汀", "alias_type": "商品名", "class": "statin", "note": "阿斯利康瑞舒伐他汀钙片", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "阿托伐他汀钙", "generic": "阿托伐他汀", "alias_type": "通用名全称", "class": "statin", "note": "去盐基后即「阿托伐他汀」", "source": "国家药监局（NMPA）公开药品说明书：通用名"},
+
+    {"alias": "泰嘉", "generic": "氯吡格雷", "alias_type": "商品名", "class": "antiplatelet", "note": "国内氯吡格雷片，与「波立维」同成分不同厂家", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "乙酰水杨酸", "generic": "阿司匹林", "alias_type": "俗名", "class": "antiplatelet", "note": "化学名，部分化验单与老病历仍这样写", "source": "临床常用俗名（说明书未载该写法），仅用于归一提示"},
+    {"alias": "硫酸氢氯吡格雷", "generic": "氯吡格雷", "alias_type": "通用名全称", "class": "antiplatelet", "note": "去盐基后即「氯吡格雷」", "source": "国家药监局（NMPA）公开药品说明书：通用名"},
+
+    {"alias": "亚莫利", "generic": "格列美脲", "alias_type": "商品名", "class": "SU", "note": "赛诺菲格列美脲片；磺脲类，老人低血糖风险高", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "达美康", "generic": "格列齐特", "alias_type": "商品名", "class": "SU", "note": "施维雅格列齐特缓释片", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "糖适平", "generic": "格列喹酮", "alias_type": "商品名", "class": "SU", "note": "格列喹酮片，主要经胆道排泄，肾功能不全时相对可选", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "美迪康", "generic": "二甲双胍", "alias_type": "商品名", "class": "biguanide", "note": "国内盐酸二甲双胍片", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "盐酸二甲双胍", "generic": "二甲双胍", "alias_type": "通用名全称", "class": "biguanide", "note": "去盐基后即「二甲双胍」", "source": "国家药监局（NMPA）公开药品说明书：通用名"},
+
+    {"alias": "酒石酸美托洛尔", "generic": "美托洛尔", "alias_type": "通用名全称", "class": "BB", "note": "平片，通常每日 2 次；与琥珀酸盐缓释片不可直接等量互换", "source": "国家药监局（NMPA）公开药品说明书：通用名"},
+    {"alias": "琥珀酸美托洛尔", "generic": "美托洛尔", "alias_type": "通用名全称", "class": "BB", "note": "缓释片，通常每日 1 次", "source": "国家药监局（NMPA）公开药品说明书：通用名"},
+    {"alias": "Concor", "generic": "比索洛尔", "alias_type": "英文名", "class": "BB", "note": "默克比索洛尔商品名，中文常写「康忻」", "source": "INN/说明书英文商品名"},
+
+    {"alias": "洛赛克", "generic": "奥美拉唑", "alias_type": "商品名", "class": "PPI", "note": "阿斯利康奥美拉唑肠溶胶囊", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "波利特", "generic": "雷贝拉唑", "alias_type": "商品名", "class": "PPI", "note": "卫材雷贝拉唑钠肠溶片", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "优甲乐", "generic": "左甲状腺素", "alias_type": "商品名", "class": "thyroid", "note": "默克左甲状腺素钠片；与钙剂、铁剂需间隔服用", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "芬必得", "generic": "布洛芬", "alias_type": "商品名", "class": "NSAID", "note": "中美史克布洛芬缓释胶囊", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "扶他林", "generic": "双氯芬酸", "alias_type": "商品名", "class": "NSAID", "note": "诺华双氯芬酸钠；有口服与外用凝胶两种剂型", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "安定", "generic": "地西泮", "alias_type": "俗名", "class": "BZD", "note": "老人常把各类安眠药都叫「安定」，归一后仍需核对实物", "source": "临床常用俗名（说明书未载该写法），仅用于归一提示"},
+    {"alias": "舒乐安定", "generic": "艾司唑仑", "alias_type": "俗名", "class": "BZD", "note": "「舒乐安定」是艾司唑仑的旧商品名，不是地西泮", "source": "临床常用俗名（说明书未载该写法），仅用于归一提示"},
+    {"alias": "速尿", "generic": "呋塞米", "alias_type": "俗名", "class": "diuretic_loop", "note": "因其起效快得名，门诊与病房仍常用", "source": "临床常用俗名（说明书未载该写法），仅用于归一提示"},
+    {"alias": "安体舒通", "generic": "螺内酯", "alias_type": "俗名", "class": "MRA", "note": "保钾利尿剂（醛固酮受体拮抗剂）；与呋塞米合用需查血钾", "source": "临床常用俗名（说明书未载该写法），仅用于归一提示"},
+    {"alias": "弥可保", "generic": "甲钴胺", "alias_type": "商品名", "class": "supplement", "note": "卫材甲钴胺片/注射液；kb 药库归类为 supplement", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+    {"alias": "安理申", "generic": "多奈哌齐", "alias_type": "商品名", "class": "cholinesterase_inhibitor", "note": "卫材多奈哌齐片，用于阿尔茨海默病", "source": "国家药监局（NMPA）公开药品说明书：商品名与通用名对照"},
+
+    {"alias": "Norvasc", "generic": "氨氯地平", "alias_type": "英文名", "class": "CCB-DHP", "note": "络活喜的英文商品名，进口药盒上常见", "source": "INN/说明书英文商品名"},
+    {"alias": "Plavix", "generic": "氯吡格雷", "alias_type": "英文名", "class": "antiplatelet", "note": "波立维的英文商品名", "source": "INN/说明书英文商品名"},
+    {"alias": "Lipitor", "generic": "阿托伐他汀", "alias_type": "英文名", "class": "statin", "note": "立普妥的英文商品名", "source": "INN/说明书英文商品名"},
+    {"alias": "Glucophage", "generic": "二甲双胍", "alias_type": "英文名", "class": "biguanide", "note": "格华止的英文商品名", "source": "INN/说明书英文商品名"},
+    {"alias": "Tylenol", "generic": "对乙酰氨基酚", "alias_type": "英文名", "class": "analgesic", "note": "泰诺的英文商品名", "source": "INN/说明书英文商品名"},
+    {"alias": "Lasix", "generic": "呋塞米", "alias_type": "英文名", "class": "diuretic_loop", "note": "呋塞米的英文商品名", "source": "INN/说明书英文商品名"},
+    {"alias": "Monopril", "generic": "福辛普利", "alias_type": "英文名", "class": "ACEI", "note": "蒙诺的英文商品名", "source": "INN/说明书英文商品名"},
+    {"alias": "Diovan", "generic": "缬沙坦", "alias_type": "英文名", "class": "ARB", "note": "代文的英文商品名", "source": "INN/说明书英文商品名"},
+    {"alias": "Adalat", "generic": "硝苯地平", "alias_type": "英文名", "class": "CCB-DHP", "note": "拜新同的英文商品名（Adalat GITS 为控释）", "source": "INN/说明书英文商品名"}
+  ]
+}
