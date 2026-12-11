@@ -39,6 +39,8 @@ DEFAULT: dict = {
     "sleep_log": [],          # [{at, hours}] 每天睡眠时长
     "labs": {},                # {K: 3.1, SCR: 200, ...}
     "labs_at": "",             # 体检日期
+    "labs_source": "",         # 最近一次报告文件名
+    "labs_history": [],        # [{date, values, units, report_id, filename}]
     "lifestyle": {             # 生活习惯：营养师与康复师主要看这里
         "diet": "", "salt": "", "sleep": "", "exercise": "",
         "smoke": "", "alcohol": "", "appetite": "", "mood": "",

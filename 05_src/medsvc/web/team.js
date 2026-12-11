@@ -604,21 +604,39 @@ async function renderReportViewer() {
       <span class="rep-hint">PDF 或照片，存在本机</span>
     </div>
     <div class="rep-list" id="repList"></div>
-    <div class="rep-viewer" id="repViewer"><div class="rep-empty">还没有体检报告。<br>上传 PDF 或拍一张体检单，就能在这里直接看。</div></div>`;
+    <div class="rep-viewer" id="repViewer"><div class="rep-empty">还没有体检报告。<br>上传 PDF 或拍一张体检单，就能在这里直接看。</div></div>
+    <div class="rep-analysis hidden" id="repAnalysis"></div>`;
   const input = $("#repFile");
   input.onchange = async (e) => {
     const f = e.target.files && e.target.files[0];
     if (!f) return;
+    const isPdf = /\.pdf$/i.test(f.name || "");
     const fd = new FormData();
     fd.append("file", f);
     try {
-      toast("正在上传…");
-      const r = await fetch("/api/reports/upload", { method: "POST", body: fd });
-      const d = await r.json();
-      if (!r.ok) throw new Error(d.detail || "上传失败");
-      toast("已保存");
-      showReport({ id: d.report.id, name: d.report.name, ext: d.report.ext, url: d.url });
-      loadReportList();
+      if (isPdf) {
+        toast("正在解析 PDF…");
+        const r = await fetch("/api/reports/import?question=" + encodeURIComponent("结合以前的体检，给我综合分析这次报告"), {
+          method: "POST", body: fd,
+        });
+        const d = await r.json();
+        if (!r.ok || !d.ok) throw new Error(d.detail || "解析失败");
+        toast(`已解析 ${d.panel.length} 项，正在更新档案`, "ok", 2600);
+        showReport({ id: d.report.id, name: d.report.name, ext: ".pdf",
+          url: "/api/reports/file/" + d.report.id + ".pdf" });
+        renderReportAnalysis(d);
+        await reloadProfile();
+        await refreshSide();
+        loadReportList();
+      } else {
+        toast("正在上传…");
+        const r = await fetch("/api/reports/upload", { method: "POST", body: fd });
+        const d = await r.json();
+        if (!r.ok) throw new Error(d.detail || "上传失败");
+        toast("已保存");
+        showReport({ id: d.report.id, name: d.report.name, ext: d.report.ext, url: d.url });
+        loadReportList();
+      }
     } catch (err) {
       toast("没上传成功：" + err.message);
     }
@@ -656,6 +674,30 @@ function showReport(r) {
   } else {
     box.innerHTML = `<img class="rep-img" src="${esc(r.url)}" alt="体检报告">`;
   }
+}
+
+function renderReportAnalysis(d) {
+  const box = $("#repAnalysis");
+  if (!box) return;
+  const ab = (d.abnormal || []).map((x) => {
+    const low = String(x.text || "").includes("偏低");
+    return `<span class="ra-chip ${low ? "low" : "high"}">${esc(x.name)} ${esc(String(x.value))}${esc(x.unit || "")}</span>`;
+  }).join("");
+  const chg = (d.changes || []).slice(0, 8).map((c) =>
+    `<tr><td>${esc(c.name)}</td><td>${esc(String(c.prev))}</td><td>${esc(String(c.now))}</td>
+      <td class="${c.delta > 0 ? "up" : c.delta < 0 ? "down" : ""}">${c.delta > 0 ? "+" : ""}${esc(String(c.delta))}</td></tr>`).join("");
+  box.classList.remove("hidden");
+  box.innerHTML = `
+    <div class="ra-hd"><div><b>${esc(d.date)} 的报告解读</b>
+      <span>共识别 ${Number(d.panel ? d.panel.length : 0)} 项 · ${d.updated_current ? "已更新为最新体检" : "已存入历史，当前仍以更新的报告为准"}</span></div>
+      <span class="ra-badge">AI 已读</span></div>
+    ${ab ? `<div class="ra-chips">${ab}</div>` : `<div class="ra-ok">这次没有明显超出参考区间的项目</div>`}
+    ${chg ? `<div class="ra-sub">和上一次比</div><table class="ra-table"><thead><tr><th>项目</th><th>上次</th><th>这次</th><th>变化</th></tr></thead><tbody>${chg}</tbody></table>` : ""}
+    <div class="ra-text">${esc(d.analysis || "").replace(/\n/g, "<br>")}</div>
+    <div class="ra-foot">报告原文已存档；解读只基于报告数值，不替代医生面诊。
+      <button class="ghost-btn" id="raTrend" style="margin-left:8px">看化验趋势</button></div>`;
+  const tb = $("#raTrend");
+  if (tb) tb.onclick = () => openTrend("lab");
 }
 
 function openDeviceSheet() {
@@ -761,6 +803,26 @@ function openTrend(kind) {
         if (b) b.onclick = openDeviceSheet;
       }, 0);
     } else if (kind === "lab") {
+      const hist = (p.labs_history || []).slice(-6);
+      const HC = [["K", "血钾", "mmol/L"], ["HB", "血红蛋白", "g/L"], ["PLT", "血小板", "×10⁹/L"],
+                  ["SCR", "肌酐", "µmol/L"], ["GLU", "血糖", "mmol/L"], ["HBA1C", "糖化", "%"]];
+      const histHtml = hist.length ? `<div class="lab-hist">
+        <div class="lh-hd"><b>最近 ${hist.length} 次报告</b><span>点「指标」可看当前值</span></div>
+        ${HC.map(([code, name, unit]) => {
+          const rows = hist.map((h) => ({ d: String(h.date || "").slice(5), v: Number((h.values || {})[code]) }))
+            .filter((x) => Number.isFinite(x.v));
+          if (!rows.length) return "";
+          const vals = rows.map((x) => x.v), lo = Math.min(...vals), hi = Math.max(...vals);
+          const bars = rows.map((x) => {
+            const hh = hi === lo ? 55 : 24 + ((x.v - lo) / (hi - lo)) * 70;
+            return `<i style="height:${hh}%" title="${esc(x.d)} ${x.v}"></i>`;
+          }).join("");
+          return `<div class="lh-row"><div class="lh-name"><b>${name}</b><em>${unit}</em></div>
+            <div class="lh-bars">${bars}</div>
+            <div class="lh-now">${rows[rows.length - 1].v}</div></div>`;
+        }).join("")}
+        <div class="lh-dates"><span>${esc(String(hist[0].date || "").slice(5))}</span><span>${esc(String(hist[hist.length - 1].date || "").slice(5))}</span></div>
+      </div>` : "";
       const ab = (state.today && state.today.abnormal) || [];
       const cards = ab.map((x) => {
         const low = x.text.includes("偏低");
@@ -790,7 +852,7 @@ function openTrend(kind) {
         <div class="ls-k">${esc(x.name)} · 参考 ${esc((x.text.match(/参考\s*([\d.\-]+)/) || [])[1] || "—")}</div>
         <div class="ls-big">${esc(x.name)} ${esc(String(x.value))}${esc(x.unit || "")}<span class="ls-tag">${esc(x.text.split("（")[0])}</span></div>
         <div class="ls-p">${esc(notes[x.name] || "把这一项记下来，复诊时给医生看。")}</div></div>`).join("");
-      body = `<div class="lab-grid">${cards}${extra}</div>
+      body = `${histHtml}<div class="lab-grid">${cards}${extra}</div>
         ${secs ? `<div class="lab-secs">${secs}</div>` : `<div class="trend-empty">档案里还没有化验记录</div>`}`;
     } else if (kind === "risk") {
       const rows = (state.insights || []).filter((i) => i.tone === "warn");
@@ -2006,6 +2068,24 @@ function renderOnboard() {
   $("#obSub").textContent = subs[s];
   const body = $("#obBody");
 
+  const seedDemo = async () => {
+    const btn = $("#obDemo");
+    if (btn) btn.disabled = true;
+    try {
+      await api("/api/profile/seed", { method: "POST" });
+      const d2 = await api("/api/profile");
+      applyProfile(d2);
+      document.body.classList.remove("gate");
+      closeOnboard();
+      await refreshSide();
+      renderWelcome();
+      toast("已载入演示档案：78 岁，6 种药");
+    } catch (e) {
+      toast("演示档案没载入：" + (e && e.message ? e.message : e) + "，刷新页面再试", "bad", 6000);
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  };
   if (s === 0) {
     body.innerHTML = `
       <div class="grid2">
@@ -2021,7 +2101,13 @@ function renderOnboard() {
         <label><input type="checkbox" id="obAgree"${d.agree ? " checked" : ""}>
         我已阅读并同意 <a data-legal="terms">《药相安 MedCompanion 注册与用户使用协议》</a></label>
       </div>
+      <div class="ob-demo-row">
+        <button class="ghost-btn" id="obDemo">${icon("spark", 15)}用演示病例填</button>
+        <span>不想一项项填，先用王德福的演示档案看看</span>
+      </div>
 `;
+    const demoBtn0 = $("#obDemo");
+    if (demoBtn0) demoBtn0.onclick = seedDemo;
   } else if (s === 1) {
     body.innerHTML = `
       <div class="field"><label>有哪些老毛病</label>
@@ -2075,33 +2161,12 @@ function renderOnboard() {
     body.innerHTML = `
       <div class="field"><label>正在吃的药</label>
         <textarea id="obMeds" style="min-height:120px" placeholder="例：络活喜 5mg 每日一次&#10;拜阿司匹灵 100mg 每日一次&#10;格华止 500mg 每日两次">${esc(d.medsRaw || "")}</textarea></div>
-      <div class="grid2">
-        <button class="ghost-btn" id="obShot" style="justify-content:center;padding:11px">${icon("camera", 15)}拍药单，我来认</button>
-        <button class="ghost-btn" id="obDemo" style="justify-content:center;padding:11px">${icon("spark", 15)}用演示病例填</button>
-      </div>
+      <button class="ghost-btn" id="obShot" style="width:100%;justify-content:center;padding:11px">${icon("camera", 15)}拍药单，我来认</button>
       <div id="obOcr" class="note" style="margin-top:10px"></div>`;
     $("#obShot").onclick = () => {
       const f = $("#fileInput");
       if (f) { f.value = ""; f.click(); }
       else toast("照片入口没加载出来，刷新一次页面", "bad");
-    };
-    $("#obDemo").onclick = async () => {
-      const btn = $("#obDemo");
-      if (btn) btn.disabled = true;
-      try {
-        await api("/api/profile/seed", { method: "POST" });
-        const d2 = await api("/api/profile");
-        applyProfile(d2);
-        document.body.classList.remove("gate");
-        closeOnboard();
-        await refreshSide();
-        renderWelcome();
-        toast("已载入演示档案：78 岁，6 种药");
-      } catch (e) {
-        toast("演示档案没载入：" + (e && e.message ? e.message : e) + "，刷新页面再试", "bad", 6000);
-      } finally {
-        if (btn) btn.disabled = false;
-      }
     };
   } else if (s === 3) {
     body.innerHTML = `

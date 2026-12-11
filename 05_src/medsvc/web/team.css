@@ -1614,3 +1614,45 @@ html.care #input{flex:1;width:auto}
 html.care .vn-item b{font-size:26px}
 html.care .vn-item span{font-size:14px}
 html.care .vn-item em{font-size:12px}
+
+
+/* 体检 PDF 导入与化验趋势 */
+.lab-hist{background:#F7FAF9;border:1px solid var(--line-2);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.lh-hd{display:flex;align-items:baseline;gap:8px;margin-bottom:8px}
+.lh-hd b{font-size:12.5px;color:var(--ink)}
+.lh-hd span{font-size:10.5px;color:var(--muted);margin-left:auto}
+.lh-row{display:flex;align-items:center;gap:10px;padding:5px 0;border-top:1px dashed var(--line)}
+.lh-row:first-of-type{border-top:0}
+.lh-name{width:112px;flex:none;display:flex;align-items:baseline;gap:4px}
+.lh-name b{font-size:11.5px;color:var(--ink);font-weight:600}
+.lh-name em{font-size:9px;color:var(--muted-2);font-style:normal}
+.lh-bars{flex:1;height:32px;display:flex;align-items:flex-end;gap:4px}
+.lh-bars i{flex:1;max-width:26px;background:linear-gradient(180deg,#0F766E,#10B981);border-radius:3px 3px 0 0;min-height:3px}
+.lh-now{width:46px;text-align:right;font-size:13px;color:var(--ink);font-variant-numeric:tabular-nums}
+.lh-dates{display:flex;justify-content:space-between;color:var(--muted-2);font-size:9px;margin-top:2px;padding-left:122px}
+.rep-analysis{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:12px}
+.ra-hd{display:flex;align-items:flex-start;gap:10px}
+.ra-hd b{font-size:14px;color:var(--ink)}
+.ra-hd span{display:block;font-size:11px;color:var(--muted);margin-top:3px}
+.ra-badge{margin-left:auto;background:#E6F4F1;color:#0F766E;border-radius:999px;padding:4px 9px;font-size:10px;white-space:nowrap}
+.ra-chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.ra-chip{font-size:11px;border-radius:7px;padding:5px 8px;background:#FFF4EA;color:#9A4C12;border:1px solid #F3D3B3}
+.ra-chip.high{background:#FDF1F0;color:#A83228;border-color:#F1C7C2}
+.ra-ok{font-size:11.5px;color:#166534;background:#F0FDF4;border-radius:8px;padding:8px 10px;margin:10px 0}
+.ra-sub{font-size:11px;color:var(--muted);margin:12px 0 6px}
+.ra-table{width:100%;border-collapse:collapse;font-size:11.5px;margin-bottom:10px}
+.ra-table th,.ra-table td{text-align:left;padding:6px 4px;border-bottom:1px solid var(--line-2)}
+.ra-table th{font-weight:500;color:var(--muted);font-size:10px}
+.ra-table td.up{color:#B42318}
+.ra-table td.down{color:#0F766E}
+.ra-text{font-size:13px;line-height:1.9;color:var(--ink-2);margin-top:10px}
+.ra-foot{font-size:10px;color:var(--muted-2);margin-top:12px}
+html.care .lh-name b,html.care .lab-hist .lh-hd b{font-size:15px}
+html.care .lh-now{font-size:16px}
+html.care .ra-text{font-size:16px;line-height:1.95}
+
+.ob-demo-row{display:flex;align-items:center;gap:10px;margin-top:12px;flex-wrap:wrap}
+.ob-demo-row .ghost-btn{display:inline-flex;align-items:center;gap:5px;padding:9px 14px}
+.ob-demo-row span{font-size:11px;color:var(--muted)}
+html.care .ob-demo-row span{font-size:15px}
+html.care .ob-demo-row .ghost-btn{font-size:17px;min-height:52px;padding:12px 18px}

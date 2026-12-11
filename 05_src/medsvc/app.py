@@ -2509,6 +2509,32 @@ async def api_reports_upload(file: UploadFile = File(...)) -> JSONResponse:
     return JSONResponse({"ok": True, "report": meta, "url": "/api/reports/file/" + rid + ext})
 
 
+@app.post("/api/reports/import")
+async def api_reports_import(file: UploadFile = File(...), question: str = Query("")) -> JSONResponse:
+    """PDF 体检报告：抽文字 → 解析化验 → 写档案 → 与上次对比并生成解读。"""
+    from . import report_import
+    data = await file.read()
+    if len(data) > 30 * 1024 * 1024:
+        return JSONResponse({"ok": False, "detail": "文件太大（上限 30 MB）"}, status_code=413)
+    if Path(str(file.filename or "")).suffix.lower() != ".pdf":
+        return JSONResponse({"ok": False, "detail": "这里只接 PDF；照片请走图片上传"}, status_code=400)
+    try:
+        out = report_import.import_pdf(data, str(file.filename or "体检报告.pdf"), question)
+    except ValueError as exc:
+        return JSONResponse({"ok": False, "detail": str(exc)}, status_code=422)
+    except Exception as exc:
+        return JSONResponse({"ok": False, "detail": f"导入失败：{type(exc).__name__}"}, status_code=500)
+    return JSONResponse(out)
+
+
+@app.get("/api/labs/history")
+def api_labs_history() -> JSONResponse:
+    from . import profile
+    p = profile.load()
+    return JSONResponse({"ok": True, "labs": p.get("labs") or {}, "at": p.get("labs_at") or "",
+                         "history": p.get("labs_history") or []})
+
+
 @app.get("/api/reports/list")
 def api_reports_list() -> JSONResponse:
     import json as _j
